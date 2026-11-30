@@ -1,0 +1,8 @@
+candidate,test,status,environment,evidence,notes
+GQA Transformer control,causality_shapes_gradients,PASS,local_CPU,Executed mink_final_validation/tests/test_gqa.py,Exhaustive strict-future perturbation at 33 positions; math backend only
+GQA Transformer control,AMD_FlashAttention_GQA_RoPE_BF16,UNAVAILABLE,local_CPU,no_HIP_device,Smoke test intentionally failed closed without AMD
+Pure KDA,official_FLA_reference_parity,UNAVAILABLE,local_CPU,FLA_not_installed,No approximation substituted
+Pure KDA,chunkwise_vs_full_gradient_parity,UNAVAILABLE,local_CPU,FLA_not_installed,Must use official FLA/Primus parity path
+KDA+GQA,causality_chunk_boundary_state_reset,UNAVAILABLE,local_CPU,hybrid_not_assembled,Requires official recurrent module and packed-sequence implementation
+Pure GDN,official_FLA_reference_parity,UNAVAILABLE,local_CPU,FLA_not_installed,No approximation substituted
+GDN+GQA,causality_chunk_boundary_state_reset,UNAVAILABLE,local_CPU,hybrid_not_assembled,Requires official recurrent module and packed-sequence implementation

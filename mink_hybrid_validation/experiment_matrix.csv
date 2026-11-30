@@ -1,0 +1,8 @@
+candidate,scale,sequence_length,token_budget,seeds,training_data,optimizer,status,reason
+GQA Transformer control,local,32,1000_steps,0;1;2,synthetic_delayed_copy,AdamW,completed,Existing final-validation source results
+GQA Transformer control,pilot,2048;4096,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AdamW,prepared,Requires approved MI300X smoke pass and data pipeline
+Pure KDA,pilot,2048;4096,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AdamW,blocked,Official FLA absent locally and no AMD device
+KDA+GQA 3:1,pilot,2048;4096,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AdamW,blocked,Exact upstream hybrid assembly and parameter audit not possible without FLA
+Pure GDN,pilot,2048;4096,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AdamW,blocked,Official FLA absent locally and no AMD device
+GDN+GQA 3:1,pilot,2048;4096,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AdamW,blocked,Exact upstream hybrid assembly and parameter audit not possible without FLA
+Integral DeltaNet,research,4096,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AdamW,research-only,Official upstream declares CUDA dependency; ROCm unestablished

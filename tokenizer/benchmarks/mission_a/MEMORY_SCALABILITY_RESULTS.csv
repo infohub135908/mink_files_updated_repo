@@ -1,0 +1,8 @@
+operation,mode,document_bytes,documents,input_bytes,elapsed_seconds,bytes_per_second,peak_rss_bytes,peak_private_bytes,peak_uss_bytes,tokens,source_json
+whole,process,1048576,1,1048576,2.8226943,371480.539,299782144,282198016,279601152,603564,memory_whole_fast_bpe_process.json
+stream_callback,process,4096,256,1048576,1.2642760,829388.520,58073088,39313408,36843520,603735,memory_stream_callback_4k_process.json
+stream_callback,process,16384,64,1048576,1.2616930,831086.485,62169088,43638784,41037824,603604,memory_stream_callback_16k_process.json
+stream_callback,process,65536,16,1048576,1.7327051,605167.030,79560704,61026304,58335232,603574,memory_stream_callback_64k_process.json
+stream_callback,process,262144,4,1048576,2.1444875,488963.447,140787712,123547648,118415360,603566,memory_stream_callback_256k_process.json
+stream_shard,process,65536,16,1048576,3.3023461,317524.562,84172800,65683456,62930944,603574,memory_stream_shard_64k_process.json
+stream_callback,allocation,65536,16,1048576,8.1355583,128888.020,,,,603574,memory_stream_callback_64k_allocation.json

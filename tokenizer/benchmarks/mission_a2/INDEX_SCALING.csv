@@ -1,0 +1,5 @@
+documents,write_seconds,write_docs_per_second,verify_seconds,verify_docs_per_second,three_lookups_seconds,index_records_per_lookup,offset_index_build_records
+500,0.132194,3782.33,0.014457,34584.6,0.001412,1.0,0
+1000,0.229728,4352.97,0.022057,45337.7,0.001375,1.0,0
+2000,0.435197,4595.61,0.039854,50182.54,0.001425,1.0,0
+4000,0.861995,4640.4,0.072881,54884.21,0.001439,1.0,0

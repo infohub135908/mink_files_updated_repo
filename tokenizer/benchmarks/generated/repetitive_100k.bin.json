@@ -1,0 +1,29 @@
+{
+  "status": "SYNTHETIC",
+  "profile": "repetitive",
+  "seed": 1729,
+  "bytes": 102400,
+  "sha256": "b28acc03bf7022cfde6ec20b080e9c1da485209f669038dfae5c30d650ad6c49",
+  "domains": [
+    "english",
+    "python",
+    "cpp",
+    "rust",
+    "go",
+    "typescript",
+    "shell",
+    "powershell",
+    "sql",
+    "json",
+    "yaml",
+    "html",
+    "assembly",
+    "math",
+    "path",
+    "network",
+    "hex",
+    "unicode",
+    "identifier",
+    "mixed"
+  ]
+}

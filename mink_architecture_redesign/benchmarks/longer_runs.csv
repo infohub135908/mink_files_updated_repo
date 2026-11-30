@@ -1,0 +1,6 @@
+model,task,seed,length,steps,parameters,seconds,tokens_per_second,validation_loss,exact_accuracy,gradient_norm,recurrent_state_elements
+hybrid,copy,0,32,1000,64368,47.364,5404.94,2.123421,0.964844,0.402491,512
+transformer,copy,0,32,1000,63840,10.5325,24305.69,2.004369,0.998535,0.425747,0
+hybrid,associative,0,32,1000,64368,47.9032,5344.11,3.264811,0.03125,0.720147,512
+transformer,associative,0,32,1000,63840,10.4071,24598.49,3.264338,0.03125,0.741225,0
+hybrid,local,0,32,300,64368,14.3519,5351.21,0.000376,1.0,0.001753,512

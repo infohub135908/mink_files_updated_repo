@@ -1,0 +1,6 @@
+candidate,benchmark,dataset_version,examples,score,environment,status,notes
+GQA Transformer control,code_or_technical_heldout,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,No held-out code/technical dataset or tokenizer exists in workspace
+Pure KDA,code_or_technical_heldout,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Candidate unavailable locally
+KDA+GQA 3:1,code_or_technical_heldout,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Candidate unavailable locally
+Pure GDN,code_or_technical_heldout,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Candidate unavailable locally
+GDN+GQA 3:1,code_or_technical_heldout,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Candidate unavailable locally

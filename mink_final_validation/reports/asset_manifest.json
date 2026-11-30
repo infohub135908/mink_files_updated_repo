@@ -1,0 +1,383 @@
+{
+  "tool": "inspect_assets.py",
+  "read_only": true,
+  "roots": [
+    {
+      "path": "D:\\code\\mink",
+      "classification": "SCANNED",
+      "candidate_count": 6
+    },
+    {
+      "path": "D:\\code\\microcore_repo",
+      "classification": "SCANNED",
+      "candidate_count": 29
+    },
+    {
+      "path": "D:\\code\\gpt-nano",
+      "classification": "SCANNED",
+      "candidate_count": 5
+    }
+  ],
+  "assets": [
+    {
+      "path": "D:\\code\\mink\\mink_cpr_audit\\train_synthetic.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 7546,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_hybrid_validation\\tests\\test_schedule.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 639,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_final_validation\\scripts\\validate_dataset_metadata.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 1852,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_final_validation\\scripts\\validate_tokenizer.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 1639,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_final_validation\\src\\train_eval.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 3362,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_architecture_redesign\\src\\train_synthetic.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 4518,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REV7_1_DATASET_REGISTRY.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 23469,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REV7_1_DEDUPLICATION_REPORT.md",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 2382,
+      "suffix": ".md",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REV7_1_DEDUPLICATION_STATS.csv",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 4852,
+      "suffix": ".csv",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\audit_scripts\\deduplicate.py",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 6333,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\audit_scripts\\token_count.py",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 5702,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\MICROCORE_REV7_3_DATASET_REGISTRY.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 23469,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\MICROCORE_REV7_3_DEDUPLICATION_REPORT.md",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 2317,
+      "suffix": ".md",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\MICROCORE_REV7_3_DEDUPLICATION_STATS.csv",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 4852,
+      "suffix": ".csv",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\MICROCORE_REV7_3_PILOT_MANIFEST.json",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 1533,
+      "suffix": ".json",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\audit_scripts\\deduplicate.py",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 6175,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\audit_scripts\\token_count.py",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 5552,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\Code-Feedback\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 25942,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\FineWeb-Edu\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 49398,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\HelpSteer2\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 17765,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\Magicoder-OSS\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 11728,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\Nemotron-Pivot\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 248932,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\NuminaMath-CoT\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 21999,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\OpenHands-SFT\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 482483,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\OpenWebMath\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 73258,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_output\\SWE-Gym\\filtered.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 98635,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\Code-Feedback\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 34673,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\FineWeb-Edu\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 49398,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\HelpSteer2\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 17765,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\Magicoder-OSS\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 11728,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\Nemotron-Pivot\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 248932,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\NuminaMath-CoT\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 21999,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\OpenHands-SFT\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 629862,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\OpenWebMath\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 73258,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\microcore_repo\\MICROCORE_REVISION_7_3\\pipeline_cache\\SWE-Gym\\raw.jsonl",
+      "kind": "dataset_or_metadata_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 170422,
+      "suffix": ".jsonl",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\gpt-nano\\train.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 7358,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\gpt-nano\\checkpoints\\tokenizer.json",
+      "kind": "tokenizer_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 44164,
+      "suffix": ".json",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\gpt-nano\\training\\trainer.py",
+      "kind": "training_system_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 14911,
+      "suffix": ".py",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\gpt-nano\\checkpoints\\tinystories-smoke\\tokenizer.json",
+      "kind": "tokenizer_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 24017,
+      "suffix": ".json",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    },
+    {
+      "path": "D:\\code\\gpt-nano\\checkpoints\\tinystories_bigger\\tokenizer.json",
+      "kind": "tokenizer_candidate",
+      "classification": "CONFIRMED_ASSET",
+      "bytes": 93731,
+      "suffix": ".json",
+      "mink_relationship": "UNVERIFIED",
+      "evidence": "file exists in bounded scan; filename/format alone do not establish MINK provenance"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "corpus": "corpus/fixtures/technical_fixture.jsonl",
+  "corpus_status": "SYNTHETIC_FIXTURE_ONLY",
+  "repetitions": 12,
+  "special_tokens": {"<|pad|>": 0, "<|bos|>": 1, "<|eos|>": 2},
+  "byte_token_ids": [3, 258],
+  "unigram_em_iterations": 3,
+  "maximum_piece_bytes": 8,
+  "normalization": "none; input bytes are preserved exactly"
+}

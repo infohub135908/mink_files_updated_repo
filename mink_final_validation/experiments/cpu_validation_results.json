@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETED",
+  "date": "2026-11-29",
+  "environment": "Windows 11; Python 3.14.6; torch 2.14.0+cpu",
+  "results": [
+    {"command": "python tests/test_gqa.py", "status": "PASS"},
+    {"command": "python tests/test_gqa_contracts.py", "status": "PASS"},
+    {"command": "python tests/test_retrieval_tasks.py", "status": "PASS"},
+    {"command": "python tests/test_retrieval_integrity.py", "status": "PASS"},
+    {"command": "python -m py_compile scripts/*.py amd/*.py", "status": "PASS"}
+  ],
+  "not_measured": ["FLA KDA/GDN", "AMD HIP/ROCm", "FlashAttention on AMD", "BF16", "throughput", "memory", "language-model validation loss"]
+}

@@ -1,0 +1,10 @@
+candidate,task,condition,evaluation_examples,exact_accuracy,environment,status,notes
+GQA Transformer control,delayed_copy,length32_seed0,128,0.992188,local_CPU,measured,Existing final-validation GQA result
+GQA Transformer control,delayed_copy,length32_seed1,128,0.999023,local_CPU,measured,Existing final-validation GQA result
+GQA Transformer control,delayed_copy,length32_seed2,128,1.000000,local_CPU,measured,Existing final-validation GQA result
+GQA Transformer control,associative_unique_keys,records4_distractors4_distance8_seed0_5000steps,UNSPECIFIED,0.218750,local_CPU,measured,Answer-only loss; failed serious gate
+GQA Transformer control,synthetic_byte_code_copy,path_span32_seed0,UNSPECIFIED,1.000000,local_CPU,measured,Not real-tokenizer/code comprehension
+Pure KDA,all_retrieval,all_conditions,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Official upstream candidate unavailable locally
+KDA+GQA 3:1,all_retrieval,all_conditions,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Hybrid unavailable locally
+Pure GDN,all_retrieval,all_conditions,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Official upstream candidate unavailable locally
+GDN+GQA 3:1,all_retrieval,all_conditions,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,Hybrid unavailable locally

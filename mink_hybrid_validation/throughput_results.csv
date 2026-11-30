@@ -1,0 +1,8 @@
+candidate,sequence_length,metric,value,unit,environment,status,source_or_reason
+GQA Transformer control,32,training_tokens_per_second,23467.06,tokens_per_second,local_CPU_math_backend,measured,mink_final_validation comparison seed0
+GQA Transformer control,32,training_tokens_per_second,23077.54,tokens_per_second,local_CPU_math_backend,measured,mink_final_validation comparison seed1
+GQA Transformer control,32,training_tokens_per_second,22063.35,tokens_per_second,local_CPU_math_backend,measured,mink_final_validation comparison seed2
+Pure KDA,2048,full_training_tokens_per_second,UNAVAILABLE,tokens_per_second,AMD,unmeasured,No AMD device or official FLA installation
+KDA+GQA_3to1,2048,full_training_tokens_per_second,UNAVAILABLE,tokens_per_second,AMD,unmeasured,Custom hybrid not assembled or kernel-verified
+Pure_GDN,2048,full_training_tokens_per_second,UNAVAILABLE,tokens_per_second,AMD,unmeasured,No AMD device or official FLA installation
+GDN+GQA_3to1,2048,full_training_tokens_per_second,UNAVAILABLE,tokens_per_second,AMD,unmeasured,Custom hybrid not assembled or kernel-verified

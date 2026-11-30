@@ -1,0 +1,6 @@
+model,variant,task,seed,length,levels,steps,parameters,train_seconds,tokens_per_second,validation_loss,exact_retrieval_accuracy,detail_norm,update_norm,coarse_norm,gradient_norm
+cpr,full,copy,7,32,3,100,40576,1.8861,27145.36,4.134348,0.016602,36.365467,36.785648,49.424667,1.846268
+cpr,no_detail,copy,7,32,3,100,40576,1.7688,28946.24,4.132747,0.016602,51.646305,69.797401,81.210114,1.794894
+cpr,no_coarse_update,copy,7,32,3,100,40576,1.7406,29414.33,4.13835,0.016602,24.989511,3.517466,19.604395,1.807225
+cpr,no_synthesis,copy,7,32,3,100,40576,0.9237,55431.99,4.131785,0.016602,0.0,0.0,0.0,1.435533
+cpr,random_detail,copy,7,32,3,100,40576,1.8516,27652.48,4.136488,0.016602,35.301945,46.341995,55.708382,1.81807
