@@ -1,0 +1,29 @@
+{
+  "status": "SYNTHETIC",
+  "profile": "mixed",
+  "seed": 1729,
+  "bytes": 1048576,
+  "sha256": "f62c8d0ebc8e6768e4cfae551bcb98b1a570746da5c485c70bcd06e6fc770604",
+  "domains": [
+    "english",
+    "python",
+    "cpp",
+    "rust",
+    "go",
+    "typescript",
+    "shell",
+    "powershell",
+    "sql",
+    "json",
+    "yaml",
+    "html",
+    "assembly",
+    "math",
+    "path",
+    "network",
+    "hex",
+    "unicode",
+    "identifier",
+    "mixed"
+  ]
+}

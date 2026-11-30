@@ -1,0 +1,28 @@
+# Proposed, fail-closed AMD validation environment.  This is not installed locally.
+status: PROPOSED_PENDING_AMD_ACCESS
+host_requirements:
+  platform: Linux
+  gpu: AMD MI300X or a documented compatible ROCm GPU
+  rocm_minimum: "7.0"
+  container: "rocm/primus:v26.2"
+python:
+  minimum: "3.10"
+  local_environment_incompatible: "Windows; torch 2.14.0+cpu; no HIP"
+upstream:
+  flash_linear_attention:
+    repository: https://github.com/fla-org/flash-linear-attention
+    commit: b967a5b1fd0f3b306f902e8b0ddf83f026293c7b
+    install: "pip install -e .[rocm] after selecting a ROCm-compatible torch wheel"
+  gqa_backend:
+    requirement: "A verified AMD-compatible FlashAttention implementation or an explicitly benchmarked alternative; no SDPA substitution when a FlashAttention result is claimed."
+validation_order:
+  - device_and_hip_detection
+  - torch_rocm_build
+  - pinned_fla_imports
+  - isolated_gqa_kernel_smoke
+  - isolated_kda_or_gdn_smoke
+  - full_gqa_model_forward_backward
+  - hybrid_integration_after_official_wrapper_is_implemented
+sources:
+  - https://github.com/fla-org/flash-linear-attention/tree/b967a5b1fd0f3b306f902e8b0ddf83f026293c7b
+  - https://rocm.docs.amd.com/projects/primus/en/latest/04-technical-guides/hybrid-models/kda-guide.html

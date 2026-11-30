@@ -1,0 +1,4 @@
+model,task,seed,steps,length,parameters,seconds,tokens_per_second,exact_accuracy,final_loss,gradient_norm,records,distractors,distance,payload_kind
+gqa,copy,0,30,32,28384,0.3375,22753.57,0.012695,5.859865,1.833755,4,4,8,identifier
+gqa,assoc,0,30,32,28384,0.3686,20834.63,0.046875,7.276545,9.354336,4,4,8,identifier
+gqa,code,0,30,64,34656,0.5056,30381.86,0.30127,4.94883,1.648016,4,4,8,path

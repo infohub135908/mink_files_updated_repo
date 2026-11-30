@@ -1,0 +1,64 @@
+{
+  "available_ram_start": 789315584,
+  "bytes_per_second": 371480.5390013408,
+  "checkpoints": {
+    "after_encode": {
+      "private": 171876352,
+      "rss": 189726720,
+      "uss": 168497152,
+      "vms": 171876352
+    },
+    "after_gc": {
+      "private": 46555136,
+      "rss": 64778240,
+      "uss": 43536384,
+      "vms": 46555136
+    },
+    "after_input_load": {
+      "private": 39321600,
+      "rss": 57139200,
+      "uss": 35905536,
+      "vms": 39321600
+    },
+    "after_tokenizer_load": {
+      "private": 38211584,
+      "rss": 56000512,
+      "uss": 34811904,
+      "vms": 38211584
+    },
+    "fresh_process": {
+      "private": 38182912,
+      "rss": 55795712,
+      "uss": 34676736,
+      "vms": 38182912
+    }
+  },
+  "chunk_size": null,
+  "cpu_count": 16,
+  "date_utc": "2026-11-30T17:49:34Z",
+  "elapsed_seconds": 2.8226942999999665,
+  "input_bytes": 1048576,
+  "input_path": "tokenizer\\benchmarks\\generated\\mixed_1m.bin",
+  "input_sha256": "f62c8d0ebc8e6768e4cfae551bcb98b1a570746da5c485c70bcd06e6fc770604",
+  "mode": "process",
+  "operation": "whole",
+  "outcome": {
+    "output_bytes": 1207128,
+    "reconstruction": "PASS",
+    "source_bytes": 1048576,
+    "tokens": 603564
+  },
+  "peak_process_metrics": {
+    "private": 282198016,
+    "rss": 299782144,
+    "uss": 279601152,
+    "vms": 282198016
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.6",
+  "run_id": "memory-ff033468-cbd4-493e-9cc4-9879bc106994",
+  "token_dtype": "uint16_le",
+  "tokenizer_hash": "73b88f8af68a3ad90c50c50285a1c7429efa3edf5670bbaaf08346944c8a517c",
+  "tracemalloc_peak": null,
+  "vocab_size": 512
+}

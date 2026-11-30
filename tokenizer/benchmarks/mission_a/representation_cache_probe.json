@@ -1,0 +1,67 @@
+{
+  "cache": {
+    "disabled": {
+      "all_outputs_exact": true,
+      "elapsed_seconds": 8.269423299999744,
+      "entries": 0,
+      "hits": 0,
+      "misses": 64,
+      "observed_counts": [
+        [
+          9324,
+          9324
+        ]
+      ],
+      "serialized_budget_bytes": 0,
+      "serialized_used_bytes": 0,
+      "traced_current": 1479944,
+      "traced_peak": 4791145,
+      "workload_documents": 64
+    },
+    "exact_lru_1MiB": {
+      "all_outputs_exact": true,
+      "elapsed_seconds": 0.19695990000036545,
+      "entries": 1,
+      "hits": 63,
+      "misses": 1,
+      "observed_counts": [
+        [
+          9324,
+          9324
+        ]
+      ],
+      "serialized_budget_bytes": 1048576,
+      "serialized_used_bytes": 184216,
+      "traced_current": 1494504,
+      "traced_peak": 3443369,
+      "workload_documents": 64
+    }
+  },
+  "input_document_bytes": 16384,
+  "max_token_id": 510,
+  "representations": {
+    "array_uint16": {
+      "container_bytes": 18728,
+      "payload_bytes": 18648,
+      "traced_current": 18792,
+      "traced_peak": 18792
+    },
+    "mmap_persistent_file": {
+      "payload_bytes": 18648,
+      "traced_current": 1746,
+      "traced_peak": 133358
+    },
+    "packed_bytes": {
+      "container_bytes": 18681,
+      "payload_bytes": 18648,
+      "traced_current": 18745,
+      "traced_peak": 37473
+    },
+    "python_list_reference": {
+      "container_bytes": 74648,
+      "logical_bytes": 18648
+    }
+  },
+  "tokenizer_hash": "73b88f8af68a3ad90c50c50285a1c7429efa3edf5670bbaaf08346944c8a517c",
+  "tokens": 9324
+}

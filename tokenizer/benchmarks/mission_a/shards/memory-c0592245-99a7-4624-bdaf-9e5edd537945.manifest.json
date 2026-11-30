@@ -1,0 +1,25 @@
+{
+  "byte_order": "little",
+  "completed": true,
+  "documents": 16,
+  "format": "mink_token_shard",
+  "ids_bytes": 1207148,
+  "ids_sha256": "495d5122114cd601fdd7f3c91baf5ead4c3d4824a23a09dd86c9dce0f28ced3f",
+  "include_offsets": true,
+  "index_sha256": "22f01a44ba66df3493546e8f9a6e02685b6747cf9162b92e5af0c7d65ad3b134",
+  "max_token_id": 511,
+  "offsets_bytes": 9657184,
+  "offsets_sha256": "faf6b6ba912d746bf011d387ae054b45c5bb140fee40fc8291891bb35b887a12",
+  "shard_id": "memory-c0592245-99a7-4624-bdaf-9e5edd537945",
+  "source_bytes": 1048576,
+  "special_tokens": {
+    "<|bos|>": 1,
+    "<|eos|>": 2,
+    "<|pad|>": 0
+  },
+  "token_dtype": "uint16_le",
+  "tokenizer_hash": "73b88f8af68a3ad90c50c50285a1c7429efa3edf5670bbaaf08346944c8a517c",
+  "tokens": 603574,
+  "version": 1,
+  "vocab_size": 512
+}

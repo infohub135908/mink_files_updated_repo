@@ -1,0 +1,9 @@
+# Prepared only. Do not install or run on the local Windows CPU host.
+# Validate current image digest + FLA commit against AMD Primus documentation at AMD-host allocation.
+container=rocm/primus:v26.2
+rocm_min=7.0
+gpu_arch=gfx942
+python_dependency=flash-linear-attention[rocm]
+installation=pip install --index-url https://download.pytorch.org/whl/rocm7.2 torch && pip install flash-linear-attention[rocm]
+required_layers=KimiDeltaAttention,GatedDeltaNet
+required_validation=official_FLA_Primus_parity_then_custom_hybrid_causality_chunk_boundary_gradient_tests

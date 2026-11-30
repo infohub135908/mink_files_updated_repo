@@ -1,0 +1,8 @@
+condition_id,status,records,distractors,query_distance,sequence_length,distinct_keys,value_vocabulary_size,collision_policy,queries_per_example,evaluation_examples,required_metrics
+short_unique,PLANNED,4,0,4,32,8,32,unique,1,1000,"exact_accuracy;token_accuracy;answer_loss;chance_ci"
+medium_unique,PLANNED,8,8,32,96,16,64,unique,1,1000,"exact_accuracy;token_accuracy;answer_loss;chance_ci"
+long_unique,PLANNED,16,16,128,256,32,128,unique,1,1000,"exact_accuracy;token_accuracy;answer_loss;chance_ci"
+overwrite_last_wins,PLANNED,8,8,32,96,16,64,last_preceding_wins,1,1000,"exact_accuracy;answer_loss;per_collision_breakdown"
+distractor_heavy,PLANNED,8,64,32,160,16,64,unique,1,1000,"exact_accuracy;answer_loss;failure_examples"
+multi_query,PLANNED,8,16,32,128,16,64,unique,multiple,1000,"exact_accuracy;token_accuracy;answer_loss;per_query_breakdown"
+cross_chunk,PLANNED,8,16,128,256,16,64,unique,1,1000,"full_vs_chunk_parity;exact_accuracy;answer_loss"

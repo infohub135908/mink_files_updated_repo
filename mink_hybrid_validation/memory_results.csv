@@ -1,0 +1,6 @@
+candidate,sequence_length,peak_allocated_bytes,peak_reserved_bytes,activation_memory,environment,status,reason
+GQA Transformer control,32,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,CPU math test did not collect comparable GPU allocator metrics
+Pure KDA,2048,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AMD,unmeasured,No AMD execution
+KDA+GQA 3:1,2048,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AMD,unmeasured,No AMD execution
+Pure GDN,2048,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AMD,unmeasured,No AMD execution
+GDN+GQA 3:1,2048,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,AMD,unmeasured,No AMD execution

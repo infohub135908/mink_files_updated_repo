@@ -1,0 +1,11 @@
+{
+  "model": {"vocab_size": 48000, "d_model": 512, "layers": 6, "query_heads": 8, "kv_heads": 2, "head_dim": 64, "ffn_hidden": 1366, "rope": true, "rmsnorm": true, "swiglu": true, "tied_embeddings": true},
+  "analytical_parameters": 41103872,
+  "precision": "bf16",
+  "attention_backend_required": "FlashAttention-2 ROCm; recorded backend must be flash_attn_func or an equivalently verified explicit ROCm FlashAttention kernel",
+  "sequence_lengths": [2048, 4096],
+  "activation_checkpointing": [false, true],
+  "optimizer": "AdamW; report allocated/reserved memory and optimizer-state bytes",
+  "checkpoint": "save, SHA-256, reload, equality/one-step-resume verification",
+  "promotion": "No 300M approval without a passing smoke test, stable pilot, measured data-loader throughput, backend verification, and retrieval gates."
+}

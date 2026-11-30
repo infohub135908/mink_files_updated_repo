@@ -1,0 +1,9 @@
+model,length,batch,parameters,training_seconds,tokens_per_second,rss_delta_bytes,memory_note
+cpr,16,16,40672,0.49739,15440.72,11878400,RSS delta; PyTorch CPU allocator may retain memory
+cpr,32,16,40672,0.59586,25777.85,3657728,RSS delta; PyTorch CPU allocator may retain memory
+cpr,64,16,40672,0.74203,41400.11,8220672,RSS delta; PyTorch CPU allocator may retain memory
+cpr,128,16,40672,1.03742,59223.84,20439040,RSS delta; PyTorch CPU allocator may retain memory
+transformer,16,16,36000,0.16484,46591.93,806912,RSS delta; PyTorch CPU allocator may retain memory
+transformer,32,16,36000,0.22883,67122.78,212992,RSS delta; PyTorch CPU allocator may retain memory
+transformer,64,16,36000,0.41432,74146.25,49152,RSS delta; PyTorch CPU allocator may retain memory
+transformer,128,16,36000,0.89497,68650.25,0,RSS delta; PyTorch CPU allocator may retain memory

@@ -1,0 +1,10 @@
+{
+  "algorithm": "reference_bpe_encoder",
+  "input_bytes": 102400,
+  "merge_passes": 253,
+  "sequence_scans": 18339725,
+  "pair_comparisons": 18295977,
+  "output_list_allocations": 253,
+  "final_tokens": 58652,
+  "seconds": 2.9264325
+}

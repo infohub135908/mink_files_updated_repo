@@ -1,0 +1,6 @@
+candidate,token_budget,validation_cross_entropy,perplexity,environment,status,reason
+GQA Transformer control,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,No shared tokenized corpus validation split or data loader exists
+Pure KDA,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,No FLA candidate installed and no corpus
+KDA+GQA 3:1,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,No FLA candidate installed and no corpus
+Pure GDN,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,No FLA candidate installed and no corpus
+GDN+GQA 3:1,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,local_CPU,unmeasured,No FLA candidate installed and no corpus

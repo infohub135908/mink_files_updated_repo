@@ -1,0 +1,15 @@
+{
+  "status": "PROPOSED; existing MINK GQA configuration is unchanged",
+  "tokenizer_serialization": "mink_tokenizer version 1",
+  "special_token_ids": {"pad": 0, "bos": 1, "eos": 2},
+  "byte_token_id_range": [3, 258],
+  "ordinary_special_string_policy": "ordinary input text is encoded as bytes; control IDs require an explicit allowed_special request",
+  "document_boundary": "caller appends EOS explicitly; tokenizer does not inject EOS by default",
+  "model_requirements": [
+    "model vocab_size must equal tokenizer.vocab_size",
+    "input IDs must be torch.long in [0, vocab_size)",
+    "tied embedding/output weights remain tied",
+    "manifest tokenizer_hash and vocabulary size must be recorded with every training run"
+  ],
+  "synthetic_artifact_note": "mink_hbt_synthetic_v512.json is not approved for MINK training"
+}

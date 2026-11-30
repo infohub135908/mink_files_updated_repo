@@ -1,0 +1,18 @@
+{
+  "captured_on": "2026-11-29",
+  "workspace": "D:\\code\\mink\\mink_final_validation",
+  "git_commit_at_baseline": "6525212adec0b445d98de0cc8d6225515e35ae61",
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.14.0+cpu",
+  "cuda_available": false,
+  "torch_cuda": null,
+  "torch_hip": null,
+  "fla_installed": false,
+  "triton_installed": false,
+  "flash_attn_installed": false,
+  "limitations": [
+    "No AMD GPU or HIP runtime is available.",
+    "No GPU throughput, BF16, memory, kernel, or model-quality result may be inferred from this environment."
+  ]
+}

@@ -1,0 +1,4 @@
+documents,lookups,seconds,lookups_per_second,mean_microseconds,index_records_read,offset_records_read,index_records_per_lookup
+500,103,0.046409,2219.41,450.57,103,103,1.0
+2000,103,0.046868,2197.66,455.03,103,103,1.0
+8000,103,0.048754,2112.66,473.34,103,103,1.0

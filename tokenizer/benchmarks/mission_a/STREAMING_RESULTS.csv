@@ -1,0 +1,8 @@
+case,status,reference_parity,round_trip,notes
+five_document_adversarial_suite,PASS,PASS,PASS,empty one-byte invalid-byte unicode-special-looking and 5000-random-byte documents
+reference_vs_fast_document_stream,PASS,PASS,PASS,each callback IDs and offsets equals ByteBPETokenizer reference and Fast BPE direct result
+complete_persistent_shard,PASS,PASS,PASS,read back IDs offsets and source reconstruction per document
+resume_after_durable_prefix,PASS,PASS,PASS,partial first document then resumed contiguous prefix without duplication
+truncated_ids_file,PASS,N/A,N/A,checksum verification rejects corruption
+uint16_uint32_boundary,PASS,N/A,N/A,48000 uses uint16; 65536 uses uint32; above uint32 rejected
+within_document_arbitrary_split,FAIL_EXPECTED,FAIL_EXPECTED,N/A,learned BPE piece has different IDs when split independently; unsupported by design

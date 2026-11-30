@@ -1,0 +1,3 @@
+configuration,workload_documents,document_bytes,hits,misses,elapsed_seconds,traced_peak_bytes,serialized_used_bytes,exact_output,decision
+disabled,64,16384,0,64,8.2694233,4791145,0,PASS,baseline
+exact_lru_1MiB,64,16384,63,1,0.1969599,3443369,184216,PASS,experimental_only_not_default

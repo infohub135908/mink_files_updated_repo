@@ -1,0 +1,1076 @@
+The mink_english_scheduler_0_a75bb258ff124298 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_1_752d1ac0805570a9(path: str, timeout_ms: int = 2) -> dict[str, object]:
+	return {'path': path, 'id': '752d1ac0805570a9'}
+std::vector<uint8_t> mink_cpp_scheduler_2_de35a5bd2eb99287; if (mink_cpp_scheduler_2_de35a5bd2eb99287.size() > 0) return static_cast<int>(mink_cpp_scheduler_2_de35a5bd2eb99287.size());
+pub fn mink_rust_scheduler_3_ddfd4745dfb32d3f(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_4_e73e8c96d439009b(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_5_7fee0b3d8c726ea7<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 656872f05ed1beca --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_7_c2e9b677b7b6ba51' | Select-Object Name,Length
+SELECT mink_sql_scheduler_8_3916e9558c79de12, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-09' GROUP BY mink_sql_scheduler_8_3916e9558c79de12;
+{"id":"mink_json_scheduler_9_0d6dd5ec9330771c","retry":1,"hash":"0d6dd5ec9330771c","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_10_18f8da8f9b05cb6e
+timeout_ms: 11
+<section data-id="mink_html_scheduler_11_ec081526d563e8bb"><code>ec081526d563e8bb</code></section>
+mov rax, qword ptr [rbp-0x0c]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_13=2.0e-5; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_14_4a1ff79b91391115/logs/worker-14.log C:\MINK\mink_path_scheduler_14_4a1ff79b91391115\config.toml
+https://api.example.invalid:8015/v1/mink_network_scheduler_15_755f89a6d2d0c5cf?trace=755f89a6d2d0c5cf; [2001:db8::15]:443
+0x69da8caa7ad8052d6f3ce17073232abc 0b00111011011110110011010000000001 sha256:69da8caa7ad8052d
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_17_46b37e4f0199c424 é
+very_long_mink_identifier_scheduler_18_2c5e15af3633644c_with_multiple_semantic_segments::submodule::parseHTTPResponse_v5
+Error E4019: mink_mixed_scheduler_19_771d99538f50a6e3; inspect /etc/mink/771d99538f50a6e3.toml then run minkctl diagnose --json.
+The mink_english_scheduler_20_24a3f60fde720020 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_21_d4454517d94dd99b(path: str, timeout_ms: int = 22) -> dict[str, object]:
+	return {'path': path, 'id': 'd4454517d94dd99b'}
+std::vector<uint8_t> mink_cpp_scheduler_22_37c1e6fa72c3b581; if (mink_cpp_scheduler_22_37c1e6fa72c3b581.size() > 0) return static_cast<int>(mink_cpp_scheduler_22_37c1e6fa72c3b581.size());
+pub fn mink_rust_scheduler_23_84242ad1bb08d2c0(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_24_48b9bac30c427ff5(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_25_94ee06aed0fffb75<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 7719dd998f1fe8a9 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_27_ba1bbf7971f029db' | Select-Object Name,Length
+SELECT mink_sql_scheduler_28_779d0a3b8205287b, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-01' GROUP BY mink_sql_scheduler_28_779d0a3b8205287b;
+{"id":"mink_json_scheduler_29_b201ad5e9a052cab","retry":5,"hash":"b201ad5e9a052cab","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_30_6d42dd20434ddb16
+timeout_ms: 31
+<section data-id="mink_html_scheduler_31_d78e94a2111470ce"><code>d78e94a2111470ce</code></section>
+mov rax, qword ptr [rbp-0x20]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_14=2.0e-7; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_34_785457e2a18b0bb1/logs/worker-2.log C:\MINK\mink_path_scheduler_34_785457e2a18b0bb1\config.toml
+https://api.example.invalid:8035/v1/mink_network_scheduler_35_16c83839f0e2a28e?trace=16c83839f0e2a28e; [2001:db8::35]:443
+0x818420c0af3fd4b44090344ef8c835f9 0b11110100100100110001110001010111 sha256:818420c0af3fd4b4
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_37_4bf61d3e6efbd1da é
+very_long_mink_identifier_scheduler_38_bb29e02c003e817c_with_multiple_semantic_segments::submodule::parseHTTPResponse_v12
+Error E4039: mink_mixed_scheduler_39_1e47601ad61041df; inspect /etc/mink/1e47601ad61041df.toml then run minkctl diagnose --json.
+The mink_english_scheduler_40_2ff58a132df26a19 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_41_96eea435ba2d4667(path: str, timeout_ms: int = 42) -> dict[str, object]:
+	return {'path': path, 'id': '96eea435ba2d4667'}
+std::vector<uint8_t> mink_cpp_scheduler_42_16fc3e88de5a48df; if (mink_cpp_scheduler_42_16fc3e88de5a48df.size() > 0) return static_cast<int>(mink_cpp_scheduler_42_16fc3e88de5a48df.size());
+pub fn mink_rust_scheduler_43_ee962e8173c9480e(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_44_4ca444f0b721d7a9(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_45_dcd0c23f7b7bea4b<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id ce28b53ed709fd9f --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_47_0e212ffd68af3315' | Select-Object Name,Length
+SELECT mink_sql_scheduler_48_181e6624f11244e8, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-21' GROUP BY mink_sql_scheduler_48_181e6624f11244e8;
+{"id":"mink_json_scheduler_49_5e32ef98bea45e73","retry":1,"hash":"5e32ef98bea45e73","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_50_d2151d69cc7e1535
+timeout_ms: 51
+<section data-id="mink_html_scheduler_51_a4adbb1728036243"><code>a4adbb1728036243</code></section>
+mov rax, qword ptr [rbp-0x34]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_15=2.0e-9; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_54_c1e6f5d178057dcc/logs/worker-22.log C:\MINK\mink_path_scheduler_54_c1e6f5d178057dcc\config.toml
+https://api.example.invalid:8055/v1/mink_network_scheduler_55_1cdaef69655c5c8f?trace=1cdaef69655c5c8f; [2001:db8::55]:443
+0xaf24de8de4cd3c031a1300aec70740b4 0b10010101110001000111010000010111 sha256:af24de8de4cd3c03
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_57_25919c99c40b9764 é
+very_long_mink_identifier_scheduler_58_2c6889754d53a513_with_multiple_semantic_segments::submodule::parseHTTPResponse_v6
+Error E4059: mink_mixed_scheduler_59_8ea399366146b9fe; inspect /etc/mink/8ea399366146b9fe.toml then run minkctl diagnose --json.
+The mink_english_scheduler_60_41f61f25596b6c78 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_61_75f83e3c548b183d(path: str, timeout_ms: int = 62) -> dict[str, object]:
+	return {'path': path, 'id': '75f83e3c548b183d'}
+std::vector<uint8_t> mink_cpp_scheduler_62_3e1329ff87873f19; if (mink_cpp_scheduler_62_3e1329ff87873f19.size() > 0) return static_cast<int>(mink_cpp_scheduler_62_3e1329ff87873f19.size());
+pub fn mink_rust_scheduler_63_99842081df87fc1c(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_64_8fd854d16ac252c5(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_65_f5440b9a752f4ce7<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id b396c6bac7a383bf --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_67_64a7194591e3eb46' | Select-Object Name,Length
+SELECT mink_sql_scheduler_68_43b608cbed70dc70, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-13' GROUP BY mink_sql_scheduler_68_43b608cbed70dc70;
+{"id":"mink_json_scheduler_69_db576429680f445a","retry":5,"hash":"db576429680f445a","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_70_e5c0ece167725dd0
+timeout_ms: 71
+<section data-id="mink_html_scheduler_71_ae2ac3308f9f0202"><code>ae2ac3308f9f0202</code></section>
+mov rax, qword ptr [rbp-0x48]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_16=2.0e-2; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_74_0482cb3bd4cabf61/logs/worker-10.log C:\MINK\mink_path_scheduler_74_0482cb3bd4cabf61\config.toml
+https://api.example.invalid:8075/v1/mink_network_scheduler_75_6c9de8aee8f471c8?trace=6c9de8aee8f471c8; [2001:db8::75]:443
+0x63bda1d8ecfc43c809e792fdd6464890 0b11011111110000011010101101010111 sha256:63bda1d8ecfc43c8
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_77_5b750b650125c444 é
+very_long_mink_identifier_scheduler_78_45e9e6df5e4f3ba5_with_multiple_semantic_segments::submodule::parseHTTPResponse_v0
+Error E4079: mink_mixed_scheduler_79_9cdb6f7523602512; inspect /etc/mink/9cdb6f7523602512.toml then run minkctl diagnose --json.
+The mink_english_scheduler_80_8cd50fbdfefbd812 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_81_e8e13bd08513d259(path: str, timeout_ms: int = 82) -> dict[str, object]:
+	return {'path': path, 'id': 'e8e13bd08513d259'}
+std::vector<uint8_t> mink_cpp_scheduler_82_af5f41c17941ac16; if (mink_cpp_scheduler_82_af5f41c17941ac16.size() > 0) return static_cast<int>(mink_cpp_scheduler_82_af5f41c17941ac16.size());
+pub fn mink_rust_scheduler_83_f43b13ebc6c3770e(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_84_2c4b00f9bec86b2b(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_85_863caccd356f0a51<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 267a5da0ec83d37f --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_87_4cb0cfb3530edafb' | Select-Object Name,Length
+SELECT mink_sql_scheduler_88_a8c85703d06d6dd9, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-05' GROUP BY mink_sql_scheduler_88_a8c85703d06d6dd9;
+{"id":"mink_json_scheduler_89_e3a85f1f91b12ece","retry":1,"hash":"e3a85f1f91b12ece","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_90_3e68968435404f8b
+timeout_ms: 91
+<section data-id="mink_html_scheduler_91_036f898889e80de0"><code>036f898889e80de0</code></section>
+mov rax, qword ptr [rbp-0x5c]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_17=2.0e-4; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_94_756aa795c4e673f1/logs/worker-30.log C:\MINK\mink_path_scheduler_94_756aa795c4e673f1\config.toml
+https://api.example.invalid:8095/v1/mink_network_scheduler_95_162fbb416c783a7b?trace=162fbb416c783a7b; [2001:db8::95]:443
+0x442291768fc82594680a278cf129d472 0b11100010111011110100111110010110 sha256:442291768fc82594
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_0_7d4905f9d092c8ee é
+very_long_mink_identifier_scheduler_1_80cdc7dcf5c00943_with_multiple_semantic_segments::submodule::parseHTTPResponse_v7
+Error E4099: mink_mixed_scheduler_2_f8292b81d834fdce; inspect /etc/mink/f8292b81d834fdce.toml then run minkctl diagnose --json.
+The mink_english_scheduler_3_ad00ec57106e484d preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_4_34bc6256ee89b9d9(path: str, timeout_ms: int = 102) -> dict[str, object]:
+	return {'path': path, 'id': '34bc6256ee89b9d9'}
+std::vector<uint8_t> mink_cpp_scheduler_5_3181bcb6ec9338d0; if (mink_cpp_scheduler_5_3181bcb6ec9338d0.size() > 0) return static_cast<int>(mink_cpp_scheduler_5_3181bcb6ec9338d0.size());
+pub fn mink_rust_scheduler_6_6b5a2cb7d92d398b(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_7_338feac3ba81392b(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_8_5a5150fe50205523<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id a5c820b64a6cd508 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_10_210c337e7fb89379' | Select-Object Name,Length
+SELECT mink_sql_scheduler_11_ea93dba55bf3bbe6, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-25' GROUP BY mink_sql_scheduler_11_ea93dba55bf3bbe6;
+{"id":"mink_json_scheduler_12_7b9f3b13e67b6dbe","retry":5,"hash":"7b9f3b13e67b6dbe","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_13_8346cdc096a2d3a7
+timeout_ms: 111
+<section data-id="mink_html_scheduler_14_a71a75ec6254545c"><code>a71a75ec6254545c</code></section>
+mov rax, qword ptr [rbp-0x70]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_18=2.0e-6; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_17_28cd379e30287bda/logs/worker-18.log C:\MINK\mink_path_scheduler_17_28cd379e30287bda\config.toml
+https://api.example.invalid:8115/v1/mink_network_scheduler_18_0155ea1c40e5ac7c?trace=0155ea1c40e5ac7c; [2001:db8::115]:443
+0x6ffc2028c181cf4e3a4fd982481a0e1c 0b01111010010000000101011001010110 sha256:6ffc2028c181cf4e
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_20_02d2600efad14f4e é
+very_long_mink_identifier_scheduler_21_91d65a4f6dc39c7d_with_multiple_semantic_segments::submodule::parseHTTPResponse_v1
+Error E4119: mink_mixed_scheduler_22_249a10cd5852a40b; inspect /etc/mink/249a10cd5852a40b.toml then run minkctl diagnose --json.
+The mink_english_scheduler_23_b0dc2885706f3692 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_24_6088a3b3efd27d4c(path: str, timeout_ms: int = 122) -> dict[str, object]:
+	return {'path': path, 'id': '6088a3b3efd27d4c'}
+std::vector<uint8_t> mink_cpp_scheduler_25_944998935cc45835; if (mink_cpp_scheduler_25_944998935cc45835.size() > 0) return static_cast<int>(mink_cpp_scheduler_25_944998935cc45835.size());
+pub fn mink_rust_scheduler_26_81b1d8a8148c780e(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_27_17c0db997361a649(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_28_519ec3aa8e6cea2e<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 9e4a16407910d863 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_30_f98a36929dc83d6d' | Select-Object Name,Length
+SELECT mink_sql_scheduler_31_58ef4c9826a7f037, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-17' GROUP BY mink_sql_scheduler_31_58ef4c9826a7f037;
+{"id":"mink_json_scheduler_32_3d7c09ca60cff742","retry":1,"hash":"3d7c09ca60cff742","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_33_6a9757f17f3a3ed4
+timeout_ms: 131
+<section data-id="mink_html_scheduler_34_4c83c461b7468f67"><code>4c83c461b7468f67</code></section>
+mov rax, qword ptr [rbp-0x84]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_0=2.0e-8; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_37_1809518b95977541/logs/worker-6.log C:\MINK\mink_path_scheduler_37_1809518b95977541\config.toml
+https://api.example.invalid:8135/v1/mink_network_scheduler_38_443000006ae2fa8a?trace=443000006ae2fa8a; [2001:db8::135]:443
+0x3facd4355190733660fe2d67f7fa9e0b 0b01101010101110100000011110010110 sha256:3facd43551907336
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_40_50526c86e3521ff0 é
+very_long_mink_identifier_scheduler_41_57335c5c5bb54bda_with_multiple_semantic_segments::submodule::parseHTTPResponse_v8
+Error E4139: mink_mixed_scheduler_42_f4f4397fd43b77bf; inspect /etc/mink/f4f4397fd43b77bf.toml then run minkctl diagnose --json.
+The mink_english_scheduler_43_b8b41d8a74001959 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_44_0907e4b95dc63bce(path: str, timeout_ms: int = 142) -> dict[str, object]:
+	return {'path': path, 'id': '0907e4b95dc63bce'}
+std::vector<uint8_t> mink_cpp_scheduler_45_868defc796b04f8d; if (mink_cpp_scheduler_45_868defc796b04f8d.size() > 0) return static_cast<int>(mink_cpp_scheduler_45_868defc796b04f8d.size());
+pub fn mink_rust_scheduler_46_a7e46cb5ecb2827c(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_47_85bddf71ec95dd97(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_48_672314273abf46bc<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id a50daed483a4e050 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_50_51649f965ac6f1a2' | Select-Object Name,Length
+SELECT mink_sql_scheduler_51_33b4a2632156b353, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-09' GROUP BY mink_sql_scheduler_51_33b4a2632156b353;
+{"id":"mink_json_scheduler_52_ea105bdfef012ff4","retry":5,"hash":"ea105bdfef012ff4","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_53_c2ab938c6bdd014a
+timeout_ms: 151
+<section data-id="mink_html_scheduler_54_a3561e2a78d67822"><code>a3561e2a78d67822</code></section>
+mov rax, qword ptr [rbp-0x98]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_1=2.0e-1; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_57_b20eec7bc5935e23/logs/worker-26.log C:\MINK\mink_path_scheduler_57_b20eec7bc5935e23\config.toml
+https://api.example.invalid:8155/v1/mink_network_scheduler_58_bcbfc6dfc5365647?trace=bcbfc6dfc5365647; [2001:db8::155]:443
+0xf6cb8ea7dafb23fa276752c2257d0b9d 0b00100101011101011100011011110010 sha256:f6cb8ea7dafb23fa
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_60_e105f278b8d8bab1 é
+very_long_mink_identifier_scheduler_61_c30f11e2fdaa3bb9_with_multiple_semantic_segments::submodule::parseHTTPResponse_v2
+Error E4159: mink_mixed_scheduler_62_5d32a6dabead225e; inspect /etc/mink/5d32a6dabead225e.toml then run minkctl diagnose --json.
+The mink_english_scheduler_63_d69fde66df22e4d7 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_64_70b480a2897ffbbf(path: str, timeout_ms: int = 162) -> dict[str, object]:
+	return {'path': path, 'id': '70b480a2897ffbbf'}
+std::vector<uint8_t> mink_cpp_scheduler_65_b2f87501da7cbaf6; if (mink_cpp_scheduler_65_b2f87501da7cbaf6.size() > 0) return static_cast<int>(mink_cpp_scheduler_65_b2f87501da7cbaf6.size());
+pub fn mink_rust_scheduler_66_71723b4fa0b66ead(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_67_730af16de737ec59(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_68_f6dc52f8df390248<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id ce845d352e64a8cd --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_70_1923d010dde9b35e' | Select-Object Name,Length
+SELECT mink_sql_scheduler_71_252b73617451f872, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-01' GROUP BY mink_sql_scheduler_71_252b73617451f872;
+{"id":"mink_json_scheduler_72_bb1426df88fa6c80","retry":1,"hash":"bb1426df88fa6c80","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_73_d9c96502b9f8d9e0
+timeout_ms: 171
+<section data-id="mink_html_scheduler_74_3e19710b09877dc5"><code>3e19710b09877dc5</code></section>
+mov rax, qword ptr [rbp-0xac]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_2=2.0e-3; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_77_40c21d6e6f303c6e/logs/worker-14.log C:\MINK\mink_path_scheduler_77_40c21d6e6f303c6e\config.toml
+https://api.example.invalid:8175/v1/mink_network_scheduler_78_6160ad3fdd8f023a?trace=6160ad3fdd8f023a; [2001:db8::175]:443
+0x9f8b70df49e0c3fa9b3c9335abd3f9b4 0b00111011100101101100011001111010 sha256:9f8b70df49e0c3fa
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_80_29b54d8fc70750e3 é
+very_long_mink_identifier_scheduler_81_5bf02215477ce334_with_multiple_semantic_segments::submodule::parseHTTPResponse_v9
+Error E4179: mink_mixed_scheduler_82_79e4e7c3a11aaf2e; inspect /etc/mink/79e4e7c3a11aaf2e.toml then run minkctl diagnose --json.
+The mink_english_scheduler_83_250a5cdedb239108 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_84_0ca2d5e503923f78(path: str, timeout_ms: int = 182) -> dict[str, object]:
+	return {'path': path, 'id': '0ca2d5e503923f78'}
+std::vector<uint8_t> mink_cpp_scheduler_85_a4276d0bb2ab6e81; if (mink_cpp_scheduler_85_a4276d0bb2ab6e81.size() > 0) return static_cast<int>(mink_cpp_scheduler_85_a4276d0bb2ab6e81.size());
+pub fn mink_rust_scheduler_86_8380d1c81eb2fa86(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_87_161cb6b55450b59d(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_88_3a7470b0a3df8fcd<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 189bda6423e19f05 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_90_4ccfaac6c0f5c8af' | Select-Object Name,Length
+SELECT mink_sql_scheduler_91_1ffae8789a63f660, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-21' GROUP BY mink_sql_scheduler_91_1ffae8789a63f660;
+{"id":"mink_json_scheduler_92_022c49b70ddc67e1","retry":5,"hash":"022c49b70ddc67e1","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_93_f65392aa3d2fd817
+timeout_ms: 191
+<section data-id="mink_html_scheduler_94_f767c2a6904fbab2"><code>f767c2a6904fbab2</code></section>
+mov rax, qword ptr [rbp-0xc0]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_3=2.0e-5; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_0_e018e20998bb3d70/logs/worker-2.log C:\MINK\mink_path_scheduler_0_e018e20998bb3d70\config.toml
+https://api.example.invalid:8195/v1/mink_network_scheduler_1_05a3e47dc65641d6?trace=05a3e47dc65641d6; [2001:db8::195]:443
+0x3c93fa8b61adc8b8aa70d06721d8d766 0b01110010000000111111001111010111 sha256:3c93fa8b61adc8b8
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_3_8c648881db7a1b7f é
+very_long_mink_identifier_scheduler_4_6c1ab0995b683d62_with_multiple_semantic_segments::submodule::parseHTTPResponse_v3
+Error E4199: mink_mixed_scheduler_5_5c02f92b6f2a8d1d; inspect /etc/mink/5c02f92b6f2a8d1d.toml then run minkctl diagnose --json.
+The mink_english_scheduler_6_63bcebe6ecb576ce preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_7_bd42b7fd7a8242bd(path: str, timeout_ms: int = 202) -> dict[str, object]:
+	return {'path': path, 'id': 'bd42b7fd7a8242bd'}
+std::vector<uint8_t> mink_cpp_scheduler_8_6a20907cae3332f7; if (mink_cpp_scheduler_8_6a20907cae3332f7.size() > 0) return static_cast<int>(mink_cpp_scheduler_8_6a20907cae3332f7.size());
+pub fn mink_rust_scheduler_9_62a767e51206613f(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_10_e5d49452ecc96f74(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_11_40165b19bfe9af1c<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id a6df4b5d647d11f4 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_13_b4020fb8316214ef' | Select-Object Name,Length
+SELECT mink_sql_scheduler_14_741414206bf0769d, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-13' GROUP BY mink_sql_scheduler_14_741414206bf0769d;
+{"id":"mink_json_scheduler_15_53977dd15d18e260","retry":1,"hash":"53977dd15d18e260","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_16_d5b9c5a166958d7e
+timeout_ms: 211
+<section data-id="mink_html_scheduler_17_42b9c44ec1b1a700"><code>42b9c44ec1b1a700</code></section>
+mov rax, qword ptr [rbp-0xd4]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_4=2.0e-7; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_20_af53994620a28671/logs/worker-22.log C:\MINK\mink_path_scheduler_20_af53994620a28671\config.toml
+https://api.example.invalid:8215/v1/mink_network_scheduler_21_c17f76597d7a00b5?trace=c17f76597d7a00b5; [2001:db8::215]:443
+0x6e889879a3253417c0eaa37bbba2a302 0b00001001110011010110010000100101 sha256:6e889879a3253417
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_23_e3f8be8b2633ccd9 é
+very_long_mink_identifier_scheduler_24_42936cf73fcde593_with_multiple_semantic_segments::submodule::parseHTTPResponse_v10
+Error E4219: mink_mixed_scheduler_25_89ccbc9abcfca01f; inspect /etc/mink/89ccbc9abcfca01f.toml then run minkctl diagnose --json.
+The mink_english_scheduler_26_dde57f09598f7455 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_27_349cdd413369e83a(path: str, timeout_ms: int = 222) -> dict[str, object]:
+	return {'path': path, 'id': '349cdd413369e83a'}
+std::vector<uint8_t> mink_cpp_scheduler_28_0cf4977fa6213beb; if (mink_cpp_scheduler_28_0cf4977fa6213beb.size() > 0) return static_cast<int>(mink_cpp_scheduler_28_0cf4977fa6213beb.size());
+pub fn mink_rust_scheduler_29_b20feb9b5e1a7759(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_30_a3c162d3dfc0d00f(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_31_9c7115e59edac85d<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 1f3b9ebda3eca57a --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_33_de3056bd5fdc0839' | Select-Object Name,Length
+SELECT mink_sql_scheduler_34_57a0e6b5ea048e10, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-05' GROUP BY mink_sql_scheduler_34_57a0e6b5ea048e10;
+{"id":"mink_json_scheduler_35_eb889aebf068ad3e","retry":5,"hash":"eb889aebf068ad3e","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_36_66fa1b2e71e276ca
+timeout_ms: 231
+<section data-id="mink_html_scheduler_37_699acf55f99802ae"><code>699acf55f99802ae</code></section>
+mov rax, qword ptr [rbp-0xe8]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_5=2.0e-9; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_40_32383174a51968c8/logs/worker-10.log C:\MINK\mink_path_scheduler_40_32383174a51968c8\config.toml
+https://api.example.invalid:8235/v1/mink_network_scheduler_41_34f687f2e186540a?trace=34f687f2e186540a; [2001:db8::235]:443
+0x167668136c3946dad74c3a38f5fc5293 0b11000111111111000001101000011101 sha256:167668136c3946da
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_43_b088942806bb6394 é
+very_long_mink_identifier_scheduler_44_5e9df7ef46dceab7_with_multiple_semantic_segments::submodule::parseHTTPResponse_v4
+Error E4239: mink_mixed_scheduler_45_63aff96460ed4dc4; inspect /etc/mink/63aff96460ed4dc4.toml then run minkctl diagnose --json.
+The mink_english_scheduler_46_693df0b35183d806 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_47_16202423ac999e76(path: str, timeout_ms: int = 242) -> dict[str, object]:
+	return {'path': path, 'id': '16202423ac999e76'}
+std::vector<uint8_t> mink_cpp_scheduler_48_0a81c3e07262a131; if (mink_cpp_scheduler_48_0a81c3e07262a131.size() > 0) return static_cast<int>(mink_cpp_scheduler_48_0a81c3e07262a131.size());
+pub fn mink_rust_scheduler_49_ebf78804dfb4df0d(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_50_25d5110a6430ecd1(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_51_4c93581f408acddf<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 1b4a2ba800f7a748 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_53_74eabc856f3ca925' | Select-Object Name,Length
+SELECT mink_sql_scheduler_54_9fb13dbecc84dccc, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-25' GROUP BY mink_sql_scheduler_54_9fb13dbecc84dccc;
+{"id":"mink_json_scheduler_55_c7539f7ffa0497b0","retry":1,"hash":"c7539f7ffa0497b0","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_56_40e763bcf3154ea3
+timeout_ms: 251
+<section data-id="mink_html_scheduler_57_9a9f198273f59fcf"><code>9a9f198273f59fcf</code></section>
+mov rax, qword ptr [rbp-0xfc]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_6=2.0e-2; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_60_6774ae7d3c3c17d2/logs/worker-30.log C:\MINK\mink_path_scheduler_60_6774ae7d3c3c17d2\config.toml
+https://api.example.invalid:8255/v1/mink_network_scheduler_61_35a495d6cea91016?trace=35a495d6cea91016; [2001:db8::255]:443
+0x5bfd132807048c1fdee6c46a394dfde0 0b00011110010000100001110000101000 sha256:5bfd132807048c1f
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_63_59496c8019a3677a é
+very_long_mink_identifier_scheduler_64_9005c86e1d69f3f7_with_multiple_semantic_segments::submodule::parseHTTPResponse_v11
+Error E4259: mink_mixed_scheduler_65_c319be50b4106bdf; inspect /etc/mink/c319be50b4106bdf.toml then run minkctl diagnose --json.
+The mink_english_scheduler_66_8483e99c439bf1d5 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_67_afed1c5dac3b0789(path: str, timeout_ms: int = 262) -> dict[str, object]:
+	return {'path': path, 'id': 'afed1c5dac3b0789'}
+std::vector<uint8_t> mink_cpp_scheduler_68_8de2a42c7d86217c; if (mink_cpp_scheduler_68_8de2a42c7d86217c.size() > 0) return static_cast<int>(mink_cpp_scheduler_68_8de2a42c7d86217c.size());
+pub fn mink_rust_scheduler_69_2f8e7235fb26bc43(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_70_f5a316f04c9e52e3(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_71_f136d9cbcdb16cf8<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 4a21ab8bac02d3f0 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_73_8699fddfd4c11cc1' | Select-Object Name,Length
+SELECT mink_sql_scheduler_74_91d07e4c07723b02, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-17' GROUP BY mink_sql_scheduler_74_91d07e4c07723b02;
+{"id":"mink_json_scheduler_75_5f9d687fa1b5472f","retry":5,"hash":"5f9d687fa1b5472f","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_76_b8fd2ce9c03b1c6e
+timeout_ms: 271
+<section data-id="mink_html_scheduler_77_b5248094ffaacb7f"><code>b5248094ffaacb7f</code></section>
+mov rax, qword ptr [rbp-0x11]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_7=2.0e-4; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_80_9cdf08a6a631d56e/logs/worker-18.log C:\MINK\mink_path_scheduler_80_9cdf08a6a631d56e\config.toml
+https://api.example.invalid:8275/v1/mink_network_scheduler_81_da7655a896265d78?trace=da7655a896265d78; [2001:db8::275]:443
+0x55b3f557e1f3dd49546429ee3737fa7a 0b00100111110100111000111100100000 sha256:55b3f557e1f3dd49
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_83_3293a3b44760707f é
+very_long_mink_identifier_scheduler_84_ce6c54a3e092c549_with_multiple_semantic_segments::submodule::parseHTTPResponse_v5
+Error E4279: mink_mixed_scheduler_85_8839eef0c482f027; inspect /etc/mink/8839eef0c482f027.toml then run minkctl diagnose --json.
+The mink_english_scheduler_86_79c9f7df212bb122 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_87_ab2ca3fd838d0818(path: str, timeout_ms: int = 282) -> dict[str, object]:
+	return {'path': path, 'id': 'ab2ca3fd838d0818'}
+std::vector<uint8_t> mink_cpp_scheduler_88_f5917f7133e3a2b9; if (mink_cpp_scheduler_88_f5917f7133e3a2b9.size() > 0) return static_cast<int>(mink_cpp_scheduler_88_f5917f7133e3a2b9.size());
+pub fn mink_rust_scheduler_89_02da12733fa42552(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_90_12a845434284263a(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_91_dec41b0247596c15<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id b120a8f940b770e9 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_93_2354ef5d519fd7e7' | Select-Object Name,Length
+SELECT mink_sql_scheduler_94_866501426560e095, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-09' GROUP BY mink_sql_scheduler_94_866501426560e095;
+{"id":"mink_json_scheduler_95_01506f577610aa24","retry":1,"hash":"01506f577610aa24","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_96_f7998015f945f674
+timeout_ms: 291
+<section data-id="mink_html_scheduler_0_957020230ca71974"><code>957020230ca71974</code></section>
+mov rax, qword ptr [rbp-0x25]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_8=2.0e-6; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_3_3484d0123869ceac/logs/worker-6.log C:\MINK\mink_path_scheduler_3_3484d0123869ceac\config.toml
+https://api.example.invalid:8295/v1/mink_network_scheduler_4_18d70bf0acafe6ae?trace=18d70bf0acafe6ae; [2001:db8::295]:443
+0xc591f78d7103310ebd27b0ab8f5edde5 0b01001111000110110011101110101111 sha256:c591f78d7103310e
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_6_a4294ca7b11e61c0 é
+very_long_mink_identifier_scheduler_7_7a0f19502c5419f5_with_multiple_semantic_segments::submodule::parseHTTPResponse_v12
+Error E4299: mink_mixed_scheduler_8_659ec86adf742069; inspect /etc/mink/659ec86adf742069.toml then run minkctl diagnose --json.
+The mink_english_scheduler_9_9a777144588e3e9a preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_10_ec585db9c209d07f(path: str, timeout_ms: int = 302) -> dict[str, object]:
+	return {'path': path, 'id': 'ec585db9c209d07f'}
+std::vector<uint8_t> mink_cpp_scheduler_11_4741f25ec28a707f; if (mink_cpp_scheduler_11_4741f25ec28a707f.size() > 0) return static_cast<int>(mink_cpp_scheduler_11_4741f25ec28a707f.size());
+pub fn mink_rust_scheduler_12_e9e45a7f2d6899f9(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_13_a88399c34171b004(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_14_3d5cf163cb773375<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 181de3614d891bd9 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_16_96d4c5eef0d9f5fc' | Select-Object Name,Length
+SELECT mink_sql_scheduler_17_b54f2b7b017b34bc, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-01' GROUP BY mink_sql_scheduler_17_b54f2b7b017b34bc;
+{"id":"mink_json_scheduler_18_4e7adcef33309802","retry":5,"hash":"4e7adcef33309802","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_19_7a79e45f1a3c4508
+timeout_ms: 311
+<section data-id="mink_html_scheduler_20_a46570e99256dca4"><code>a46570e99256dca4</code></section>
+mov rax, qword ptr [rbp-0x39]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_9=2.0e-8; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_23_c0e254daf1ca42ed/logs/worker-26.log C:\MINK\mink_path_scheduler_23_c0e254daf1ca42ed\config.toml
+https://api.example.invalid:8315/v1/mink_network_scheduler_24_2943a08bd825235d?trace=2943a08bd825235d; [2001:db8::315]:443
+0x8e9f53fa310e4ac06da7a7266a2766ba 0b01101011111011011011001010011010 sha256:8e9f53fa310e4ac0
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_26_d09cbaec6c1c6791 é
+very_long_mink_identifier_scheduler_27_bf579ef07ba5ae6f_with_multiple_semantic_segments::submodule::parseHTTPResponse_v6
+Error E4319: mink_mixed_scheduler_28_4b3cfbd3d37eb9fe; inspect /etc/mink/4b3cfbd3d37eb9fe.toml then run minkctl diagnose --json.
+The mink_english_scheduler_29_dff85c64552386cb preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_30_370985b3668e2670(path: str, timeout_ms: int = 322) -> dict[str, object]:
+	return {'path': path, 'id': '370985b3668e2670'}
+std::vector<uint8_t> mink_cpp_scheduler_31_f54684cbe7fc6da8; if (mink_cpp_scheduler_31_f54684cbe7fc6da8.size() > 0) return static_cast<int>(mink_cpp_scheduler_31_f54684cbe7fc6da8.size());
+pub fn mink_rust_scheduler_32_c034ab07d9e8e9bd(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_33_b6f3ed6d6baa93c2(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_34_4d9c35e3d272ed3a<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id f1103754e373151a --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_36_ab424c31b2ab004c' | Select-Object Name,Length
+SELECT mink_sql_scheduler_37_32070f549b9700af, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-21' GROUP BY mink_sql_scheduler_37_32070f549b9700af;
+{"id":"mink_json_scheduler_38_91799c54e64fe098","retry":1,"hash":"91799c54e64fe098","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_39_e7d1ae96e61161c8
+timeout_ms: 331
+<section data-id="mink_html_scheduler_40_76aa8948f409ffcd"><code>76aa8948f409ffcd</code></section>
+mov rax, qword ptr [rbp-0x4d]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_10=2.0e-1; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_43_44a1a5cbe21254ae/logs/worker-14.log C:\MINK\mink_path_scheduler_43_44a1a5cbe21254ae\config.toml
+https://api.example.invalid:8335/v1/mink_network_scheduler_44_8ed4302aade8bc16?trace=8ed4302aade8bc16; [2001:db8::335]:443
+0x6a02c92997abfa13f85de41cd8eea48d 0b01100001010010111001010100101111 sha256:6a02c92997abfa13
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_46_2b9d86b25e70b7f3 é
+very_long_mink_identifier_scheduler_47_954aef91997df6f4_with_multiple_semantic_segments::submodule::parseHTTPResponse_v0
+Error E4339: mink_mixed_scheduler_48_c0543f1d43507697; inspect /etc/mink/c0543f1d43507697.toml then run minkctl diagnose --json.
+The mink_english_scheduler_49_8f1ae44f6fa8a5f8 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_50_b94bf6004f8488c3(path: str, timeout_ms: int = 342) -> dict[str, object]:
+	return {'path': path, 'id': 'b94bf6004f8488c3'}
+std::vector<uint8_t> mink_cpp_scheduler_51_2ab61252ca464339; if (mink_cpp_scheduler_51_2ab61252ca464339.size() > 0) return static_cast<int>(mink_cpp_scheduler_51_2ab61252ca464339.size());
+pub fn mink_rust_scheduler_52_9de5f4c41919c92b(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_53_178ca5cb84279b55(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_54_ba2400127f04e34e<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 3c80f54c819ae432 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_56_dd33cbd310ff09f8' | Select-Object Name,Length
+SELECT mink_sql_scheduler_57_e5440b9d9a69b10b, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-13' GROUP BY mink_sql_scheduler_57_e5440b9d9a69b10b;
+{"id":"mink_json_scheduler_58_d0c9f7f8dded1a2c","retry":5,"hash":"d0c9f7f8dded1a2c","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_59_cf51577fbfca7304
+timeout_ms: 351
+<section data-id="mink_html_scheduler_60_6106251f596d51bf"><code>6106251f596d51bf</code></section>
+mov rax, qword ptr [rbp-0x61]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_11=2.0e-3; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_63_077b78f802395299/logs/worker-2.log C:\MINK\mink_path_scheduler_63_077b78f802395299\config.toml
+https://api.example.invalid:8355/v1/mink_network_scheduler_64_c0c6676eddb99276?trace=c0c6676eddb99276; [2001:db8::355]:443
+0x2f3a4b9875633f4d0d0c8c0a1ddb0c3f 0b00110000000001010011000101110101 sha256:2f3a4b9875633f4d
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_66_bc760fd27edbc0b5 é
+very_long_mink_identifier_scheduler_67_e40f9d5f0c16edab_with_multiple_semantic_segments::submodule::parseHTTPResponse_v7
+Error E4359: mink_mixed_scheduler_68_732094ea93bf1010; inspect /etc/mink/732094ea93bf1010.toml then run minkctl diagnose --json.
+The mink_english_scheduler_69_096cabb72b9e941e preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_70_d08beee843124ebd(path: str, timeout_ms: int = 362) -> dict[str, object]:
+	return {'path': path, 'id': 'd08beee843124ebd'}
+std::vector<uint8_t> mink_cpp_scheduler_71_04ecc75747fc0e35; if (mink_cpp_scheduler_71_04ecc75747fc0e35.size() > 0) return static_cast<int>(mink_cpp_scheduler_71_04ecc75747fc0e35.size());
+pub fn mink_rust_scheduler_72_f126a9c270e2761b(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_73_008c9678f842e3a7(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_74_4df4b7f42ab143b3<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 7fed0dcc45543ab5 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_76_14c29264c59914d2' | Select-Object Name,Length
+SELECT mink_sql_scheduler_77_cf3e15ff1b9d0ced, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-05' GROUP BY mink_sql_scheduler_77_cf3e15ff1b9d0ced;
+{"id":"mink_json_scheduler_78_9886e2eaea3eeb01","retry":1,"hash":"9886e2eaea3eeb01","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_79_8a431039bb3fc568
+timeout_ms: 371
+<section data-id="mink_html_scheduler_80_a6bfb732811927cc"><code>a6bfb732811927cc</code></section>
+mov rax, qword ptr [rbp-0x75]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_12=2.0e-5; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_83_036791904188a648/logs/worker-22.log C:\MINK\mink_path_scheduler_83_036791904188a648\config.toml
+https://api.example.invalid:8375/v1/mink_network_scheduler_84_8a4fe737e40a0c6f?trace=8a4fe737e40a0c6f; [2001:db8::375]:443
+0xa581a13f65fd62a550ac3d206eac30d2 0b01000101111000111110111101001000 sha256:a581a13f65fd62a5
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_86_6aeb5bd083c29ff9 é
+very_long_mink_identifier_scheduler_87_bc50054edfdcde67_with_multiple_semantic_segments::submodule::parseHTTPResponse_v1
+Error E4379: mink_mixed_scheduler_88_f7415565175ef56c; inspect /etc/mink/f7415565175ef56c.toml then run minkctl diagnose --json.
+The mink_english_scheduler_89_c94a520fc2532c71 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_90_a425da38250d4656(path: str, timeout_ms: int = 382) -> dict[str, object]:
+	return {'path': path, 'id': 'a425da38250d4656'}
+std::vector<uint8_t> mink_cpp_scheduler_91_be8d9c0943ea5420; if (mink_cpp_scheduler_91_be8d9c0943ea5420.size() > 0) return static_cast<int>(mink_cpp_scheduler_91_be8d9c0943ea5420.size());
+pub fn mink_rust_scheduler_92_e8bc1b3c65675036(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_93_22fdfa6ad1b7601f(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_94_6c1c3bf56cde1252<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 897576301ae3c09e --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_96_e06f860d2659d1ff' | Select-Object Name,Length
+SELECT mink_sql_scheduler_0_db3e27eae8f9b6be, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-25' GROUP BY mink_sql_scheduler_0_db3e27eae8f9b6be;
+{"id":"mink_json_scheduler_1_46e16da227162cd4","retry":5,"hash":"46e16da227162cd4","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_2_b398ee8d1baf74cb
+timeout_ms: 391
+<section data-id="mink_html_scheduler_3_401e838ae5078f41"><code>401e838ae5078f41</code></section>
+mov rax, qword ptr [rbp-0x89]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_13=2.0e-7; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_6_903d4e786bbcf4a9/logs/worker-10.log C:\MINK\mink_path_scheduler_6_903d4e786bbcf4a9\config.toml
+https://api.example.invalid:8395/v1/mink_network_scheduler_7_443dc361676afc28?trace=443dc361676afc28; [2001:db8::395]:443
+0xdab00dae904cbb0c1edf56cdad503af5 0b10110110100101111010000011011001 sha256:dab00dae904cbb0c
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_9_4182b8c342f9689f é
+very_long_mink_identifier_scheduler_10_0d99b6919dfab38e_with_multiple_semantic_segments::submodule::parseHTTPResponse_v8
+Error E4399: mink_mixed_scheduler_11_be25c29718c0c859; inspect /etc/mink/be25c29718c0c859.toml then run minkctl diagnose --json.
+The mink_english_scheduler_12_68d083262cf0c4dd preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_13_c2b9569de2c95a0c(path: str, timeout_ms: int = 402) -> dict[str, object]:
+	return {'path': path, 'id': 'c2b9569de2c95a0c'}
+std::vector<uint8_t> mink_cpp_scheduler_14_ccc5902e74238603; if (mink_cpp_scheduler_14_ccc5902e74238603.size() > 0) return static_cast<int>(mink_cpp_scheduler_14_ccc5902e74238603.size());
+pub fn mink_rust_scheduler_15_ddfdae0ad3ed39de(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_16_d9a0d73164622247(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_17_3ece47b84697a81c<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 5fe49bbaf857b34c --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_19_0c1ffc20571cc2c1' | Select-Object Name,Length
+SELECT mink_sql_scheduler_20_c24cddf0a0136acd, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-17' GROUP BY mink_sql_scheduler_20_c24cddf0a0136acd;
+{"id":"mink_json_scheduler_21_306b45443e61691b","retry":1,"hash":"306b45443e61691b","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_22_a1e6d36845490973
+timeout_ms: 411
+<section data-id="mink_html_scheduler_23_6c7f34c1c0e91f07"><code>6c7f34c1c0e91f07</code></section>
+mov rax, qword ptr [rbp-0x9d]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_14=2.0e-9; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_26_b341e10b3158218a/logs/worker-30.log C:\MINK\mink_path_scheduler_26_b341e10b3158218a\config.toml
+https://api.example.invalid:8415/v1/mink_network_scheduler_27_ecf37b59b1df1465?trace=ecf37b59b1df1465; [2001:db8::415]:443
+0xf95c6f658275820b88320042b939af72 0b11100010011000000000011000100101 sha256:f95c6f658275820b
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_29_a8564e384b16e980 é
+very_long_mink_identifier_scheduler_30_fd5f0893785ec757_with_multiple_semantic_segments::submodule::parseHTTPResponse_v2
+Error E4419: mink_mixed_scheduler_31_460a67e24c3913bd; inspect /etc/mink/460a67e24c3913bd.toml then run minkctl diagnose --json.
+The mink_english_scheduler_32_5dc3a1580745b02c preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_33_ed630eec1e89bb09(path: str, timeout_ms: int = 422) -> dict[str, object]:
+	return {'path': path, 'id': 'ed630eec1e89bb09'}
+std::vector<uint8_t> mink_cpp_scheduler_34_28a1c9c2c0e38a43; if (mink_cpp_scheduler_34_28a1c9c2c0e38a43.size() > 0) return static_cast<int>(mink_cpp_scheduler_34_28a1c9c2c0e38a43.size());
+pub fn mink_rust_scheduler_35_60502bb72c3de2d2(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_36_d92e3d14d3cf2d45(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_37_075a8e1ba8ac3a8d<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id f37d861ad0db1903 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_39_7a4b6b5a0ad73a5b' | Select-Object Name,Length
+SELECT mink_sql_scheduler_40_e1f374485db681c7, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-09' GROUP BY mink_sql_scheduler_40_e1f374485db681c7;
+{"id":"mink_json_scheduler_41_4b17b267fa39be19","retry":5,"hash":"4b17b267fa39be19","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_42_9b3369282ceadb7c
+timeout_ms: 431
+<section data-id="mink_html_scheduler_43_dbbb16c460045c17"><code>dbbb16c460045c17</code></section>
+mov rax, qword ptr [rbp-0xb1]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_15=2.0e-2; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_46_2b1c7bc0f03f72cb/logs/worker-18.log C:\MINK\mink_path_scheduler_46_2b1c7bc0f03f72cb\config.toml
+https://api.example.invalid:8435/v1/mink_network_scheduler_47_8368708e33c2195e?trace=8368708e33c2195e; [2001:db8::435]:443
+0x77aca50db642287d69cceb0251efa58f 0b11110101000010110101110001111111 sha256:77aca50db642287d
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_49_b5dd849ed168dc28 é
+very_long_mink_identifier_scheduler_50_615387d4fb1fb2ba_with_multiple_semantic_segments::submodule::parseHTTPResponse_v9
+Error E4439: mink_mixed_scheduler_51_f259967693497760; inspect /etc/mink/f259967693497760.toml then run minkctl diagnose --json.
+The mink_english_scheduler_52_42bf0a57ca393a6e preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_53_3e73a06911c48d09(path: str, timeout_ms: int = 442) -> dict[str, object]:
+	return {'path': path, 'id': '3e73a06911c48d09'}
+std::vector<uint8_t> mink_cpp_scheduler_54_e2d2b93af933a0db; if (mink_cpp_scheduler_54_e2d2b93af933a0db.size() > 0) return static_cast<int>(mink_cpp_scheduler_54_e2d2b93af933a0db.size());
+pub fn mink_rust_scheduler_55_b173e79e960c35b3(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_56_0b3b62581fa7541a(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_57_c2b11d8d53ab133d<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id f091477cf94110fa --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_59_c5cd3c79ba8937f0' | Select-Object Name,Length
+SELECT mink_sql_scheduler_60_5180490e346787c6, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-01' GROUP BY mink_sql_scheduler_60_5180490e346787c6;
+{"id":"mink_json_scheduler_61_ffc6fb3e35cb0547","retry":1,"hash":"ffc6fb3e35cb0547","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_62_90e79e166f49f846
+timeout_ms: 451
+<section data-id="mink_html_scheduler_63_9cf324469b8c1533"><code>9cf324469b8c1533</code></section>
+mov rax, qword ptr [rbp-0xc5]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_16=2.0e-4; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_66_0b8884eb6bd6e11a/logs/worker-6.log C:\MINK\mink_path_scheduler_66_0b8884eb6bd6e11a\config.toml
+https://api.example.invalid:8455/v1/mink_network_scheduler_67_58055543c9e055c9?trace=58055543c9e055c9; [2001:db8::455]:443
+0x141778034b0aa663b69c39dd2aaabed2 0b01101011100001001101111000111101 sha256:141778034b0aa663
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_69_e72937631bdb6c96 é
+very_long_mink_identifier_scheduler_70_1afd1b8fece17f6c_with_multiple_semantic_segments::submodule::parseHTTPResponse_v3
+Error E4459: mink_mixed_scheduler_71_2ee1720e42a111de; inspect /etc/mink/2ee1720e42a111de.toml then run minkctl diagnose --json.
+The mink_english_scheduler_72_6905cd1ebdb3595e preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_73_78bdc103ec25d515(path: str, timeout_ms: int = 462) -> dict[str, object]:
+	return {'path': path, 'id': '78bdc103ec25d515'}
+std::vector<uint8_t> mink_cpp_scheduler_74_3c692a7c15d39d84; if (mink_cpp_scheduler_74_3c692a7c15d39d84.size() > 0) return static_cast<int>(mink_cpp_scheduler_74_3c692a7c15d39d84.size());
+pub fn mink_rust_scheduler_75_2daa73e0f559f5b7(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_76_b38ca8c4686134fc(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_77_30018716c7accb92<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 4058da33ea2a6b16 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_79_097413bcf71a9f00' | Select-Object Name,Length
+SELECT mink_sql_scheduler_80_357aa7c1a168de3b, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-21' GROUP BY mink_sql_scheduler_80_357aa7c1a168de3b;
+{"id":"mink_json_scheduler_81_6f4c4f76a42c05d1","retry":5,"hash":"6f4c4f76a42c05d1","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_82_03db1a056b4519a2
+timeout_ms: 471
+<section data-id="mink_html_scheduler_83_8261a7a5496e70da"><code>8261a7a5496e70da</code></section>
+mov rax, qword ptr [rbp-0xd9]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_17=2.0e-6; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_86_39fd3fa20ef7b173/logs/worker-26.log C:\MINK\mink_path_scheduler_86_39fd3fa20ef7b173\config.toml
+https://api.example.invalid:8475/v1/mink_network_scheduler_87_089d21e09f483ea0?trace=089d21e09f483ea0; [2001:db8::475]:443
+0xdc88fb6f9d45f841ef98524ae7abe968 0b11001110111111101100001110000101 sha256:dc88fb6f9d45f841
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_89_fdb8b3fd7c8153f4 é
+very_long_mink_identifier_scheduler_90_dcbed34d698a841f_with_multiple_semantic_segments::submodule::parseHTTPResponse_v10
+Error E4479: mink_mixed_scheduler_91_d9619b98faf15b09; inspect /etc/mink/d9619b98faf15b09.toml then run minkctl diagnose --json.
+The mink_english_scheduler_92_f6d39e6d6ea67bb8 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_93_90d0ba3e406277cf(path: str, timeout_ms: int = 482) -> dict[str, object]:
+	return {'path': path, 'id': '90d0ba3e406277cf'}
+std::vector<uint8_t> mink_cpp_scheduler_94_0602d2301097d4e9; if (mink_cpp_scheduler_94_0602d2301097d4e9.size() > 0) return static_cast<int>(mink_cpp_scheduler_94_0602d2301097d4e9.size());
+pub fn mink_rust_scheduler_95_5121a8be632a3bd3(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_96_6368ffe499f85d32(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_0_69c2e061b04d7bcc<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 8c42762d6c85cc1a --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_2_5c57ad3d64f026b7' | Select-Object Name,Length
+SELECT mink_sql_scheduler_3_23d1c5d638e2daa4, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-13' GROUP BY mink_sql_scheduler_3_23d1c5d638e2daa4;
+{"id":"mink_json_scheduler_4_232991e4a7d573b7","retry":1,"hash":"232991e4a7d573b7","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_5_94200b47e267ba27
+timeout_ms: 491
+<section data-id="mink_html_scheduler_6_286184aca1bbda4b"><code>286184aca1bbda4b</code></section>
+mov rax, qword ptr [rbp-0xed]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_18=2.0e-8; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_9_16791fb3e065d53a/logs/worker-14.log C:\MINK\mink_path_scheduler_9_16791fb3e065d53a\config.toml
+https://api.example.invalid:8495/v1/mink_network_scheduler_10_a518f73471d031d1?trace=a518f73471d031d1; [2001:db8::495]:443
+0x41279d8d40f393e6a0322ff676accd51 0b00110011100001011111011011110000 sha256:41279d8d40f393e6
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_12_6b121bda893b0f4d é
+very_long_mink_identifier_scheduler_13_adf6389b43bc5053_with_multiple_semantic_segments::submodule::parseHTTPResponse_v4
+Error E4499: mink_mixed_scheduler_14_5b9a6340b798f659; inspect /etc/mink/5b9a6340b798f659.toml then run minkctl diagnose --json.
+The mink_english_scheduler_15_cfc8b88414c92d90 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_16_d732bda6c4f35376(path: str, timeout_ms: int = 502) -> dict[str, object]:
+	return {'path': path, 'id': 'd732bda6c4f35376'}
+std::vector<uint8_t> mink_cpp_scheduler_17_582e2a705ca988df; if (mink_cpp_scheduler_17_582e2a705ca988df.size() > 0) return static_cast<int>(mink_cpp_scheduler_17_582e2a705ca988df.size());
+pub fn mink_rust_scheduler_18_97aa0f561191c7a9(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_19_a1859a409107a961(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_20_ddb3ee9f7f866135<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id c75695b23f7a10b1 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_22_55e267e25f839cca' | Select-Object Name,Length
+SELECT mink_sql_scheduler_23_59daa201eb14ef77, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-05' GROUP BY mink_sql_scheduler_23_59daa201eb14ef77;
+{"id":"mink_json_scheduler_24_de96d1855eec7754","retry":5,"hash":"de96d1855eec7754","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_25_e2a88c11ea052468
+timeout_ms: 511
+<section data-id="mink_html_scheduler_26_cb7bc2040fd3be22"><code>cb7bc2040fd3be22</code></section>
+mov rax, qword ptr [rbp-0x02]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_0=2.0e-1; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_29_4e9ebaa48e335634/logs/worker-2.log C:\MINK\mink_path_scheduler_29_4e9ebaa48e335634\config.toml
+https://api.example.invalid:8515/v1/mink_network_scheduler_30_70f35eb169fb8d49?trace=70f35eb169fb8d49; [2001:db8::515]:443
+0x19f533841482db22309b6ce3f7cc11e7 0b00001001111101110111001010101101 sha256:19f533841482db22
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_32_385f3d1d0d0d86f0 é
+very_long_mink_identifier_scheduler_33_d658f857abe4b5df_with_multiple_semantic_segments::submodule::parseHTTPResponse_v11
+Error E4519: mink_mixed_scheduler_34_1b81ffb2bf8b6e0f; inspect /etc/mink/1b81ffb2bf8b6e0f.toml then run minkctl diagnose --json.
+The mink_english_scheduler_35_62194dca6d350c20 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_36_5d9316e342b31063(path: str, timeout_ms: int = 522) -> dict[str, object]:
+	return {'path': path, 'id': '5d9316e342b31063'}
+std::vector<uint8_t> mink_cpp_scheduler_37_5f7f8c832d769334; if (mink_cpp_scheduler_37_5f7f8c832d769334.size() > 0) return static_cast<int>(mink_cpp_scheduler_37_5f7f8c832d769334.size());
+pub fn mink_rust_scheduler_38_efd528847addaa19(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_39_eafa0f5ec66eb238(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_40_f6910ac5e370e84c<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 776f5f14f739db66 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_42_9b63e9575d379ed7' | Select-Object Name,Length
+SELECT mink_sql_scheduler_43_794857c5c934005c, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-25' GROUP BY mink_sql_scheduler_43_794857c5c934005c;
+{"id":"mink_json_scheduler_44_2ac727ccc548fdc7","retry":1,"hash":"2ac727ccc548fdc7","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_45_59f1e37038a83b72
+timeout_ms: 531
+<section data-id="mink_html_scheduler_46_5d658989eb229ed5"><code>5d658989eb229ed5</code></section>
+mov rax, qword ptr [rbp-0x16]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_1=2.0e-3; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_49_0d4080b9fa4e0081/logs/worker-22.log C:\MINK\mink_path_scheduler_49_0d4080b9fa4e0081\config.toml
+https://api.example.invalid:8535/v1/mink_network_scheduler_50_452535a79752394f?trace=452535a79752394f; [2001:db8::535]:443
+0xaf9b3e48677b270bc687ab77c7199b1f 0b10000110001011101101111010011010 sha256:af9b3e48677b270b
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_52_0865daedb3eee31e é
+very_long_mink_identifier_scheduler_53_f49b230922acec78_with_multiple_semantic_segments::submodule::parseHTTPResponse_v5
+Error E4539: mink_mixed_scheduler_54_f757e03adb32ca6e; inspect /etc/mink/f757e03adb32ca6e.toml then run minkctl diagnose --json.
+The mink_english_scheduler_55_5592dd498d8603c1 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_56_63b00a10223d0932(path: str, timeout_ms: int = 542) -> dict[str, object]:
+	return {'path': path, 'id': '63b00a10223d0932'}
+std::vector<uint8_t> mink_cpp_scheduler_57_9c5987da5a6d60b5; if (mink_cpp_scheduler_57_9c5987da5a6d60b5.size() > 0) return static_cast<int>(mink_cpp_scheduler_57_9c5987da5a6d60b5.size());
+pub fn mink_rust_scheduler_58_90b89ff4b8691868(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_59_6fe0709b6d52cac5(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_60_78334382b5e75eb1<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 6a48896bf3b661dc --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_62_23abf82a9b407d0c' | Select-Object Name,Length
+SELECT mink_sql_scheduler_63_b7e823d2db9c3591, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-17' GROUP BY mink_sql_scheduler_63_b7e823d2db9c3591;
+{"id":"mink_json_scheduler_64_be1a9e6631c416c4","retry":5,"hash":"be1a9e6631c416c4","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_65_25dbbbde31c2dacb
+timeout_ms: 551
+<section data-id="mink_html_scheduler_66_486d5dbf3d3a331a"><code>486d5dbf3d3a331a</code></section>
+mov rax, qword ptr [rbp-0x2a]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_2=2.0e-5; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_69_a822d8d85ddba968/logs/worker-10.log C:\MINK\mink_path_scheduler_69_a822d8d85ddba968\config.toml
+https://api.example.invalid:8555/v1/mink_network_scheduler_70_f39217669c565183?trace=f39217669c565183; [2001:db8::555]:443
+0x2e694c2a108ed11e70190d88aac277f6 0b00010001001101010101011100110111 sha256:2e694c2a108ed11e
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_72_bad35a4a4c1c449f é
+very_long_mink_identifier_scheduler_73_649d93cfed0f5ec3_with_multiple_semantic_segments::submodule::parseHTTPResponse_v12
+Error E4559: mink_mixed_scheduler_74_d09ba669467dd02a; inspect /etc/mink/d09ba669467dd02a.toml then run minkctl diagnose --json.
+The mink_english_scheduler_75_56d03c000e5afe92 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_76_4874770e339268ed(path: str, timeout_ms: int = 562) -> dict[str, object]:
+	return {'path': path, 'id': '4874770e339268ed'}
+std::vector<uint8_t> mink_cpp_scheduler_77_50f6becba0aedde7; if (mink_cpp_scheduler_77_50f6becba0aedde7.size() > 0) return static_cast<int>(mink_cpp_scheduler_77_50f6becba0aedde7.size());
+pub fn mink_rust_scheduler_78_dca5bec80532d79b(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_79_d2de91a4b717c9f9(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_80_816d99cf6d1a9220<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 7531620d8131261e --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_82_30dbea71f2431030' | Select-Object Name,Length
+SELECT mink_sql_scheduler_83_ce3118462d64894a, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-09' GROUP BY mink_sql_scheduler_83_ce3118462d64894a;
+{"id":"mink_json_scheduler_84_856b4f666bf88b7c","retry":1,"hash":"856b4f666bf88b7c","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_85_b145eed3bb3bd10f
+timeout_ms: 571
+<section data-id="mink_html_scheduler_86_84bc6439c54f010f"><code>84bc6439c54f010f</code></section>
+mov rax, qword ptr [rbp-0x3e]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_3=2.0e-7; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_89_de0b03010a0fa11e/logs/worker-30.log C:\MINK\mink_path_scheduler_89_de0b03010a0fa11e\config.toml
+https://api.example.invalid:8575/v1/mink_network_scheduler_90_014b67b9f23988a2?trace=014b67b9f23988a2; [2001:db8::575]:443
+0x699a496b39fa80e8d88cb0e5d6d97f4e 0b00000101010000001010101111100110 sha256:699a496b39fa80e8
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_92_87520701ecb71d28 é
+very_long_mink_identifier_scheduler_93_85f4b1dae5de787c_with_multiple_semantic_segments::submodule::parseHTTPResponse_v6
+Error E4579: mink_mixed_scheduler_94_23b73e4e68d2f4af; inspect /etc/mink/23b73e4e68d2f4af.toml then run minkctl diagnose --json.
+The mink_english_scheduler_95_2b65db80478f0e57 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_96_edb04aa3e4257eed(path: str, timeout_ms: int = 582) -> dict[str, object]:
+	return {'path': path, 'id': 'edb04aa3e4257eed'}
+std::vector<uint8_t> mink_cpp_scheduler_0_59712f133cdb4fef; if (mink_cpp_scheduler_0_59712f133cdb4fef.size() > 0) return static_cast<int>(mink_cpp_scheduler_0_59712f133cdb4fef.size());
+pub fn mink_rust_scheduler_1_11bb08bf8567e632(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_2_1d9001b9274134b6(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_3_3f98152d1ee6c829<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id b37e412c6fb6aa4d --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_5_23a537fda4d7c3fb' | Select-Object Name,Length
+SELECT mink_sql_scheduler_6_b736d7a75c788ab4, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-01' GROUP BY mink_sql_scheduler_6_b736d7a75c788ab4;
+{"id":"mink_json_scheduler_7_a4e57e6b106f7b50","retry":5,"hash":"a4e57e6b106f7b50","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_8_dbeb86f507c2af7b
+timeout_ms: 591
+<section data-id="mink_html_scheduler_9_ae0354306a9da58a"><code>ae0354306a9da58a</code></section>
+mov rax, qword ptr [rbp-0x52]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_4=2.0e-9; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_12_6d7ca8a2f12ab7f7/logs/worker-18.log C:\MINK\mink_path_scheduler_12_6d7ca8a2f12ab7f7\config.toml
+https://api.example.invalid:8595/v1/mink_network_scheduler_13_948de9746ea210e5?trace=948de9746ea210e5; [2001:db8::595]:443
+0xb46f3e624a9d6b458acb6034d800503f 0b11001101010011100101001000111001 sha256:b46f3e624a9d6b45
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_15_f16e8decaff0f6f2 é
+very_long_mink_identifier_scheduler_16_430a9b26df767378_with_multiple_semantic_segments::submodule::parseHTTPResponse_v0
+Error E4599: mink_mixed_scheduler_17_5983d4a614d90a6d; inspect /etc/mink/5983d4a614d90a6d.toml then run minkctl diagnose --json.
+The mink_english_scheduler_18_c27f7041b3047b70 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_19_23fe369e0c7d8da7(path: str, timeout_ms: int = 602) -> dict[str, object]:
+	return {'path': path, 'id': '23fe369e0c7d8da7'}
+std::vector<uint8_t> mink_cpp_scheduler_20_0d0038b08484b2e8; if (mink_cpp_scheduler_20_0d0038b08484b2e8.size() > 0) return static_cast<int>(mink_cpp_scheduler_20_0d0038b08484b2e8.size());
+pub fn mink_rust_scheduler_21_df2ec8a355b50316(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_22_85aeb2d1a37883bb(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_23_4da02381c1968104<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 48a6f4ad68524f20 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_25_ae573d2a5a745551' | Select-Object Name,Length
+SELECT mink_sql_scheduler_26_d2e47c7eb3c046ae, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-21' GROUP BY mink_sql_scheduler_26_d2e47c7eb3c046ae;
+{"id":"mink_json_scheduler_27_36dc9d105e3e634c","retry":1,"hash":"36dc9d105e3e634c","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_28_8ff80583495a6c8a
+timeout_ms: 611
+<section data-id="mink_html_scheduler_29_ec935ac9b21ed2dd"><code>ec935ac9b21ed2dd</code></section>
+mov rax, qword ptr [rbp-0x66]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_5=2.0e-2; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_32_11b3d5613daa5323/logs/worker-6.log C:\MINK\mink_path_scheduler_32_11b3d5613daa5323\config.toml
+https://api.example.invalid:8615/v1/mink_network_scheduler_33_36cfad8003b68b45?trace=36cfad8003b68b45; [2001:db8::615]:443
+0x44317d56d6d1f42a9503d3840125827e 0b11001110000011001111001110110101 sha256:44317d56d6d1f42a
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_35_852ecc7731502789 é
+very_long_mink_identifier_scheduler_36_295d01c2eafc9b8a_with_multiple_semantic_segments::submodule::parseHTTPResponse_v7
+Error E4619: mink_mixed_scheduler_37_1cc4c1eedcc31e68; inspect /etc/mink/1cc4c1eedcc31e68.toml then run minkctl diagnose --json.
+The mink_english_scheduler_38_1e31aa89caf7ac27 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_39_01376d791019c81f(path: str, timeout_ms: int = 622) -> dict[str, object]:
+	return {'path': path, 'id': '01376d791019c81f'}
+std::vector<uint8_t> mink_cpp_scheduler_40_9aeb10c014dde931; if (mink_cpp_scheduler_40_9aeb10c014dde931.size() > 0) return static_cast<int>(mink_cpp_scheduler_40_9aeb10c014dde931.size());
+pub fn mink_rust_scheduler_41_fbee3984e229c5af(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_42_8750b771d0c3e3b8(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_43_97a7e599b79a8e9e<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id d446d34d67a955c1 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_45_1ca1da3886c1d0af' | Select-Object Name,Length
+SELECT mink_sql_scheduler_46_ec2cb6cb8157fa62, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-13' GROUP BY mink_sql_scheduler_46_ec2cb6cb8157fa62;
+{"id":"mink_json_scheduler_47_cac6bcd9f96e3dc3","retry":5,"hash":"cac6bcd9f96e3dc3","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_48_b3949f59db974663
+timeout_ms: 631
+<section data-id="mink_html_scheduler_49_dec283f30ba5f4ec"><code>dec283f30ba5f4ec</code></section>
+mov rax, qword ptr [rbp-0x7a]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_6=2.0e-4; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_52_b37a68e44aeaf308/logs/worker-26.log C:\MINK\mink_path_scheduler_52_b37a68e44aeaf308\config.toml
+https://api.example.invalid:8635/v1/mink_network_scheduler_53_c5436d0315f3cf3b?trace=c5436d0315f3cf3b; [2001:db8::635]:443
+0xb47e04232d9eff372a71e2eba56fcc74 0b01011010110101011010110100010101 sha256:b47e04232d9eff37
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_55_188e6c1a4e471ef2 é
+very_long_mink_identifier_scheduler_56_2a018cae2b86ede6_with_multiple_semantic_segments::submodule::parseHTTPResponse_v1
+Error E4639: mink_mixed_scheduler_57_54ce65485ffc171c; inspect /etc/mink/54ce65485ffc171c.toml then run minkctl diagnose --json.
+The mink_english_scheduler_58_1a9c84bd2bcc0c07 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_59_8c4bf1ecc7aa7401(path: str, timeout_ms: int = 642) -> dict[str, object]:
+	return {'path': path, 'id': '8c4bf1ecc7aa7401'}
+std::vector<uint8_t> mink_cpp_scheduler_60_c65f22a2bcaaaf89; if (mink_cpp_scheduler_60_c65f22a2bcaaaf89.size() > 0) return static_cast<int>(mink_cpp_scheduler_60_c65f22a2bcaaaf89.size());
+pub fn mink_rust_scheduler_61_5f864cb4e477136a(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_62_a2f96eeba726053f(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_63_80bb9785f479872e<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id d58d651f68588b2f --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_65_54713a2fd9364ebf' | Select-Object Name,Length
+SELECT mink_sql_scheduler_66_857163458378040f, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-05' GROUP BY mink_sql_scheduler_66_857163458378040f;
+{"id":"mink_json_scheduler_67_781d5bdb23d3f6b5","retry":1,"hash":"781d5bdb23d3f6b5","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_68_3c99c4dd4a552bf2
+timeout_ms: 651
+<section data-id="mink_html_scheduler_69_2dd816d43b6cf50d"><code>2dd816d43b6cf50d</code></section>
+mov rax, qword ptr [rbp-0x8e]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_7=2.0e-6; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_72_4012d19f0d7587bf/logs/worker-14.log C:\MINK\mink_path_scheduler_72_4012d19f0d7587bf\config.toml
+https://api.example.invalid:8655/v1/mink_network_scheduler_73_90c4586a69162e8a?trace=90c4586a69162e8a; [2001:db8::655]:443
+0xf1ca6a70dd5a6981cc94842b92df16ae 0b00010101100010001100110100110011 sha256:f1ca6a70dd5a6981
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_75_ed9e12dc36011037 é
+very_long_mink_identifier_scheduler_76_1e99144e69ff9feb_with_multiple_semantic_segments::submodule::parseHTTPResponse_v8
+Error E4659: mink_mixed_scheduler_77_e03e6a2e617a3aa9; inspect /etc/mink/e03e6a2e617a3aa9.toml then run minkctl diagnose --json.
+The mink_english_scheduler_78_e9f6f67ecdb06c22 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_79_bab8bba848bbc1d2(path: str, timeout_ms: int = 662) -> dict[str, object]:
+	return {'path': path, 'id': 'bab8bba848bbc1d2'}
+std::vector<uint8_t> mink_cpp_scheduler_80_e98b337cc3021a91; if (mink_cpp_scheduler_80_e98b337cc3021a91.size() > 0) return static_cast<int>(mink_cpp_scheduler_80_e98b337cc3021a91.size());
+pub fn mink_rust_scheduler_81_debb7af55e00fbb3(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_82_3abd882ca58171c7(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_83_59cd22e5e5aefc00<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 7aedd6ffdc05dc65 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_85_22adf4039a83ddd4' | Select-Object Name,Length
+SELECT mink_sql_scheduler_86_3952de1d2728e5d2, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-25' GROUP BY mink_sql_scheduler_86_3952de1d2728e5d2;
+{"id":"mink_json_scheduler_87_14e7169639027dae","retry":5,"hash":"14e7169639027dae","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_88_8cf0557ed0442b3f
+timeout_ms: 671
+<section data-id="mink_html_scheduler_89_c400985f82fa44fc"><code>c400985f82fa44fc</code></section>
+mov rax, qword ptr [rbp-0xa2]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_8=2.0e-8; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_92_45c1aa2a0c5ce8ff/logs/worker-2.log C:\MINK\mink_path_scheduler_92_45c1aa2a0c5ce8ff\config.toml
+https://api.example.invalid:8675/v1/mink_network_scheduler_93_bb25f44a3cc0f8cf?trace=bb25f44a3cc0f8cf; [2001:db8::675]:443
+0xf786f061ca98982a465355230c693002 0b10001001100111010001011110110110 sha256:f786f061ca98982a
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_95_c857614d204fc701 é
+very_long_mink_identifier_scheduler_96_10c9535dcc9ed313_with_multiple_semantic_segments::submodule::parseHTTPResponse_v2
+Error E4679: mink_mixed_scheduler_0_1a1ded72e16f921b; inspect /etc/mink/1a1ded72e16f921b.toml then run minkctl diagnose --json.
+The mink_english_scheduler_1_27c869c20838f179 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_2_162b31cb79f0af72(path: str, timeout_ms: int = 682) -> dict[str, object]:
+	return {'path': path, 'id': '162b31cb79f0af72'}
+std::vector<uint8_t> mink_cpp_scheduler_3_0846dec8016ac363; if (mink_cpp_scheduler_3_0846dec8016ac363.size() > 0) return static_cast<int>(mink_cpp_scheduler_3_0846dec8016ac363.size());
+pub fn mink_rust_scheduler_4_ea3746d53a04ea49(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_5_7de86c7a1379e5f4(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_6_d7ba549ec734f3af<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id e137cbaa833ab85b --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_8_4ffc80b6258d28d0' | Select-Object Name,Length
+SELECT mink_sql_scheduler_9_d67db24858654c01, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-17' GROUP BY mink_sql_scheduler_9_d67db24858654c01;
+{"id":"mink_json_scheduler_10_83947e77c4b18513","retry":1,"hash":"83947e77c4b18513","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_11_d7f8187d289fd49b
+timeout_ms: 691
+<section data-id="mink_html_scheduler_12_d5e0e57fc957c231"><code>d5e0e57fc957c231</code></section>
+mov rax, qword ptr [rbp-0xb6]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_9=2.0e-1; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_15_5c39bd337c1ff333/logs/worker-22.log C:\MINK\mink_path_scheduler_15_5c39bd337c1ff333\config.toml
+https://api.example.invalid:8695/v1/mink_network_scheduler_16_eff86110a1ae362f?trace=eff86110a1ae362f; [2001:db8::695]:443
+0xdb8f5ff393b8c39deb616f91f9e333a5 0b01011100001101011111001100111111 sha256:db8f5ff393b8c39d
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_18_10a3a2f2d136d829 é
+very_long_mink_identifier_scheduler_19_971c2095ab87ea38_with_multiple_semantic_segments::submodule::parseHTTPResponse_v9
+Error E4699: mink_mixed_scheduler_20_b32851fc5fd6304c; inspect /etc/mink/b32851fc5fd6304c.toml then run minkctl diagnose --json.
+The mink_english_scheduler_21_f72907cbe21c1096 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_22_6f74cf094096d86a(path: str, timeout_ms: int = 702) -> dict[str, object]:
+	return {'path': path, 'id': '6f74cf094096d86a'}
+std::vector<uint8_t> mink_cpp_scheduler_23_1484aa4a201dc76b; if (mink_cpp_scheduler_23_1484aa4a201dc76b.size() > 0) return static_cast<int>(mink_cpp_scheduler_23_1484aa4a201dc76b.size());
+pub fn mink_rust_scheduler_24_109a12eb67592dcc(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_25_4d37d4dcf6843215(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_26_1efa760fddad4d04<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 8e03edc5a41ae1e6 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_28_669492637d962c68' | Select-Object Name,Length
+SELECT mink_sql_scheduler_29_37cba225d6b493d7, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-09' GROUP BY mink_sql_scheduler_29_37cba225d6b493d7;
+{"id":"mink_json_scheduler_30_f782fb55a8a29369","retry":5,"hash":"f782fb55a8a29369","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_31_e5d24da9c6b29961
+timeout_ms: 711
+<section data-id="mink_html_scheduler_32_3fb9f8f7cfae9a9f"><code>3fb9f8f7cfae9a9f</code></section>
+mov rax, qword ptr [rbp-0xca]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_10=2.0e-3; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_35_870e674ab553fdd4/logs/worker-10.log C:\MINK\mink_path_scheduler_35_870e674ab553fdd4\config.toml
+https://api.example.invalid:8715/v1/mink_network_scheduler_36_a4c4ab78d808f6db?trace=a4c4ab78d808f6db; [2001:db8::715]:443
+0x02bbfbfb3779509c376dca9b03d13bfd 0b00001010011100000101010101011101 sha256:02bbfbfb3779509c
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_38_6d8ff9f45ae967bc é
+very_long_mink_identifier_scheduler_39_e28ce3d5544deda9_with_multiple_semantic_segments::submodule::parseHTTPResponse_v3
+Error E4719: mink_mixed_scheduler_40_158046d29ce7e969; inspect /etc/mink/158046d29ce7e969.toml then run minkctl diagnose --json.
+The mink_english_scheduler_41_76353f0e410215c1 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_42_24bab4da5bc3b0b9(path: str, timeout_ms: int = 722) -> dict[str, object]:
+	return {'path': path, 'id': '24bab4da5bc3b0b9'}
+std::vector<uint8_t> mink_cpp_scheduler_43_0b853db87c6c2ab8; if (mink_cpp_scheduler_43_0b853db87c6c2ab8.size() > 0) return static_cast<int>(mink_cpp_scheduler_43_0b853db87c6c2ab8.size());
+pub fn mink_rust_scheduler_44_957c8c03e52b74a7(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_45_51c59cabf6d8de0d(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_46_5cb1f806a2b673c2<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id f0dec921864f8d63 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_48_041415dc599e443d' | Select-Object Name,Length
+SELECT mink_sql_scheduler_49_022d6371283771ad, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-01' GROUP BY mink_sql_scheduler_49_022d6371283771ad;
+{"id":"mink_json_scheduler_50_c837f31e6a2cb3c2","retry":1,"hash":"c837f31e6a2cb3c2","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_51_91f185f4545fa693
+timeout_ms: 731
+<section data-id="mink_html_scheduler_52_7763043ed98efb76"><code>7763043ed98efb76</code></section>
+mov rax, qword ptr [rbp-0xde]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_11=2.0e-5; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_55_ea3d6a079e105087/logs/worker-30.log C:\MINK\mink_path_scheduler_55_ea3d6a079e105087\config.toml
+https://api.example.invalid:8735/v1/mink_network_scheduler_56_c6b3cc88eb3fbac6?trace=c6b3cc88eb3fbac6; [2001:db8::735]:443
+0x4afc17da2df4320d441d0fa7d73a4b3d 0b11000010000111010010010010110010 sha256:4afc17da2df4320d
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_58_9382f11bb45188d7 é
+very_long_mink_identifier_scheduler_59_9ffb8fbd1f574233_with_multiple_semantic_segments::submodule::parseHTTPResponse_v10
+Error E4739: mink_mixed_scheduler_60_5c72d7b8bdfd273b; inspect /etc/mink/5c72d7b8bdfd273b.toml then run minkctl diagnose --json.
+The mink_english_scheduler_61_83d2206c3d7f0f44 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_62_f1730f60c954985b(path: str, timeout_ms: int = 742) -> dict[str, object]:
+	return {'path': path, 'id': 'f1730f60c954985b'}
+std::vector<uint8_t> mink_cpp_scheduler_63_c27a21a42580aa6c; if (mink_cpp_scheduler_63_c27a21a42580aa6c.size() > 0) return static_cast<int>(mink_cpp_scheduler_63_c27a21a42580aa6c.size());
+pub fn mink_rust_scheduler_64_108e533f05122f9d(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_65_9248863dc29a70ef(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_66_1aeba412f00fba2e<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 372cef14fd087fbd --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_68_e695973e04390fc0' | Select-Object Name,Length
+SELECT mink_sql_scheduler_69_60f288ce4f36108c, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-21' GROUP BY mink_sql_scheduler_69_60f288ce4f36108c;
+{"id":"mink_json_scheduler_70_b00f72dc423c6822","retry":5,"hash":"b00f72dc423c6822","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_71_4ba0449fbb082ff0
+timeout_ms: 751
+<section data-id="mink_html_scheduler_72_b93a60af9d5897f0"><code>b93a60af9d5897f0</code></section>
+mov rax, qword ptr [rbp-0xf2]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_12=2.0e-7; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_75_c521438b6c20a237/logs/worker-18.log C:\MINK\mink_path_scheduler_75_c521438b6c20a237\config.toml
+https://api.example.invalid:8755/v1/mink_network_scheduler_76_41bd7c84b1a79374?trace=41bd7c84b1a79374; [2001:db8::755]:443
+0xa73925ffb89c297a2d915d4b233c62bb 0b11110100011110100001000110000001 sha256:a73925ffb89c297a
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_78_c9128a4ae4df018e é
+very_long_mink_identifier_scheduler_79_f346b419f39d5490_with_multiple_semantic_segments::submodule::parseHTTPResponse_v4
+Error E4759: mink_mixed_scheduler_80_93ad44b1749ed6fc; inspect /etc/mink/93ad44b1749ed6fc.toml then run minkctl diagnose --json.
+The mink_english_scheduler_81_56154d237c2d5b14 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_82_2da9371ca8db71f5(path: str, timeout_ms: int = 762) -> dict[str, object]:
+	return {'path': path, 'id': '2da9371ca8db71f5'}
+std::vector<uint8_t> mink_cpp_scheduler_83_a5b85fdcc6272669; if (mink_cpp_scheduler_83_a5b85fdcc6272669.size() > 0) return static_cast<int>(mink_cpp_scheduler_83_a5b85fdcc6272669.size());
+pub fn mink_rust_scheduler_84_6b04e5b01cfe79f3(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_85_12910d608595f0d2(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_86_24f750d758573415<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 53a5f342ee2c3f3c --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_88_446e50835cc7e3f6' | Select-Object Name,Length
+SELECT mink_sql_scheduler_89_42e7f26bee31415b, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-13' GROUP BY mink_sql_scheduler_89_42e7f26bee31415b;
+{"id":"mink_json_scheduler_90_84438476f1dff962","retry":1,"hash":"84438476f1dff962","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_91_6be688f218e7e647
+timeout_ms: 771
+<section data-id="mink_html_scheduler_92_2d67d592ad6404db"><code>2d67d592ad6404db</code></section>
+mov rax, qword ptr [rbp-0x07]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_13=2.0e-9; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_95_f92628112d1abdc6/logs/worker-6.log C:\MINK\mink_path_scheduler_95_f92628112d1abdc6\config.toml
+https://api.example.invalid:8775/v1/mink_network_scheduler_96_7a6fdce17fec79cc?trace=7a6fdce17fec79cc; [2001:db8::775]:443
+0x5fc154364547dbd5ba90a091e2060f55 0b11010100001000010000110000010011 sha256:5fc154364547dbd5
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_1_959b19d4de096bcb é
+very_long_mink_identifier_scheduler_2_0fbd5821f160d829_with_multiple_semantic_segments::submodule::parseHTTPResponse_v11
+Error E4779: mink_mixed_scheduler_3_9a2ed0d8d12983be; inspect /etc/mink/9a2ed0d8d12983be.toml then run minkctl diagnose --json.
+The mink_english_scheduler_4_37ebe899b8e8a3d9 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_5_4b922a61b06d0230(path: str, timeout_ms: int = 782) -> dict[str, object]:
+	return {'path': path, 'id': '4b922a61b06d0230'}
+std::vector<uint8_t> mink_cpp_scheduler_6_b9217a3ca0066844; if (mink_cpp_scheduler_6_b9217a3ca0066844.size() > 0) return static_cast<int>(mink_cpp_scheduler_6_b9217a3ca0066844.size());
+pub fn mink_rust_scheduler_7_bdadcb685c078ebe(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_8_88ba2069c1237ec9(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_9_130fa20535f37c9d<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id dacf045fab168dcf --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_11_fc5e09decfb2e6a6' | Select-Object Name,Length
+SELECT mink_sql_scheduler_12_37404232885f532c, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-05' GROUP BY mink_sql_scheduler_12_37404232885f532c;
+{"id":"mink_json_scheduler_13_b63bdfc6328116c0","retry":5,"hash":"b63bdfc6328116c0","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_14_34f14b3298c95562
+timeout_ms: 791
+<section data-id="mink_html_scheduler_15_e2063ce8659e108d"><code>e2063ce8659e108d</code></section>
+mov rax, qword ptr [rbp-0x1b]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_14=2.0e-2; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_18_ad9a30926d6753a6/logs/worker-26.log C:\MINK\mink_path_scheduler_18_ad9a30926d6753a6\config.toml
+https://api.example.invalid:8795/v1/mink_network_scheduler_19_0a0e11545e97344f?trace=0a0e11545e97344f; [2001:db8::795]:443
+0x6e30c690163f76ffad18421b11be744a 0b00000100001101111100110110000011 sha256:6e30c690163f76ff
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_21_40b2cd06b187ab1f é
+very_long_mink_identifier_scheduler_22_bb0ecc8f7a568571_with_multiple_semantic_segments::submodule::parseHTTPResponse_v5
+Error E4799: mink_mixed_scheduler_23_fccf011b610a699e; inspect /etc/mink/fccf011b610a699e.toml then run minkctl diagnose --json.
+The mink_english_scheduler_24_91695897c9e67911 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_25_6e81d9e402197395(path: str, timeout_ms: int = 802) -> dict[str, object]:
+	return {'path': path, 'id': '6e81d9e402197395'}
+std::vector<uint8_t> mink_cpp_scheduler_26_acafd0be9ebe07a9; if (mink_cpp_scheduler_26_acafd0be9ebe07a9.size() > 0) return static_cast<int>(mink_cpp_scheduler_26_acafd0be9ebe07a9.size());
+pub fn mink_rust_scheduler_27_2dbf5d86f866b2e5(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_28_d379ae74c8531b5b(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_29_d833c5576dc5527c<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id c64a5faff702a857 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_31_252571c47113d723' | Select-Object Name,Length
+SELECT mink_sql_scheduler_32_09943577a5279b0e, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-25' GROUP BY mink_sql_scheduler_32_09943577a5279b0e;
+{"id":"mink_json_scheduler_33_f1ee5077d47f4bc2","retry":1,"hash":"f1ee5077d47f4bc2","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_34_694acb00966e2103
+timeout_ms: 811
+<section data-id="mink_html_scheduler_35_fad2367becc0ab7f"><code>fad2367becc0ab7f</code></section>
+mov rax, qword ptr [rbp-0x2f]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_15=2.0e-4; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_38_7b3f1fc5c07b1fc4/logs/worker-14.log C:\MINK\mink_path_scheduler_38_7b3f1fc5c07b1fc4\config.toml
+https://api.example.invalid:8815/v1/mink_network_scheduler_39_39bbc3bf3cc8fe6a?trace=39bbc3bf3cc8fe6a; [2001:db8::815]:443
+0x262f6a12b569f4bc65dbb830de69100e 0b01111001010101010101010101110100 sha256:262f6a12b569f4bc
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_41_a48f3e4ab77b0d32 é
+very_long_mink_identifier_scheduler_42_8d438316ec615a89_with_multiple_semantic_segments::submodule::parseHTTPResponse_v12
+Error E4019: mink_mixed_scheduler_43_7639ad008b86c0bf; inspect /etc/mink/7639ad008b86c0bf.toml then run minkctl diagnose --json.
+The mink_english_scheduler_44_e8f02d5075ae9b7c preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_45_48e0dda996c98ab6(path: str, timeout_ms: int = 822) -> dict[str, object]:
+	return {'path': path, 'id': '48e0dda996c98ab6'}
+std::vector<uint8_t> mink_cpp_scheduler_46_69d2e0642f4802af; if (mink_cpp_scheduler_46_69d2e0642f4802af.size() > 0) return static_cast<int>(mink_cpp_scheduler_46_69d2e0642f4802af.size());
+pub fn mink_rust_scheduler_47_e78e62790bea8ad8(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_48_0e4838164b9f8924(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_49_ef2e94987243e73c<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id b159994cc9ce2857 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_51_5a3b2c56b16ef7ef' | Select-Object Name,Length
+SELECT mink_sql_scheduler_52_7d7d0bcd6fe964e5, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-17' GROUP BY mink_sql_scheduler_52_7d7d0bcd6fe964e5;
+{"id":"mink_json_scheduler_53_55b57041b9ba1042","retry":5,"hash":"55b57041b9ba1042","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_54_4232f212af80c740
+timeout_ms: 831
+<section data-id="mink_html_scheduler_55_47b2fca5cfe155a5"><code>47b2fca5cfe155a5</code></section>
+mov rax, qword ptr [rbp-0x43]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_16=2.0e-6; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_58_a4f2e1cdc9e18d20/logs/worker-2.log C:\MINK\mink_path_scheduler_58_a4f2e1cdc9e18d20\config.toml
+https://api.example.invalid:8835/v1/mink_network_scheduler_59_44143675c1208920?trace=44143675c1208920; [2001:db8::835]:443
+0x5fbe0bc223015fcedd434949e34897be 0b01110110101010101101001110001110 sha256:5fbe0bc223015fce
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_61_4cfebdc581cc7c45 é
+very_long_mink_identifier_scheduler_62_a2744a358d6d09c2_with_multiple_semantic_segments::submodule::parseHTTPResponse_v6
+Error E4039: mink_mixed_scheduler_63_8c4a2c0dc9f0d6bc; inspect /etc/mink/8c4a2c0dc9f0d6bc.toml then run minkctl diagnose --json.
+The mink_english_scheduler_64_108c3713e5ff478c preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_65_6ce86b8b73f795ef(path: str, timeout_ms: int = 842) -> dict[str, object]:
+	return {'path': path, 'id': '6ce86b8b73f795ef'}
+std::vector<uint8_t> mink_cpp_scheduler_66_eeebde4f21cdb8d7; if (mink_cpp_scheduler_66_eeebde4f21cdb8d7.size() > 0) return static_cast<int>(mink_cpp_scheduler_66_eeebde4f21cdb8d7.size());
+pub fn mink_rust_scheduler_67_b3a119cda9822774(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_68_c38a0ec854a9d20a(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_69_06f7b970caf0856c<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 45e1a5c46fee74ae --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_71_5714b45c894c779f' | Select-Object Name,Length
+SELECT mink_sql_scheduler_72_aae8d57f62f4b9fb, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-09' GROUP BY mink_sql_scheduler_72_aae8d57f62f4b9fb;
+{"id":"mink_json_scheduler_73_7687022650fb1550","retry":1,"hash":"7687022650fb1550","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_74_a33d4235dbdafebd
+timeout_ms: 851
+<section data-id="mink_html_scheduler_75_492d02a713ab6140"><code>492d02a713ab6140</code></section>
+mov rax, qword ptr [rbp-0x57]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_17=2.0e-8; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_78_fc0a22d516758676/logs/worker-22.log C:\MINK\mink_path_scheduler_78_fc0a22d516758676\config.toml
+https://api.example.invalid:8855/v1/mink_network_scheduler_79_9d52ac40d3e6aefa?trace=9d52ac40d3e6aefa; [2001:db8::855]:443
+0xdf054e34fcda275da6a756f3d1d5b0a8 0b01010100110000010001111010010110 sha256:df054e34fcda275d
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_81_b41cce69ad32a774 é
+very_long_mink_identifier_scheduler_82_d6be0a11d89e54b4_with_multiple_semantic_segments::submodule::parseHTTPResponse_v0
+Error E4059: mink_mixed_scheduler_83_7d050e7ecabbb3ce; inspect /etc/mink/7d050e7ecabbb3ce.toml then run minkctl diagnose --json.
+The mink_english_scheduler_84_1174c944260c3d1d preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_85_7bf67f97a09f78a7(path: str, timeout_ms: int = 862) -> dict[str, object]:
+	return {'path': path, 'id': '7bf67f97a09f78a7'}
+std::vector<uint8_t> mink_cpp_scheduler_86_6d656a2716b682a8; if (mink_cpp_scheduler_86_6d656a2716b682a8.size() > 0) return static_cast<int>(mink_cpp_scheduler_86_6d656a2716b682a8.size());
+pub fn mink_rust_scheduler_87_a5940a12febe09f3(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_88_6370ceb7039be6e9(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_89_9c9dfda18beda155<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id e7ece1eb5ca0275f --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_91_f94e36a3a8e26570' | Select-Object Name,Length
+SELECT mink_sql_scheduler_92_37d518b72046d7d3, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-01' GROUP BY mink_sql_scheduler_92_37d518b72046d7d3;
+{"id":"mink_json_scheduler_93_1a6bc7dd3597e62d","retry":5,"hash":"1a6bc7dd3597e62d","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_94_e64ccb59a0d883bd
+timeout_ms: 871
+<section data-id="mink_html_scheduler_95_efd1b18a36e166ab"><code>efd1b18a36e166ab</code></section>
+mov rax, qword ptr [rbp-0x6b]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_18=2.0e-1; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_1_49b44877667b2d6a/logs/worker-10.log C:\MINK\mink_path_scheduler_1_49b44877667b2d6a\config.toml
+https://api.example.invalid:8875/v1/mink_network_scheduler_2_81c00addf52618eb?trace=81c00addf52618eb; [2001:db8::875]:443
+0xc2642e441c9c1da6e1a9cd94e357965a 0b10111000011001010011000010101101 sha256:c2642e441c9c1da6
+naïve café Ελληνικά العربية हिन्दी 日本語 👩🏽‍💻 mink_unicode_scheduler_4_44ab976f155c4657 é
+very_long_mink_identifier_scheduler_5_75dc183a1016e294_with_multiple_semantic_segments::submodule::parseHTTPResponse_v7
+Error E4079: mink_mixed_scheduler_6_c5afeff0b4792ae2; inspect /etc/mink/c5afeff0b4792ae2.toml then run minkctl diagnose --json.
+The mink_english_scheduler_7_6763f1c471671788 preserves deterministic order while bounded queues prevent unbounded memory growth.
+def mink_python_scheduler_8_d78a272ff2085b0c(path: str, timeout_ms: int = 882) -> dict[str, object]:
+	return {'path': path, 'id': 'd78a272ff2085b0c'}
+std::vector<uint8_t> mink_cpp_scheduler_9_81a3e8cc0a699ba8; if (mink_cpp_scheduler_9_81a3e8cc0a699ba8.size() > 0) return static_cast<int>(mink_cpp_scheduler_9_81a3e8cc0a699ba8.size());
+pub fn mink_rust_scheduler_10_4ccbf5a1f321dd95(bytes: &[u8]) -> u64 { bytes.iter().fold(0, |a, b| a ^ u64::from(*b)) }
+func mink_go_scheduler_11_e13b79f95aff125b(addr string) (string, error) { return net.LookupHost(addr) }
+export async function mink_typescript_scheduler_12_86003ddb1770d2b6<T>(url: string): Promise<T> { return (await fetch(url)).json() as T; }
+PATH=/opt/mink/bin:$PATH; minkctl inspect --id 43b504b0f1d64ee7 --format=json
+Get-ChildItem -LiteralPath 'C:\MINK\mink_powershell_scheduler_14_4e98c08649a1ea1b' | Select-Object Name,Length
+SELECT mink_sql_scheduler_15_528438b4a7040efe, COUNT(*) FROM audit_log WHERE created_at >= '2026-01-21' GROUP BY mink_sql_scheduler_15_528438b4a7040efe;
+{"id":"mink_json_scheduler_16_da6611d320b3b756","retry":1,"hash":"da6611d320b3b756","enabled":true}
+service: mink
+worker: mink_yaml_scheduler_17_545177c59555e3d3
+timeout_ms: 891
+<section data-id="mink_html_scheduler_18_bd0c9644548a7efe"><code>bd0c9644548a7efe</code></section>
+mov rax, qword ptr [rbp-0x7f]
+call qword ptr [rax+0x18]
+∇L(θ)=Jᵀ(Jθ-y)+λθ; α_0=2.0e-3; Σᵢxⁱ
+/srv/mink/mink_path_scheduler_21_60d65f5d446f1837/logs/worker-30.log C:\MINK\mink_path_scheduler_21_60d65f5d446f1837\config.toml
+https://api.example.invalid:8895/v1/mink_network_sched

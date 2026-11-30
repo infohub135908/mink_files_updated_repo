@@ -1,0 +1,8 @@
+candidate,scale,layers,parameters,verification,target_delta_percent,status
+GQA Transformer control,main,24 GQA,313467904,verified executable closed-form,0.000,available
+GQA Transformer control,pilot,6 GQA,41103872,verified executable closed-form,0.000,available
+Pure KDA (official FLA),main,24 KDA,UNAVAILABLE,requires installed pinned FLA model/config; no approximation used,UNAVAILABLE,blocked
+KDA + GQA hybrid,main,"(KDA,KDA,KDA,GQA) x 6",UNAVAILABLE,requires FLA KDA plus exact custom hybrid assembly,UNAVAILABLE,blocked
+Pure Gated DeltaNet (official FLA),main,24 GDN,UNAVAILABLE,requires installed pinned FLA model/config; no approximation used,UNAVAILABLE,blocked
+GDN + GQA hybrid,main,"(GDN,GDN,GDN,GQA) x 6",UNAVAILABLE,requires FLA GDN plus exact custom hybrid assembly,UNAVAILABLE,blocked
+Integral DeltaNet,research,upstream config only,UNAVAILABLE,upstream declares CUDA PyTorch requirement; no ROCm test,UNAVAILABLE,research-only
