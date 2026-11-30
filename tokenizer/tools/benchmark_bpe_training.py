@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
 if str(SRC) not in sys.path: sys.path.insert(0, str(SRC))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from benchmark_storage_scalability import peak_process_bytes  # noqa: E402
+from benchmark_storage_scalability import peak_rss_bytes as peak_process_bytes  # noqa: E402
 
 MIB = 1024 * 1024
 

@@ -83,8 +83,8 @@ class TrainingConfig:
             raise TrainingError("vocabulary size must be an integer")
         if self.vocab_size < BYTE_OFFSET + 256:
             raise TrainingError(f"vocabulary size must be at least {BYTE_OFFSET + 256}")
-        if self.implementation not in ("incremental", "reference"):
-            raise TrainingError("implementation must be 'incremental' or 'reference'")
+        if self.implementation not in ("incremental", "reference", "compact", "weighted"):
+            raise TrainingError("implementation must be 'incremental', 'reference', 'compact', or 'weighted'")
 
     def to_dict(self) -> dict:
         return {"vocab_size": self.vocab_size, "implementation": self.implementation}
@@ -270,6 +270,12 @@ def train_byte_bpe(corpus: TrainingCorpus, config: TrainingConfig | int, *,
     started = clock()
     if config.implementation == "incremental":
         tokenizer = IncrementalBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size)
+    elif config.implementation == "compact":
+        from .bpe_train_compact import CompactIncrementalBPETrainer
+        tokenizer = CompactIncrementalBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size)
+    elif config.implementation == "weighted":
+        from .bpe_train_compact import WeightedUnitBPETrainer
+        tokenizer = WeightedUnitBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size)
     else:
         tokenizer = ByteBPETokenizer.train(documents, config.vocab_size)
     seconds = clock() - started
@@ -292,7 +298,13 @@ def artifact_payload(run: TrainingRun) -> dict:
                 "config": run.config.to_dict()}
     body = {"format": ARTIFACT_FORMAT, "version": ARTIFACT_VERSION,
             "tokenizer": tokenizer, "training": training}
-    body["manifest_sha256"] = sha256_bytes(canonical_json_bytes(body))
+    # The manifest digest covers semantic identity only. Wall-clock training
+    # time (training.seconds) is operational metadata and is excluded so that
+    # two identical training runs produce the same manifest digest.
+    digest_body = {"format": body["format"], "version": body["version"],
+                   "tokenizer": body["tokenizer"],
+                   "training": {k: v for k, v in training.items() if k != "seconds"}}
+    body["manifest_sha256"] = sha256_bytes(canonical_json_bytes(digest_body))
     return body
 
 
@@ -330,7 +342,10 @@ def load_training_artifact(path: str | Path, *, expected_corpus_fingerprint: str
     if payload.get("version") != ARTIFACT_VERSION:
         raise TrainingArtifactError("unsupported training artifact version")
     supplied = payload.pop("manifest_sha256", None)
-    if not isinstance(supplied, str) or not hmac.compare_digest(supplied, sha256_bytes(canonical_json_bytes(payload))):
+    digest_payload = {"format": payload.get("format"), "version": payload.get("version"),
+                      "tokenizer": payload.get("tokenizer"),
+                      "training": {k: v for k, v in (payload.get("training") or {}).items() if k != "seconds"}}
+    if not isinstance(supplied, str) or not hmac.compare_digest(supplied, sha256_bytes(canonical_json_bytes(digest_payload))):
         raise TrainingArtifactError("artifact manifest digest mismatch")
     tokenizer_payload = payload.get("tokenizer"); training = payload.get("training")
     if not isinstance(tokenizer_payload, dict) or not isinstance(training, dict):
@@ -344,7 +359,7 @@ def load_training_artifact(path: str | Path, *, expected_corpus_fingerprint: str
     if training.get("vocab_size") != tokenizer.vocab_size or training.get("merges") != len(tokenizer.merges):
         raise TrainingArtifactError("artifact training metadata disagrees with tokenizer")
     config = training.get("config")
-    if not isinstance(config, dict) or config.get("vocab_size") != tokenizer.vocab_size or config.get("implementation") not in ("incremental", "reference"):
+    if not isinstance(config, dict) or config.get("vocab_size") != tokenizer.vocab_size or config.get("implementation") not in ("incremental", "reference", "compact", "weighted"):
         raise TrainingArtifactError("artifact training configuration is invalid")
     if not isinstance(training.get("corpus_id"), str) or not training["corpus_id"]:
         raise TrainingArtifactError("artifact corpus ID is invalid")
