@@ -95,7 +95,7 @@ class CompactIncrementalBPETrainer:
         self.occurrences[pair].add((document, left))
         self._offer(pair, pieces)
 
-    def _remove_edge(self, document: int, left: int) -> None:
+    def _remove_edge(self, document: int, left: int, pieces: list[bytes] | None = None) -> None:
         if left < 0:
             return
         right = self.nxt[document][left]
@@ -107,6 +107,9 @@ class CompactIncrementalBPETrainer:
         if self.counts[pair] <= 0:
             self.counts.pop(pair, None)
             self.occurrences.pop(pair, None)
+        else:
+            if pieces is not None:
+                self._offer(pair, pieces)
 
     def _offer(self, pair: tuple[int, int], pieces: list[bytes]) -> None:
         count = self.counts.get(pair)
@@ -144,9 +147,9 @@ class CompactIncrementalBPETrainer:
                 continue
             before = self.prev[document][left]
             after = self.nxt[document][right]
-            self._remove_edge(document, before)
-            self._remove_edge(document, left)
-            self._remove_edge(document, right)
+            self._remove_edge(document, before, pieces)
+            self._remove_edge(document, left, pieces)
+            self._remove_edge(document, right, pieces)
             self.values[document][left] = result
             self.nxt[document][left] = after
             self.alive[document][right] = 0

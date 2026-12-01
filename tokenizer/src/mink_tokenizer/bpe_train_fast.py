@@ -34,12 +34,17 @@ class IncrementalBPETrainer:
         if left < 0 or right < 0: return
         pair = (self.values[document][left], self.values[document][right]); self.counts[pair] += self.doc_weights[document]; self.occurrences[pair].add((document, left)); self._offer(pair, pieces)
 
-    def _remove_edge(self, document: int, left: int) -> None:
+    def _remove_edge(self, document: int, left: int, pieces: list[bytes] | None = None) -> None:
         if left < 0: return
         right = self.next[document][left]
         if right < 0: return
         pair = (self.values[document][left], self.values[document][right]); self.counts[pair] -= self.doc_weights[document]; self.occurrences[pair].discard((document, left))
         if self.counts[pair] <= 0: self.counts.pop(pair, None); self.occurrences.pop(pair, None)
+        else:
+            # Re-offer the new count so the lazy heap contains an entry at the
+            # current frequency.  Counts may change by more than one (weighted
+            # corpora), so the previous push alone is not sufficient.
+            if pieces is not None: self._offer(pair, pieces)
 
     def _offer(self, pair: tuple[int, int], pieces: list[bytes]) -> None:
         count = self.counts.get(pair, 0.0)
@@ -76,13 +81,15 @@ class IncrementalBPETrainer:
             right = self.next[document][left]
             if not self.alive[document][left] or right < 0 or not self.alive[document][right] or (self.values[document][left], self.values[document][right]) != pair: continue
             before = self.prev[document][left]; after = self.next[document][right]
-            self._remove_edge(document, before); self._remove_edge(document, left); self._remove_edge(document, right)
+            self._remove_edge(document, before, pieces); self._remove_edge(document, left, pieces); self._remove_edge(document, right, pieces)
             self.values[document][left] = result; self.next[document][left] = after; self.alive[document][right] = False
             if after >= 0: self.prev[document][after] = left
             self._add_edge(document, before, pieces); self._add_edge(document, left, pieces); applied += 1
         return applied
 
-    def train(self, vocab_size: int) -> ByteBPETokenizer:
+    def train(self, vocab_size: int, merge_prefix=None) -> ByteBPETokenizer:
+        if merge_prefix:
+            raise NotImplementedError("incremental trainer resume not implemented; use packed")
         if vocab_size < BYTE_OFFSET + 256: raise ValueError("vocabulary must reserve all special and byte IDs")
         pieces = [bytes((index,)) for index in range(256)]; merges: list[tuple[int, int, int]] = []; self._initialize(pieces)
         while BYTE_OFFSET + len(pieces) < vocab_size:

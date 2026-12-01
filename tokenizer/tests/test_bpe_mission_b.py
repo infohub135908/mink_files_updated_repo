@@ -16,6 +16,7 @@ sys.path.insert(0, str(SRC))
 from mink_tokenizer.bpe import ByteBPETokenizer
 from mink_tokenizer.bpe_train_fast import IncrementalBPETrainer
 from mink_tokenizer.bpe_train_compact import CompactIncrementalBPETrainer, WeightedUnitBPETrainer
+from mink_tokenizer.bpe_train_packed import PackedBPETrainer
 from mink_tokenizer.training import train_byte_bpe, TrainingConfig, SequenceCorpus
 
 VOCAB = 300
@@ -32,7 +33,7 @@ def test_reference_incremental_compact_weighted_agree():
             b"def foo(x): return x + 1\n" * 30,
             bytes(range(256)) * 3]
     r = _merges(docs, ByteBPETokenizer)
-    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer):
+    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer, PackedBPETrainer):
         assert _merges(docs, cls) == r, cls.__name__
 
 
@@ -42,7 +43,7 @@ def test_domain_weights_agree():
     # reference path uses _training_segments -> general only, so use general weights
     dw = {"general": 2.0}
     r = ByteBPETokenizer.train(iter(docs), 280, domain_weights=dw).merges
-    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer):
+    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer, PackedBPETrainer):
         assert cls(ByteBPETokenizer, iter(docs), dw).train(280).merges == r
 
 
@@ -58,21 +59,21 @@ def test_repeated_documents_weighted_exact():
 def test_self_overlapping():
     docs = [b"aaaaaa" * 10]
     r = ByteBPETokenizer.train(iter(docs), 265).merges
-    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer):
+    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer, PackedBPETrainer):
         assert cls(ByteBPETokenizer, iter(docs), None).train(265).merges == r
 
 
 def test_all_byte_values():
     docs = [bytes(range(256)) * 4]
     r = ByteBPETokenizer.train(iter(docs), 290).merges
-    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer):
+    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer, PackedBPETrainer):
         assert cls(ByteBPETokenizer, iter(docs), None).train(290).merges == r
 
 
 def test_empty_and_one_byte_docs():
     docs = [b"", b"a", b"", b"bb", b""]
     r = ByteBPETokenizer.train(iter(docs), 262).merges
-    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer):
+    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer, PackedBPETrainer):
         assert cls(ByteBPETokenizer, iter(docs), None).train(262).merges == r
 
 
@@ -83,7 +84,7 @@ def test_periodic_and_fibonacci():
         fib = a + b; a, b = b, fib
     docs = [fib, (b"ab" * 500), (b"abc" * 300)]
     r = ByteBPETokenizer.train(iter(docs), 275).merges
-    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer):
+    for cls in (IncrementalBPETrainer, CompactIncrementalBPETrainer, WeightedUnitBPETrainer, PackedBPETrainer):
         assert cls(ByteBPETokenizer, iter(docs), None).train(275).merges == r
 
 

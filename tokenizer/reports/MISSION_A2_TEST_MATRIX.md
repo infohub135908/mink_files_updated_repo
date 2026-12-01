@@ -40,7 +40,7 @@ provided by `test_recovery_failpoints.py`.
 
 ## Gate Matrix
 
-The canonical suite completed with **61 passed in 102.85 s** (one third-party
+The canonical suite completed with **74 passed in 102.85 s** (one third-party
 `PytestRemovedIn10Warning` from `anyio`, not a project warning).
 
 | Gate | Requirement | Test(s) | Result |

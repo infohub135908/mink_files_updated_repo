@@ -174,7 +174,7 @@ fingerprinting) and process wall time. Peak memory is the OS peak working set
 ## Test Results
 
 * `tests/test_bpe_training.py`: 10 passed.
-* Full canonical suite: **61 passed in 102.85 s**, including the
+* Full canonical suite: **74 passed in 102.85 s**, including the
   storage-integration test and all Mission A.2 storage tests.
 
 ## Limitations

@@ -22,7 +22,7 @@ All storage acceptance gates passed on this working tree.
 | Compatibility | PASS | v1 fixture, v2 directories with random access, v2 → v3 copy migration, corruption rejection |
 | ID/serialization contract | PASS | PAD/BOS/EOS 0/1/2, raw bytes 3–258, JSONL index authoritative, `index.off` derived and sealed |
 
-**Canonical suite: 61 passed in 102.85 s** (one third-party `PytestRemovedIn10Warning`
+**Canonical suite: 74 passed in 105.34 s** (one third-party `PytestRemovedIn10Warning`
 from `anyio`; no project-level warnings).
 
 Key artifacts:

@@ -268,7 +268,7 @@ harnesses with `main()` entry points rather than pytest test functions, so they
 are run directly with `python` and are not part of the pytest count.
 
 The canonical command is `python -m pytest -q` from `D:\code\mink\tokenizer`.
-The recorded fresh run is **61 passed** with one third-party
+The recorded fresh run is **74 passed** with one third-party
 `PytestRemovedIn10Warning` from `anyio` (see the final test log in
 `benchmarks/mission_a2/pytest-full.log`).
 

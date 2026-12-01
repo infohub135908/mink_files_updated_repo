@@ -1,9 +1,9 @@
 scenario,outcome,replay_records,replay_bytes,seconds,processed
-valid_unchanged,accepted,60,18247,0.058201,40
-modified_content,rejected,31,9410,0.00752,0
-changed_document_id,rejected,11,3314,0.008147,0
-reordered_documents,rejected,11,3314,0.007311,0
-inserted_document,rejected,6,1806,0.007158,0
-removed_document,rejected,21,6361,0.007799,0
-truncated_source,rejected,50,15193,0.008464,0
-changed_source_metadata,rejected,16,4834,0.007414,0
+valid_unchanged,accepted,60,18247,0.058831,40
+modified_content,rejected,31,9410,0.008791,0
+changed_document_id,rejected,11,3314,0.007398,0
+reordered_documents,rejected,11,3314,0.007726,0
+inserted_document,rejected,6,1806,0.007431,0
+removed_document,rejected,21,6361,0.008514,0
+truncated_source,rejected,50,15193,0.008339,0
+changed_source_metadata,rejected,16,4834,0.007383,0

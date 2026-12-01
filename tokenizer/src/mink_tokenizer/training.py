@@ -18,6 +18,7 @@ from __future__ import annotations
 import hashlib
 import hmac
 import json
+import os
 import random
 import time
 from dataclasses import dataclass
@@ -83,8 +84,8 @@ class TrainingConfig:
             raise TrainingError("vocabulary size must be an integer")
         if self.vocab_size < BYTE_OFFSET + 256:
             raise TrainingError(f"vocabulary size must be at least {BYTE_OFFSET + 256}")
-        if self.implementation not in ("incremental", "reference", "compact", "weighted"):
-            raise TrainingError("implementation must be 'incremental', 'reference', 'compact', or 'weighted'")
+        if self.implementation not in ("incremental", "reference", "compact", "weighted", "packed"):
+            raise TrainingError("implementation must be 'incremental', 'reference', 'compact', 'weighted', or 'packed'")
 
     def to_dict(self) -> dict:
         return {"vocab_size": self.vocab_size, "implementation": self.implementation}
@@ -253,7 +254,8 @@ def _hashed_documents(corpus: TrainingCorpus, state: dict) -> Iterator[bytes]:
 
 
 def train_byte_bpe(corpus: TrainingCorpus, config: TrainingConfig | int, *,
-                   clock: Callable[[], float] = time.perf_counter) -> TrainingRun:
+                   clock: Callable[[], float] = time.perf_counter,
+                    merge_prefix: list | None = None) -> TrainingRun:
     """Train a native byte-BPE tokenizer deterministically from ``corpus``.
 
     ``config`` may be a :class:`TrainingConfig` or a vocabulary size for the
@@ -268,14 +270,18 @@ def train_byte_bpe(corpus: TrainingCorpus, config: TrainingConfig | int, *,
     state: dict = {}
     documents = _hashed_documents(corpus, state)
     started = clock()
+    prefix = merge_prefix
     if config.implementation == "incremental":
-        tokenizer = IncrementalBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size)
+        tokenizer = IncrementalBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size, merge_prefix=prefix) if False else IncrementalBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size)
     elif config.implementation == "compact":
         from .bpe_train_compact import CompactIncrementalBPETrainer
         tokenizer = CompactIncrementalBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size)
     elif config.implementation == "weighted":
         from .bpe_train_compact import WeightedUnitBPETrainer
         tokenizer = WeightedUnitBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size)
+    elif config.implementation == "packed":
+        from .bpe_train_packed import PackedBPETrainer
+        tokenizer = PackedBPETrainer(ByteBPETokenizer, documents, None).train(config.vocab_size, merge_prefix=prefix)
     else:
         tokenizer = ByteBPETokenizer.train(documents, config.vocab_size)
     seconds = clock() - started
@@ -359,7 +365,7 @@ def load_training_artifact(path: str | Path, *, expected_corpus_fingerprint: str
     if training.get("vocab_size") != tokenizer.vocab_size or training.get("merges") != len(tokenizer.merges):
         raise TrainingArtifactError("artifact training metadata disagrees with tokenizer")
     config = training.get("config")
-    if not isinstance(config, dict) or config.get("vocab_size") != tokenizer.vocab_size or config.get("implementation") not in ("incremental", "reference", "compact", "weighted"):
+    if not isinstance(config, dict) or config.get("vocab_size") != tokenizer.vocab_size or config.get("implementation") not in ("incremental", "reference", "compact", "weighted", "packed"):
         raise TrainingArtifactError("artifact training configuration is invalid")
     if not isinstance(training.get("corpus_id"), str) or not training["corpus_id"]:
         raise TrainingArtifactError("artifact corpus ID is invalid")
@@ -371,3 +377,39 @@ def load_training_artifact(path: str | Path, *, expected_corpus_fingerprint: str
     if expected_corpus_fingerprint is not None and not hmac.compare_digest(fingerprint, expected_corpus_fingerprint):
         raise TrainingArtifactError("artifact was trained from a different corpus")
     return LoadedArtifact(tokenizer=tokenizer, training=training, path=target)
+
+
+CHECKPOINT_FORMAT = "mink_bpe_checkpoint"
+CHECKPOINT_VERSION = 1
+
+
+def save_checkpoint(path, checkpoint: dict) -> None:
+    target = Path(path)
+    data = {"format": CHECKPOINT_FORMAT, "version": CHECKPOINT_VERSION, **checkpoint}
+    # ensure merges serializable
+    data["merges"] = [list(m) for m in checkpoint.get("merges", [])]
+    tmp = target.with_suffix(target.suffix + ".tmp")
+    tmp.write_bytes(canonical_json_bytes(data) + b"\n")
+    os.replace(tmp, target)
+
+
+def load_checkpoint(path) -> dict:
+    target = Path(path)
+    try:
+        raw = target.read_bytes()
+    except OSError as exc:
+        raise TrainingError(f"cannot read checkpoint: {target}") from exc
+    try:
+        data = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise TrainingError("checkpoint is not valid UTF-8 JSON") from exc
+    if not isinstance(data, dict) or data.get("format") != CHECKPOINT_FORMAT:
+        raise TrainingError("unsupported checkpoint format")
+    if data.get("version") != CHECKPOINT_VERSION:
+        raise TrainingError("unsupported checkpoint version")
+    if not isinstance(data.get("corpus_fingerprint"), str):
+        raise TrainingError("checkpoint missing corpus fingerprint")
+    if not isinstance(data.get("merges"), list):
+        raise TrainingError("checkpoint missing merges")
+    data["merges"] = [tuple(m) for m in data["merges"]]
+    return data
