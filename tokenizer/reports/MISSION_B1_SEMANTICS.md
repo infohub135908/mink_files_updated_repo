@@ -23,7 +23,7 @@
 
 - Select the pair with the highest total weighted count.
 - Minimum count: any count > 0 (i.e., at least one occurrence).
-- Tie-breaking: among equal counts, choose the pair whose merged byte sequence is lexicographically smallest; then by pair (left_id, right_id) ascending. Implemented as `min(counts, key=lambda item: (-counts[item], pieces[...] + pieces[...], item))`.
+- Tie-breaking: among equal counts, choose the pair whose merged byte sequence is lexicographically smallest; then by pair (left_id, right_id) ascending. Implemented via a binary heap keyed on `(-count, merged_bytes, pair)` (lazy stale-entry skipping). The reference trainer uses `min(counts, key=...)` over the count dict; both produce identical selection.
 - Stale heap entries (lazy heap) are skipped when their recorded count or merged bytes no longer match.
 - If no valid pair remains (counts empty), training stops early (achieved vocab < requested).
 - If the target vocabulary exceeds available distinct merges, the trainer raises/records exhaustion rather than inventing merges. `train_byte_bpe` raises `TrainingError` if `tokenizer.vocab_size != config.vocab_size`.

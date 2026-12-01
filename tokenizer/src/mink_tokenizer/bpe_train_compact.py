@@ -201,11 +201,14 @@ class WeightedUnitBPETrainer:
 
         # Deduplicate (segment, domain) -> total weight.
         unit_weights: dict[tuple[bytes, str], Fraction] = defaultdict(lambda: Fraction(0, 1))
+        input_units = 0
         for document in documents:
             for segment, domain in owner._training_segments(bytes(document)):
                 if not segment:
                     continue
                 unit_weights[(bytes(segment), domain)] += self._weights.get(domain, Fraction(1, 1))
+                input_units += 1
+        self._input_units = input_units
 
         # Each unique unit gets weight = sum of its document weights. Store as a
         # single "document" entry with that weight. We keep the same per-position
@@ -245,7 +248,11 @@ class WeightedUnitBPETrainer:
 
     @property
     def dedup_ratio(self) -> float:
-        return 0.0
+        unique = len(self.values)
+        total = getattr(self, "_input_units", unique)
+        if total == 0:
+            return 1.0
+        return unique / total
 
 
 def train_compact(owner, documents, vocab_size, *, domain_weights=None):
