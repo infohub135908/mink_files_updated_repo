@@ -1,0 +1,560 @@
+=== GH: scaleapi/SWE-bench_Pro-os ===
+status=200 lic={'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'} stars=579 archived=False
+desc=SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?
+README head:
+## SWE-Bench Pro
+
+Code and data for the following works:
+* <a href="https://static.scale.com/uploads/654197dc94d34f66c0f5184e/SWEAP_Eval_Scale%20(9).pdf">SWE-bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?</a>
+
+* HuggingFace: <a href="https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro">https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro</a>
+
+* Public Leaderboard: <a href="https://scale.com/leaderboard/swe_bench_pro_public">https://scale.com/leaderboard/swe_bench_pro_public</a>
+
+* Commercial (Private) Leaderboard: <a href="https://labs.scale.com/leaderboard/swe_bench_pro_private">https://labs.scale.com/leaderboard/swe_bench_pro_private</a>
+
+## News
+
+(9/22) **SWE-Bench Pro V2 released.** 642 validated tasks in Harbor format under [`v2/`](v2/), the HARD-51 subset, and the locked-protocol tooling (offline agent phase, fresh-sandbox re-grading). The HuggingFace `default` config is now V2; v1 is kept as config `v1` / tag `v1.0`. See [`v2/README.md`](v2/README.md).
+
+(05/18) We have identified some issues with the leaderboard and are currently working on addressing them. 
+
+(2/9) We have removed some unit tests which were outdated (e.g. required the year 2025) or were previously not intended to be included. 
+
+(1/7) We have fixed an issue with tutao instances where they take a long time to eval. The relevant run scripts are updated.
+
+(10/28) We added mini-swe-agent! Results are comparable to SWE-Agent for Sonnet 4.5. Feel free to give it a shot. (credit @mi
+
+=== GH: IBM/Project_CodeNet ===
+status=200 lic={'key': 'apache-2.0', 'name': 'Apache License 2.0', 'spdx_id': 'Apache-2.0', 'url': 'https://api.github.com/licenses/apache-2.0', 'node_id': 'MDc6TGljZW5zZTI='} stars=1703 archived=False
+desc=This repository is to support contributions for tools for the Project CodeNet dataset hosted in DAX
+README head:
+# Project CodeNet
+
+[![DOI](https://zenodo.org/badge/363800912.svg)](https://zenodo.org/badge/latestdoi/363800912)
+
+The goal of Project CodeNet is to provide the *AI-for-Code* research community with a large scale, diverse, and high quality curated dataset to drive innovation in AI techniques. 
+
+## Table of Contents
+
+   * [Introduction](#introduction)
+      * [Differentiation](#differentiation)
+      * [Benchmarks](#benchmarks)
+      * [Potential use cases](#potential-use-cases)
+      * [Usability](#usability)
+   * [Models and experiments](#models-and-experiments)
+   * [Relevant links](#relevant-links)
+   * [Download the dataset](#download-the-dataset)
+   * [Dataset overview](#dataset-overview)
+      * [Dataset statistics](#dataset-statistics)
+   * [Data](#data)
+   * [Metadata](#metadata)
+      * [Metadata at the dataset level](#metadata-at-the-dataset-level)
+      * [Metadata at the problem level](#metadata-at-the-problem-level)
+   * [Directory structure and naming convention](#directory-structure-and-naming-convention)
+   * [Relationships among the metadata and data](#relationships-among-the-metadata-and-data)
+      * [Example of getting the source file for a particular submission](#example-of-getting-the-source-file-for-a-particular-submission)
+      * [Example of getting the metadata for a particular source file](#example-of-getting-the-metadata-for-a-particular-source-file)
+   * [Tools to process source files](#tools-to-process-source-files)
+      * [Statistics](#statisti
+
+=== GH: scicode-bench/SciCode ===
+status=200 lic={'key': 'apache-2.0', 'name': 'Apache License 2.0', 'spdx_id': 'Apache-2.0', 'url': 'https://api.github.com/licenses/apache-2.0', 'node_id': 'MDc6TGljZW5zZTI='} stars=246 archived=False
+desc=A benchmark that challenges language models to code solutions for scientific problems
+README head:
+# SciCode 
+
+[**Homepage**](https://scicode-bench.github.io/) | [**Paper**](https://arxiv.org/abs/2407.13168)
+
+
+This repo contains the evaluation code for the paper "[SciCode: A Research Coding Benchmark Curated by Scientists](https://arxiv.org/abs/2407.13168)"
+
+## 🔔News
+
+**[2025-02-17]: SciCode benchmark is available at [HuggingFace Datasets](https://huggingface.co/datasets/SciCode1/SciCode)!**
+
+**[2025-02-01]: Results for DeepSeek-R1, DeepSeek-V3, and OpenAI o3-mini are added.**
+
+**[2025-01-24]: SciCode has been integrated with [`inspect_ai`](https://inspect.ai-safety-institute.org.uk/) for easier and faster model evaluations.**
+
+**[2024-11-04]: Leaderboard is on! Check [here](https://scicode-bench.github.io/leaderboard/). We have also added Claude Sonnet 3.5 (new) results.**
+
+**[2024-10-01]: We have added OpenAI o1-mini and o1-preview results.**
+
+**[2024-09-26]: SciCode is accepted at NeurIPS D&B Track 2024.**
+
+**[2024-08-22]: The SciCode benchmark has been successfully integrated into [OpenCompass](https://github.com/open-compass/opencompass).**
+
+**[2024-07-24]: We add the scientist-annotated background and support setup for w/ background evaluation.**
+
+## Introduction
+SciCode is a challenging benchmark designed to evaluate the capabilities of language models (LMs) in generating code for solving realistic scientific research problems. It has a diverse coverage of **16** subdomains from **5** domains: Physics, Math, Material Science, Biology, and Chemistry. Unlike previous 
+
+=== GH: pdebench/PDEBench ===
+status=200 lic={'key': 'other', 'name': 'Other', 'spdx_id': 'NOASSERTION', 'url': None, 'node_id': 'MDc6TGljZW5zZTA='} stars=1243 archived=False
+desc=PDEBench: An Extensive Benchmark for Scientific Machine Learning
+README head:
+# PDEBench
+
+The code repository for the NeurIPS 2022 paper
+[PDEBench: An Extensive Benchmark for Scientific Machine Learning](https://arxiv.org/abs/2210.07182)
+
+:tada:
+[**SimTech Best Paper Award 2023**](https://www.simtech.uni-stuttgart.de/press/SimTech-Best-Paper-Award-2023-Benchmark-for-ML-for-scientific-simulations)
+:confetti_ball:
+
+PDEBench provides a diverse and comprehensive set of benchmarks for scientific
+machine learning, including challenging and realistic physical problems. This
+repository consists of the code used to generate the datasets, to upload and
+download the datasets from the data repository, as well as to train and evaluate
+different machine learning models as baselines. PDEBench features a much wider
+range of PDEs than existing benchmarks and includes realistic and difficult
+problems (both forward and inverse), larger ready-to-use datasets comprising
+various initial and boundary conditions, and PDE parameters. Moreover, PDEBench
+was created to make the source code extensible and we invite active
+participation from the SciML community to improve and extend the benchmark.
+
+![Visualizations of some PDE problems covered by the benchmark.](https://github.com/pdebench/PDEBench/blob/main/pdebench_examples.PNG)
+
+Created and maintained by Makoto Takamoto
+`<makoto.takamoto@neclab.eu, takamtmk@gmail.com>`, Timothy Praditia
+`<timothy.praditia@iws.uni-stuttgart.de>`, Raphael Leiteritz, Dan MacKinlay,
+Francesco Alesiani, Dirk Pflüger, and Mathias Niepert.
+
+---
+## Com
+
+=== GH: facebookresearch/cwm ===
+status=200 lic={'key': 'other', 'name': 'Other', 'spdx_id': 'NOASSERTION', 'url': None, 'node_id': 'MDc6TGljZW5zZTA='} stars=922 archived=False
+desc=Research code artifacts for Code World Model (CWM) including inference tools, reproducibility, and documentation.
+README head:
+# Code World Model
+
+Code World Model (CWM) is a 32-billion-parameter open-weights LLM, to advance research on code generation with world models.
+
+The CWM release includes model weights (pre-trained, SFT and instruction-tuned), the technical report, the model card and starting code to run inference with the model, and reproduce the reported numbers on key benchmarks such as SWE-bench Verified, LiveCodeBench, AIME and MATH.
+
+Check out the accompanying [Code World Model Tech Report](https://ai.meta.com/research/publications/cwm/).
+
+## Summary
+
+We introduce Code World Model (CWM). CWM is an LLM for code generation and reasoning about code that has, in particular, been trained to better represent and reason about how code and commands affect the state of a program or system. Specifically, we mid-trained CWM on a large number of observation-action trajectories from Python execution traces and agentic interactions in containerized environments. We post-trained with extensive multi-task RL in verifiable coding, math, and multi-turn software engineering environments.
+
+## Model download
+
+### Hugging Face weights
+
+The model weights are available on Hugging Face for use with vLLM.
+
+| Model | Description | Download |
+|---|---|---|
+| `cwm` | Instruction-tuned model |  [🤗 Hugging Face](https://huggingface.co/facebook/cwm) |
+| `cwm-sft` | SFT model | [🤗 Hugging Face](https://huggingface.co/facebook/cwm-sft) |
+| `cwm-pretrain` | Pre-trained model | [🤗 Hugging Face](https://huggingface.co/face
+
+=== GH: logpai/loghub ===
+status=200 lic={'key': 'other', 'name': 'Other', 'spdx_id': 'NOASSERTION', 'url': None, 'node_id': 'MDc6TGljZW5zZTA='} stars=2936 archived=False
+desc=A large collection of system log datasets for AI-driven log analytics [ISSRE'23]
+README head:
+<p align="center"> <a href="https://github.com/logpai"> <img src="https://cdn.jsdelivr.net/gh/logpai/logpai.github.io@master/img/logpai_logo.jpg" width="480"></a></p>
+
+
+<div>
+<a href="https://github.com/logpai/loghub/stargazers"><img src="http://bytecrank.com/nastyox/reporoster/php/stargazersSVG.php?user=logpai&repo=loghub" width="600"/><a/>
+</div>
+
+# Loghub
+
+Loghub maintains a collection of system logs, which are freely accessible for AI-driven log analytics research. Some of the logs are production data released from previous studies, while some others are collected from real systems in our lab environment. Wherever possible, the logs are NOT sanitized, anonymized or modified in any way. These log datasets are freely available for research or academic work.
+
+🤗 We proudly announce that the loghub datasets have attained total <a href="https://doi.org/10.5281/zenodo.1144100"><img src="https://img.shields.io/endpoint?&url=https://cdn.jsdelivr.net/gh/logpai/loghub@zenodo/downloads.json&labelColor=1AE&color=DDEEFF&style=flat&label=Downloads"></a> by more than [**450 organizations**](https://github.com/logpai/loghub/wiki/Loghub-download-list) from both industry and academia.
+
+### Logs currently available
+
+🔗 Get raw logs via hyperlinks in the Download column.
+
+| Dataset              | Description | Labeled | Time Span  |  #Lines  |   Raw Size   |  Download  |
+| :---------------------------- | :--------|  :--------: | --------: | ---------: | ------: | :------: | 
+|<tr><th colspan=7
+
+=== GH: logpai/loghub-2.0 ===
+status=200 lic={'key': 'other', 'name': 'Other', 'spdx_id': 'NOASSERTION', 'url': None, 'node_id': 'MDc6TGljZW5zZTA='} stars=156 archived=False
+desc=A Large-scale Evaluation for Log Parsing Techniques: How Far are We? [ISSTA'24]
+README head:
+# Loghub-2.0
+
+Loghub-2.0 is an improved collection of large-scale annotated datasets for log parsing based on [Loghub](https://github.com/logpai/loghub).
+
+Based on Loghub-2.0, we propose a more comprehensive benchmark of log parsers. The detailed evaluation results could be found at [RQ_experiments](RQs_experiments/README.md) 🔗.
+
+
+## Datasets Characteristics
+
+| Software systems          | # Annotated Logs (Loghub-2.0) | # Templates  (Loghub-2.0) | # Templates (Loghub-2k) |
+| ------------------------- | ------------------------- | --------------------- | ----------------------- |
+| **Distributed systems**   |                           |                       |                         |
+| Hadoop                    | 179,993                   | 236                   | 114                     |
+| HDFS                      | 11,167,740                | 46                    | 14                      |
+| OpenStack                 | 207,632                   | 48                    | 43                      |
+| Spark                     | 16,075,117                | 236                   | 36                      |
+| Zookeeper                 | 74,273                    | 89                    | 50                      |
+| **Supercomputer systems** |                           |                       |                         |
+| BGL                       | 4,631,261                 | 320                   | 120                     |
+| HPC                       | 429,987             
+
+=== GH: princeton-nlp/intercode ===
+status=200 lic={'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'} stars=259 archived=False
+desc=[NeurIPS 2023 D&B] Code repository for InterCode benchmark https://arxiv.org/abs/2306.14898
+README head:
+# 🔄 InterCode
+Build interactive code environments for interactive code agents.
+
+<p>
+    <a href="https://badge.fury.io/py/intercode-bench">
+        <img src="https://badge.fury.io/py/intercode-bench.svg">
+    </a>
+    <a href="https://www.python.org/">
+        <img alt="Build" src="https://img.shields.io/badge/Python-3.8+-1f425f.svg?color=purple">
+    </a>
+    <a href="https://copyright.princeton.edu/policy">
+        <img alt="License" src="https://img.shields.io/badge/License-MIT-blue">
+    </a>
+</p>
+
+Please refer to the [change log](https://github.com/princeton-nlp/intercode/blob/master/CHANGELOG.md) for information on the latest updates to the InterCode environment.
+
+## 👋 Overview
+InterCode is a lightweight, flexible, and easy-to-use **framework for designing interactive code environments** to **evaluate language agents that can code**.
+
+For an overview of InterCode, building interactive code tasks with InterCode, and evaluating agents on InterCode environments, please check out our [website](https://intercode-benchmark.github.io/), [wiki](https://github.com/princeton-nlp/intercode/wiki), and the original paper:
+
+**[InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback](https://arxiv.org/abs/2306.14898)**    
+[John Yang](https://john-b-yang.github.io/), [Akshara Prabhakar](https://aksh555.github.io/), [Karthik Narasimhan](https://www.cs.princeton.edu/~karthikn/), [Shunyu Yao](https://ysymyth.github.io/)
+
+<img src="assets/preview.png">
+
+## 🚀 Q
+
+=== GH: Scientific-Computing-Lab-NRCN/MPI-rical ===
+status=200 lic=None stars=7 archived=False
+desc=MPI-rical: Data-Driven MPI Distributed Parallelism Assistance with Transformers
+README head:
+# MPI-rical: Data-Driven MPI Distributed Parallelism Assistance with Transformers
+Message Passing Interface (MPI) plays a crucial role in distributed memory parallelization across multiple nodes. However, parallelizing MPI code manually, and specifically, performing domain decomposition, is a challenging, error-prone task. In this paper, we address this problem by developing MPI-RICAL, a novel data-driven, programming-assistance tool that assists programmers in writing domain decomposition based distributed memory parallelization code. Specifically, we train a supervised language model to suggest MPI functions and their proper locations in the code on the fly. We also introduce MPICodeCorpus, the first publicly available corpus of MPI-based parallel programs that is created by mining more than 15,000 open-source repositories on GitHub. Experimental results have been done on MPICodeCorpus and more importantly, on a compiled benchmark of MPI-based parallel programs for numerical computations that represent real-world scientific applications. MPI-RICAL achieves F1 scores between 0.87-0.91 on these programs, demonstrating its accuracy in suggesting correct MPI functions at appropriate code locations.
+Overall, our approach represents a significant step forward in advising MPI code through distributed memory systems writing, which can save valuable time and resources for software developers and researchers.
+          
+## Desired Objective  ##
+![](images/objective.PNG)
+A data-orient
+
+=== GH: Scientific-Computing-Lab-NRCN/MPI-rigen ===
+status=200 lic=None stars=16 archived=False
+desc=MPI Code Generation through Domain-Specific Language Models
+README head:
+# MPI Code Generation through Domain-Specific Language Models
+The imperative need to scale computation across numerous
+nodes accentuates the significance of efficient parallel com-
+puting, particularly in the realm of Message Passing Interface (MPI) integration. While MPI serves as a cornerstone for
+large-scale parallelism, its seamless integration into codebases,
+especially concerning domain decomposition, has proven challenging. Static tools aimed at addressing this hurdle have exhib-
+ited limited effectiveness and scalability. Surprisingly, contemporary language models designed for code-related problem-
+solving have demonstrated utility in parallel programming
+tasks such as OpenMP shared memory pragma generation.
+However, the nuanced task of generating intricate, multi-functional
+MPI codes across diverse locations has remained unexplored.
+This study first investigates the performance of state-of-
+the-art language models in generating MPI codes using varied
+context sizes for next-token predictions, employing the HPCorpusMPI dataset (based on MPICodeCorpus and HPCorpus). Findings reveal that widely used models like GPT-3.5 and
+specialized multi-lingual code models like PolyCoder exhibit
+notable performance degradation when generating MPI codes
+compared to their outcomes for general-purpose codes. In contrast, domain-specific models like MonoCoder, pre-trained
+for the C and C++ languages associated with MPI, outperform larger models, showcasing high generality capabilities,
+e
+
+=== GH: parallelcodefoundry/HPC-Coder ===
+status=200 lic={'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'} stars=19 archived=False
+desc=Scripts for fine-tuning an HPC Code LLM
+README head:
+# HPC-Coder-v2
+
+The HPC-Coder-v2-6.7b model is an HPC code LLM fine-tuned on an instruction
+dataset catered to common HPC topics such as parallelism, optimization,
+accelerator porting, etc. This version is a fine-tuning of the [Deepseek Coder
+6.7b](https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-base) model. It is
+fine-tuned on the
+[hpc-instruct](https://huggingface.co/datasets/hpcgroup/hpc-instruct),
+[oss-instruct](https://huggingface.co/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K),
+and
+[evol-instruct](https://huggingface.co/datasets/nickrosh/Evol-Instruct-Code-80k-v1)
+datasets. We utilized the distributed training library
+[AxoNN](https://github.com/axonn-ai/axonn) to fine-tune in parallel across many
+GPUs.
+
+HPC-Coder-v2-6.7b is the best performing LLM under 30b parameters on the
+[ParEval](https://github.com/parallelcodefoundry/ParEval) parallel code
+generation benchmark in terms of _correctness_ and _performance_. It scores
+similarly to 34B and commercial models like Phind-V2 and GPT-4 on parallel code
+generation.
+
+## Using HPC-Coder-v2
+
+The model is provided as a standard huggingface model with safetensor weights.
+The weights are available on
+[huggingface](https://huggingface.co/hpcgroup/hpc-coder-v2-6.7b). It can be used
+with [transformers
+pipelines](https://huggingface.co/docs/transformers/en/main_classes/pipelines),
+[vllm](https://github.com/vllm-project/vllm), or any other standard model
+inference framework. HPC-Coder-v2 is an instruct model and prompts need to
+
+=== GH: ramanathanlab/genslm ===
+status=200 lic={'key': 'mit', 'name': 'MIT License', 'spdx_id': 'MIT', 'url': 'https://api.github.com/licenses/mit', 'node_id': 'MDc6TGljZW5zZTEz'} stars=141 archived=False
+desc=GenSLMs: Genome-scale language models reveal SARS-CoV-2 evolutionary dynamics
+README head:
+# GenSLMs: Genome-scale language models reveal SARS-CoV-2 evolutionary dynamics
+
+<img width="1220" alt="genslm_header" src="https://user-images.githubusercontent.com/59709404/201488225-25d7eefb-29c9-4780-a1c1-d9820abcbdc3.png">
+
+## Preprint
+Available here: https://www.biorxiv.org/content/10.1101/2022.10.10.511571v2
+
+## Table of Contents
+1. [Installation](#installation)
+2. [Usage](#usage)
+3. [Contributing](#contributing)
+4. [License](#license)
+5. [Citations](#citations)
+
+## Installation
+
+To install `genslm` on most systems:
+```bash
+pip install git+https://github.com/ramanathanlab/genslm
+```
+
+GenSLMs were trained on the [Polaris](https://www.alcf.anl.gov/polaris) and [Perlmutter](https://perlmutter.carrd.co/) supercomputers. For installation on these systems, please see [`INSTALL.md`](https://github.com/ramanathanlab/genslm/blob/main/docs/INSTALL.md).
+
+## Usage
+> :warning: **Model weights will be unavailable May 5, 2023 to May 12, 2023**
+
+> :warning: **Model weights downloaded prior to May 3, 2023 have a small issue in name space. Please redownload models for fix.**
+
+Our pre-trained models and datasets can be downloaded from this [Globus Endpoint](https://app.globus.org/file-manager?origin_id=25918ad0-2a4e-4f37-bcfc-8183b19c3150&origin_path=%2F).
+
+Use GenSLMs to compute sequence embeddings for downsteam tasks, generate synthetic sequences, or easily extend them to your own application.
+
+### Compute embeddings [![Open in Colab](https://colab.research.google.com/assets/colab-badg
+
+=== GH: aliasrobotics/cai ===
+status=200 lic={'key': 'other', 'name': 'Other', 'spdx_id': 'NOASSERTION', 'url': None, 'node_id': 'MDc6TGljZW5zZTA='} stars=9891 archived=True
+desc=Cybersecurity AI (CAI), the framework for AI Security
+README head:
+<div align="center">
+
+# Cybersecurity AI · `CAI`
+
+**The open framework that established Cybersecurity AI as a research domain.**<br>
+*Archived. The research it produced continues.*
+
+[![Status](https://img.shields.io/badge/status-archived-6b7f8a?style=flat-square&labelColor=254450)](https://github.com/aliasrobotics/cai)
+[![Successor](https://img.shields.io/badge/successor-Cybersecurity_Superintelligence-62CAB1?style=flat-square&labelColor=254450)](https://aliasrobotics.com/cybersecuritysuperintelligence.php)
+[![Research](https://img.shields.io/badge/research-18_papers-62CAB1?style=flat-square&labelColor=254450)](https://aliasrobotics.com/research-security.php)
+[![Funding](https://img.shields.io/badge/co--funded_by-EIC_Accelerator_RIS-7aafdc?style=flat-square&labelColor=254450)](https://cordis.europa.eu/project/id/101161136)
+[![License](https://img.shields.io/badge/license-MIT_%2B_Proprietary-c8b4e8?style=flat-square&labelColor=254450)](LICENSE)
+
+[![Move to CSI](https://img.shields.io/badge/MOVE_TO_CSI-62CAB1?style=for-the-badge&labelColor=254450)](https://aliasrobotics.com/cybersecuritysuperintelligence.php)
+[![Read the research](https://img.shields.io/badge/READ_THE_RESEARCH-254450?style=for-the-badge&labelColor=254450)](#-the-research)
+[![Contact](https://img.shields.io/badge/CONTACT-529d86?style=for-the-badge&labelColor=254450)](mailto:support@aliasrobotics.com)
+
+</div>
+
+---
+
+> [!IMPORTANT]
+> **📦 This repository is archived.**
+>
+> `CAI` is no longer under active development
+
+=== GH: aanand300/auditlogsbench ===
+status=200 lic=None stars=9 archived=False
+desc=None
+README head:
+# AuditBench
+
+AuditBench is a benchmark dataset for evaluating the capabilities of LLMs at investigating security-related system audit logs. This repository accompanies the paper **"Benchmarking and Exploring the Capabilities of LLMs for Attack Investigations"** ([arXiv](https://arxiv.org/pdf/2606.10281)) and provides the benchmark data, the code to run LLM inference on it, and the code to score the LLM outputs against the ground truth.
+
+The paper evaluates five frontier LLMs (GPT-5, Gemini 2.5 Pro, GPT-5 mini, Gemini 2.5 Flash, and Llama 4 Maverick) on four investigation tasks (attack classification, lateral movement, persistence, and exfiltration) over two datasets: 25 lab-generated scenarios (Lab data, Linux and Windows, available in a raw and an edge representation) and 26 scenarios curated from DARPA OpTC (edge representation only). Results are reported as true positive rate (TPR), false positive rate (FPR) and F1 score per task and representation.
+
+**Note:** The paper's Llama 4 Maverick results were produced with `meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8` served through Together AI. That model is now deprecated on our Together AI account, so the code currently uses Kimi-k2.5 (`moonshotai/kimi-k2.5`) as a substitute for it. Kimi is not part of the paper; the Llama model still runs unchanged with `--llm "llama"` if your Together AI account has access to it.
+
+## Project Structure
+```
+auditbench/
+├─ data/                                   # the benchmark data on it
+
+=== GH: fastai/numerical-linear-algebra ===
+status=200 lic=None stars=11026 archived=False
+desc=Free online textbook of Jupyter notebooks for fast.ai Computational Linear Algebra course
+README head:
+## Computational Linear Algebra for Coders
+
+This course is focused on the question: **How do we do matrix computations with acceptable speed and acceptable accuracy?**
+
+This course was taught in the [University of San Francisco's Masters of Science in Analytics](https://www.usfca.edu/arts-sciences/graduate-programs/analytics) program, summer 2017 (for graduate students studying to become data scientists).  The course is taught in Python with Jupyter Notebooks, using libraries such as Scikit-Learn and Numpy for most lessons, as well as Numba (a library that compiles Python to C for faster performance) and PyTorch (an alternative to Numpy for the GPU) in a few lessons.
+
+Accompanying the notebooks is a [playlist of lecture videos, available on YouTube](https://www.youtube.com/playlist?list=PLtmWHNX-gukIc92m1K0P6bIOnZb-mg0hY).  If you are ever confused by a lecture or it goes too quickly, check out the beginning of the next video, where I review concepts from the previous lecture, often explaining things from a new perspective or with different illustrations, and answer questions.
+
+## Getting Help
+You can ask questions or share your thoughts and resources using the [**Computational Linear Algebra** category on our fast.ai discussion forums](http://forums.fast.ai/c/lin-alg).
+
+## Table of Contents
+The following listing links to the notebooks in this repository, rendered through the [nbviewer](http://nbviewer.jupyter.org) service.  Topics Covered:
+### [0. Course Logistics](https://n
+
+=== GH: camel-ai/seta-env ===
+status=200 lic={'key': 'apache-2.0', 'name': 'Apache License 2.0', 'spdx_id': 'Apache-2.0', 'url': 'https://api.github.com/licenses/apache-2.0', 'node_id': 'MDc6TGljZW5zZTI='} stars=154 archived=False
+desc=💻 SETA: Scaling Environments for Terminal Agents - Environments
+README head:
+# SETA Environments for RL Training
+
+
+<p align="center">
+    <img src="assets/TerminalAgent.jpg" width="90%">
+</p>
+
+<p align="center">
+<a href="https://github.com/camel-ai/seta" style="margin-right: 24px; margin-left: 24px;">SETA Code</a> |
+<a href="https://github.com/camel-ai/seta-env/tree/main/Dataset" style="margin-right: 24px; margin-left: 24px;">RL dataset</a> |
+<a href="https://eigent-ai.notion.site/SETA-Scaling-Environments-for-Terminal-Agents-2d2511c70ba280a9b7c0fe3e7f1b6ab8" style="margin-right: 24px; margin-left: 24px;">Project Report</a> |
+<a href="https://huggingface.co/camel-ai/seta-rl-qwen3-8b" style="margin-left: 24px;">RL model</a>
+</p>
+
+
+## Dataset Description
+
+**SETA RL dataset is part of CAMEL-AI Scaling Environments for Agents project, generated with fully automated and scalable  
+synthesis and verification pipeline, is compatible with Terminal-Bench task format.**
+
+Each folder under the repo is a unique task, consisting of `task.yaml`, `Dockerfile`, `run-tests.sh`, which covers the task instruction, the docker container definition, and verifiable evaluation. 
+
+## Usage
+
+
+1. Clone the code repo
+
+```bash
+git clone https://github.com/camel-ai/seta
+```
+
+3. Using `download` in code repo
+
+```bash
+python -u training/data_utils/download_data.py synth_data
+``` 
+
+5. Convert dataset format to `parquet` using utility in code repo
+
+```bash
+python -u training/data_utils/convert_tasks_to_dataset.py --tasks_dir <path/to/dataset> --output_dir <path/to/dataset>
+```
+
+
+
+
+# L
+
+=== GH: common-pile/comma ===
+status=404 lic=None stars=None archived=None
+desc=None
+README head:
+
+
+=== ARXIV ===
+--- 2605.00072 ---
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5wYMqUTi9WP/8Z7h/O7oZ+Mb/Dk</id>
+  <title>arXiv Query: search_query=&amp;id_list=2605.00072&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-04T18:26:16Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2605.00072" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.00072v2</id>
+    <title>XekRung Technical Report</title>
+    <updated>2026-11-06T15:12:48Z</updated>
+    <link href="https://arxiv.org/abs/2605.00072v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.00072v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present XekRung, a frontier large language model for cybersecurity, designed to provide comprehensive security capabilities. To achieve this, we develop diverse data synthesis pipelines tailored to the cybersecurity domain, enabling the scalable construction of high-quality training data and providing a strong foundation for cybersecurity knowledge and understanding. Building on this foundation, we establish a complete training pipeline spanning continued pre
+
+--- 2502.06858 ---
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/9rT53F5HZJt0y+O1t0DnP3IlOkU</id>
+  <title>arXiv Query: search_query=&amp;id_list=2502.06858&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-04T18:26:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2502.06858" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.06858v1</id>
+    <title>LLM-Supported Natural Language to Bash Translation</title>
+    <updated>2025-02-07T19:35:55Z</updated>
+    <link href="https://arxiv.org/abs/2502.06858v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06858v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Bourne-Again Shell (Bash) command-line interface for Linux systems has complex syntax and requires extensive specialized knowledge. Using the natural language to Bash command (NL2SH) translation capabilities of large language models (LLMs) for command composition circumvents these issues. However, the NL2SH performance of LLMs is difficult to assess due to inaccurate test data and unreliable heuristics for determining the functional
+
+--- 2602.02619 ---
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/YiVIfGJigactzNh9+AK4fFfOWZ8</id>
+  <title>arXiv Query: search_query=&amp;id_list=2602.02619&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-04T18:26:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2602.02619" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.02619v2</id>
+    <title>daVinci-Agency: Unlocking Long-Horizon Agency Data-Efficiently</title>
+    <updated>2026-02-04T04:59:27Z</updated>
+    <link href="https://arxiv.org/abs/2602.02619v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02619v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While Large Language Models (LLMs) excel at short-term tasks, scaling them to long-horizon agentic workflows remains challenging. The core bottleneck lies in the scarcity of training data that captures authentic long-dependency structures and cross-stage evolutionary dynamics--existing synthesis methods either confine to single-feature scenarios constrained by model distribution, or incur prohibitive human annotation costs, 
+
+--- 2510.02387 ---
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/EUIJgLZly8HuZpPdMOhP0aFrXpw</id>
+  <title>arXiv Query: search_query=&amp;id_list=2510.02387&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-04T18:26:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2510.02387" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2510.02387v1</id>
+    <title>CWM: An Open-Weights LLM for Research on Code Generation with World Models</title>
+    <updated>2025-09-30T21:47:10Z</updated>
+    <link href="https://arxiv.org/abs/2510.02387v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.02387v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We release Code World Model (CWM), a 32-billion-parameter open-weights LLM, to advance research on code generation with world models. To improve code understanding beyond what can be learned from training on static code alone, we mid-train CWM on a large amount of observation-action trajectories from Python interpreter and agentic Docker environments, and perform extensive multi-task reasoning RL in verifiable co
+
+--- 2606.12344 ---
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/wTfNw7JJep9g+LvF0Zl4HYRingo</id>
+  <title>arXiv Query: search_query=&amp;id_list=2606.12344&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-04T18:26:18Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2606.12344" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.12344v2</id>
+    <title>Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks</title>
+    <updated>2026-09-28T06:54:54Z</updated>
+    <link href="https://arxiv.org/abs/2606.12344v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.12344v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The software engineering capabilities of general-purpose agent harnesses remain underexplored, and existing benchmarks offer limited support for comparing these harnesses under consistent conditions. To address this gap, we introduce Claw-SWE-Bench, a unified benchmark that enables researchers to systematically assess the capabilities and efficiency of general-purpose harnesses on software engineer

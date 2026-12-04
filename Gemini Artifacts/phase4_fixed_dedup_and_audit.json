@@ -1,0 +1,800 @@
+{
+  "sample_dedup": {
+    "AlicanKiraz0__Cybersecurity-Dataset-Fenrir-v2.1": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "HPC-Forran2Cpp__HPC_Fortran_CPP": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "HuggingFaceFW__fineweb-edu": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "HuggingFaceTB__finemath": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "IntelligenceLab__Long-Horizon-Terminal-Bench": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "LLM4Binary__decompile-bench": {
+      "sample_rows": 50,
+      "unique_exact": 48,
+      "exact_dup_rate": 0.04,
+      "near_dup_rate_ge_0_8": 0.04,
+      "local_corpus_overlap": 0
+    },
+    "LLM4Binary__decompile-ghidra-100k": {
+      "sample_rows": 50,
+      "unique_exact": 31,
+      "exact_dup_rate": 0.38,
+      "near_dup_rate_ge_0_8": 0.42,
+      "local_corpus_overlap": 0
+    },
+    "NickIBrody__powershell-code-corpus": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "OpenAssistant__oasst1": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "OpenAssistant__oasst2": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "OpenCoder-LLM__opc-annealing-corpus": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "OpenCoder-LLM__opc-fineweb-code-corpus": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "OpenCoder-LLM__opc-sft-stage1": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "OpenCoder-LLM__opc-sft-stage2": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.02,
+      "local_corpus_overlap": 0
+    },
+    "OpenMOSS-Team__SWE-bench-Science": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "R2E-Gym__R2E-Gym-Subset": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.04,
+      "local_corpus_overlap": 0
+    },
+    "R2E-Gym__R2EGym-SFT-Trajectories": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "RevoGen__powershell-compat": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "SWE-Gym__OpenHands-SFT-Trajectories": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.12,
+      "local_corpus_overlap": 0
+    },
+    "SWE-Gym__SWE-Gym": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "SWE-bench-Live__MultiLang": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "SWE-bench-Live__SWE-bench-Live": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "SWE-bench__SWE-bench_Multilingual": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "SWE-bench__SWE-smith-trajectories": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "SWE-bench__SWE-smith": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.12,
+      "local_corpus_overlap": 0
+    },
+    "ScaleAI__SWE-bench_Pro": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "SciCode1__SciCode": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "TerryJCZhang__OpenSciReasoning-Chemistry-20K": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "Trendyol__Trendyol-Cybersecurity-Instruction-Tuning-Dataset": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "aelhalili__bash-commands-dataset": {
+      "sample_rows": 50,
+      "unique_exact": 40,
+      "exact_dup_rate": 0.2,
+      "near_dup_rate_ge_0_8": 0.2,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__arxiv_papers_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__github_archive_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__peS2o_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__python_enhancement_proposals_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__stackexchange_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__stackv2_edu_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__stackv2_html_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "common-pile__ubuntu_irc_filtered": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "deep-principle__science_chemistry": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "dougiefresh__manpages": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "harborframework__terminal-bench-2.0": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "hpcgroup__hpc-instruct": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "ise-uiuc__Magicoder-OSS-Instruct-75K": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "m-a-p__Code-Feedback": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "mecha-org__linux-command-dataset": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "memorylost731__linux_man_pages_library": {
+      "sample_rows": 50,
+      "unique_exact": 43,
+      "exact_dup_rate": 0.14,
+      "near_dup_rate_ge_0_8": 0.14,
+      "local_corpus_overlap": 0
+    },
+    "nebius__Longtail-SWE-trajectories": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "nebius__SWE-agent-trajectories": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.94,
+      "local_corpus_overlap": 0
+    },
+    "nebius__SWE-rebench-V2": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "nvidia__HelpSteer2": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.08,
+      "local_corpus_overlap": 0
+    },
+    "nvidia__HelpSteer3": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "nvidia__Nemotron-RL-Agentic-Terminal-Pivot-v1": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "nvidia__Nemotron-Terminal-Corpus": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.96,
+      "local_corpus_overlap": 0
+    },
+    "nvidia__OpenMathReasoning": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "open-r1__OpenR1-Math-220k": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "open-web-math__open-web-math": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "project-numina__NuminaMath-CoT": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "switlydev__linux-kernel-bugfixes-diffs": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "systems-genomics-lab__greengenes": {
+      "sample_rows": 25,
+      "unique_exact": 25,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "togethercomputer__CoderForge-Preview": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.8,
+      "local_corpus_overlap": 0
+    },
+    "westenfelder__NL2SH-ALFA": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    },
+    "xingyaoww__code-act": {
+      "sample_rows": 50,
+      "unique_exact": 50,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate_ge_0_8": 0.0,
+      "local_corpus_overlap": 0
+    }
+  },
+  "cross_sample_overlaps": {},
+  "targeted_audit": {
+    "CoderForge_sample_breakdown": {
+      "licenses": {
+        "Apache-2.0": 7,
+        "MIT": 43
+      },
+      "sources": {
+        "MISSING": 50
+      },
+      "rewards": {
+        "1.0": 50
+      }
+    },
+    "CoderForge_trajectories_first100": {
+      "status": 404
+    },
+    "CoderForge_filtered_reward1_first100": {
+      "status": 404
+    },
+    "ewedubs_linux_kernel": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": "apache-2.0",
+      "readme_snippet": "---\nlicense: apache-2.0\nlanguage:\n- en\ntags:\n- code\n- linux-kernel\n- patches\n- instruction-tuning\n- code-generation\nsize_categories:\n- 10K<n<100K\n---\n\n# Linux Kernel Code Patches Dataset\n\nHigh-quality Linux kernel commit patches for training code generation and understanding models.\n\n## Dataset Description\n\nThis dataset contains 144,089 curated Linux kernel commits with:\n- Commit messages (instruction)\n- Smart-extracted code context (input)\n- Unified diff patches (output)\n- Optional AI quality scores and reasoning\n\n## Dataset Variants\n\n| Variant | Examples | Description |\n|---------|----------|-------------|\n| `super_ultra` | 206 | AI-recommended commits (Reasoning contains 'highly valuable for an AI') |\n| `premium_score` | 35,057 | Top quality commits (Heuristic >= 90, AI Score >= 4) |\n| `high_score` | 35,140 | High quality commits (Heuristic >= 70, AI Score >= 4) |\n| `premium_reasoning` | 36,320 | Premium commits with AI quality scores and reasoning |\n| `high_reasoning` | 37,366 | High quality commits with AI quality scores and reasoning |\n\n## Usage\n\n```python\nfrom datasets import load_dataset\n\n# Load a specific variant\ndataset = load_dataset(\"YOUR_USERNAME/linux-kernel-patches\",",
+      "first_row_keys": [
+        "instruction",
+        "input",
+        "output",
+        "commit_hash",
+        "quality_score",
+        "quality_reason"
+      ],
+      "sample_row0": {
+        "instruction": "mm/khugepaged: fix ->anon_vma race\n\nIf an ->anon_vma is attached to the VMA, collapse_and_free_pmd() requires\nit to be locked.\n\nPage table traversal is allowed under any one of the",
+        "input": "\t\t * page, so we are safe.\n\t\t *\n\t\t * An alternative would be drop the check, but check that page\n\t\t * table is clear before calling pmdp_collapse_flush() under\n\t\t * ptl. It has hig",
+        "output": "diff --git a/mm/khugepaged.c b/mm/khugepaged.c\nindex 79be131..935aa8b 100644\n--- a/mm/khugepaged.c\n+++ b/mm/khugepaged.c\n@@ -1642,7 +1642,7 @@ static int retract_page_tables(struct",
+        "commit_hash": "023f47a8250c6bdb4aebe744db4bf7f73414028b",
+        "quality_score": "5.0",
+        "quality_reason": "The commit message clearly explains the problem, provides a detailed explanation of why the change is necessary, and demonstrates good coding practices by ensuring thread safety."
+      }
+    },
+    "genslm": {
+      "readme_snippet": "# GenSLMs: Genome-scale language models reveal SARS-CoV-2 evolutionary dynamics\n\n<img width=\"1220\" alt=\"genslm_header\" src=\"https://user-images.githubusercontent.com/59709404/201488225-25d7eefb-29c9-4780-a1c1-d9820abcbdc3.png\">\n\n## Preprint\nAvailable here: https://www.biorxiv.org/content/10.1101/2022.10.10.511571v2\n\n## Table of Contents\n1. [Installation](#installation)\n2. [Usage](#usage)\n3. [Contributing](#contributing)\n4. [License](#license)\n5. [Citations](#citations)\n\n## Installation\n\nTo install `genslm` on most systems:\n```bash\npip install git+https://github.com/ramanathanlab/genslm\n```\n\nGenSLMs were trained on the [Polaris](https://www.alcf.anl.gov/polaris) and [Perlmutter](https://perlmutter.carrd.co/) supercomputers. For installation on these systems, please see [`INSTALL.md`](https://github.com/ramanathanlab/genslm/blob/main/docs/INSTALL.md).\n\n## Usage\n> :warning: **Model weights will be unavailable May 5, 2023 to May 12, 2023**\n\n> :warning: **Model weights downloaded prior to May 3, 2023 have a small issue in name space. Please redownload models for fix.**\n\nOur pre-trained models and datasets can be downloaded from this [Globus Endpoint](https://app.globus.org/file-manager?",
+      "license_snippet": ""
+    },
+    "pubchem_ftp": {
+      "readme_snippet": "=-:  PubChem FTP Site :-=\n\nPlease direct all questions to info@ncbi.nlm.nih.gov\n\nThe PubChem File Transfer Protocol (FTP) site allows the user to download PubChem data in bulk.  Here is a brief overview of the layout of the directories at this site.  For more detailed information on the content in each directory, please see the “README” file in that directory.\n\n./Bioassay\n        PubChem BioAssay data\n./Compound\n        Full and incremental data dump for PubChem compounds (without annotations and 3-D conformer models).\n./Compound_3D\n        Computationally generated 3-D structures for PubChem compounds, along with other 3-D properties such as molecular volume, shape quadrupoles, shape fingerprint, etc.\n./Other\n        Other PubChem data, including chemical-patent data from Google Patents and IBM.\n./RDF\n        PubChem data formatted in Resource Description Framework (RDF).\n./Substance\n        Full and incremental data dump for PubChem substances, deposited by individual data submitters.\n./Target\n        Target data for proteins, genes, pathways, and taxonomies.\n./presentations\n        Slides for some PubChem presentations.\n./publications\n        Some full-text articles about PubChem.  A full publication list is available at: https://pubchemdocs.ncbi.nlm.nih.gov/publications. \n./specifications\n        Data specification for PubChem records.\n\n:-=  Fair Use Disclaimer  =-:\n\nDatabases of molecular data on the NCBI FTP site include such examples as nucleotide sequences (GenBank), "
+    },
+    "hf_R2E-Gym/R2EGym-SFT-Trajectories": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": null,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "R2E-Gym/R2EGym-SFT-Trajectories",
+        "num_bytes_original_files": 55949361,
+        "num_bytes_parquet_files": 55949361,
+        "num_bytes_memory": 141090277,
+        "num_rows": 3231,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_R2E-Gym/R2E-Gym-Subset": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": "apache-2.0",
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "R2E-Gym/R2E-Gym-Subset",
+        "num_bytes_original_files": 943928047,
+        "num_bytes_parquet_files": 943928047,
+        "num_bytes_memory": 3656253461,
+        "num_rows": 4578,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": "mit",
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2504.21798",
+        "region:us",
+        "code",
+        "agents",
+        "software-engineering"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith",
+        "num_bytes_original_files": 277767206,
+        "num_bytes_parquet_files": 277767206,
+        "num_bytes_memory": 1735198685,
+        "num_rows": 59136,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-trajectories": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": "mit",
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2504.21798",
+        "region:us",
+        "code",
+        "agents",
+        "software-engineering"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-trajectories",
+        "num_bytes_original_files": 3171137897,
+        "num_bytes_parquet_files": 3171137897,
+        "num_bytes_memory": 10725952324,
+        "num_rows": 76002,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-py": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": "mit",
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2504.21798",
+        "region:us",
+        "code",
+        "agents",
+        "software-engineering"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-py",
+        "num_bytes_original_files": 220645767,
+        "num_bytes_parquet_files": 220645767,
+        "num_bytes_memory": 1340023450,
+        "num_rows": 50908,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-go": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": "mit",
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2504.21798",
+        "region:us",
+        "code",
+        "agents",
+        "software-engineering"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-go",
+        "num_bytes_original_files": 6489675,
+        "num_bytes_parquet_files": 6489675,
+        "num_bytes_memory": 16881431,
+        "num_rows": 8212,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-cpp": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": null,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-cpp",
+        "num_bytes_original_files": 64873798,
+        "num_bytes_parquet_files": 64873798,
+        "num_bytes_memory": 72047000,
+        "num_rows": 5123,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-rs": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": null,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-rs",
+        "num_bytes_original_files": 22178093,
+        "num_bytes_parquet_files": 22178093,
+        "num_bytes_memory": 114017533,
+        "num_rows": 5311,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-java": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": null,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-java",
+        "num_bytes_original_files": 130596698,
+        "num_bytes_parquet_files": 130596698,
+        "num_bytes_memory": 655308020,
+        "num_rows": 7470,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-js": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": null,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-js",
+        "num_bytes_original_files": 29302638,
+        "num_bytes_parquet_files": 29302638,
+        "num_bytes_memory": 68251473,
+        "num_rows": 6073,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench/SWE-smith-ts": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": null,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench/SWE-smith-ts",
+        "num_bytes_original_files": 9531277,
+        "num_bytes_parquet_files": 9531277,
+        "num_bytes_memory": 19716947,
+        "num_rows": 5032,
+        "estimated_num_rows": null
+      }
+    },
+    "hf_SWE-bench-Live/MultiLang": {
+      "api_status": 200,
+      "gated": false,
+      "card_license": "mit",
+      "tags": [
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2603.05026",
+        "region:us"
+      ],
+      "size_info": {
+        "dataset": "SWE-bench-Live/MultiLang",
+        "num_bytes_original_files": 357074680,
+        "num_bytes_parquet_files": 357074680,
+        "num_bytes_memory": 459504143,
+        "num_rows": 1077,
+        "estimated_num_rows": null
+      }
+    }
+  }
+}

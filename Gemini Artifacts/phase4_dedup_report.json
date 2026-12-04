@@ -1,0 +1,904 @@
+{
+  "hf_samples": {
+    "ScaleAI/SWE-bench_Pro": {
+      "repo": "ScaleAI/SWE-bench_Pro",
+      "config": "default",
+      "split": "test",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "SciCode1/SciCode": {
+      "repo": "SciCode1/SciCode",
+      "config": "default",
+      "split": "test",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "togethercomputer/CoderForge-Preview": {
+      "repo": "togethercomputer/CoderForge-Preview",
+      "config": "trajectories",
+      "split": "filtered_reward1",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.98,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "Apache-2.0": 7,
+        "MIT": 43
+      }
+    },
+    "nebius/SWE-rebench-V2": {
+      "repo": "nebius/SWE-rebench-V2",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "MIT": 19,
+        "BSD-3-Clause": 3,
+        "Apache-2.0": 19,
+        "custom-check-github": 5,
+        "CC0-1.0": 1,
+        "MIT-0": 1
+      }
+    },
+    "nebius/SWE-agent-trajectories": {
+      "repo": "nebius/SWE-agent-trajectories",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.98,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "nebius/Longtail-SWE-trajectories": {
+      "repo": "nebius/Longtail-SWE-trajectories",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.98,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "mecha-org/linux-command-dataset": {
+      "repo": "mecha-org/linux-command-dataset",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "hpcgroup/hpc-instruct": {
+      "repo": "hpcgroup/hpc-instruct",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "OpenMOSS-Team/SWE-bench-Science": {
+      "repo": "OpenMOSS-Team/SWE-bench-Science",
+      "config": "default",
+      "split": "test",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "MIT": 25,
+        "BSD-3-Clause": 12,
+        "LGPL-3.0-family": 2,
+        "Academic-NonCommercial": 1,
+        "LGPL-3.0-or-later": 1,
+        "AGPL-family": 1,
+        "Apache-2.0": 4,
+        "MIT AND LGPL-family AND BSD-3-Clause": 1,
+        "MIT AND BSD-3-Clause": 1,
+        "BSD-2-Clause": 2
+      }
+    },
+    "xingyaoww/code-act": {
+      "repo": "xingyaoww/code-act",
+      "config": "default",
+      "split": "codeact",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.28,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "common-pile/stackv2_edu_filtered": {
+      "repo": "common-pile/stackv2_edu_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "Unlicense": 1,
+        "MIT": 33,
+        "Apache-2.0": 8,
+        "BSD-3-Clause,MIT": 1,
+        "BSD-3-Clause": 2,
+        "BSD-2-Clause": 2,
+        "MIT,Apache-2.0": 2,
+        "BSD-2-Clause,Apache-2.0": 1
+      }
+    },
+    "common-pile/stackv2_html_filtered": {
+      "repo": "common-pile/stackv2_html_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "MIT": 30,
+        "Apache-2.0": 11,
+        "MIT,BSD-3-Clause": 1,
+        "Apache-2.0,BSD-2-Clause": 1,
+        "BSD-2-Clause": 4,
+        "Unlicense": 1,
+        "BSD-3-Clause": 1
+      }
+    },
+    "common-pile/github_archive_filtered": {
+      "repo": "common-pile/github_archive_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "MIT": 30,
+        "bsd-3-clause": 2,
+        "BSD-3-Clause": 5,
+        "mit": 5,
+        "Apache-2.0": 5,
+        "CC-BY-4.0": 1,
+        "apache-2.0": 2
+      }
+    },
+    "common-pile/stackexchange_filtered": {
+      "repo": "common-pile/stackexchange_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "Creative Commons - Attribution Share-Alike - https://creativ": 50
+      }
+    },
+    "common-pile/ubuntu_irc_filtered": {
+      "repo": "common-pile/ubuntu_irc_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "Public Domain": 50
+      }
+    },
+    "common-pile/python_enhancement_proposals_filtered": {
+      "repo": "common-pile/python_enhancement_proposals_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "Public Domain": 50
+      }
+    },
+    "common-pile/arxiv_papers_filtered": {
+      "repo": "common-pile/arxiv_papers_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "Public Domain": 13,
+        "Creative Commons - Attribution Share-Alike - https://creativ": 1,
+        "Creative Commons - Attribution - https://creativecommons.org": 35,
+        "Creative Commons Zero - Public Domain - https://creativecomm": 1
+      }
+    },
+    "common-pile/peS2o_filtered": {
+      "repo": "common-pile/peS2o_filtered",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "OpenCoder-LLM/opc-fineweb-code-corpus": {
+      "repo": "OpenCoder-LLM/opc-fineweb-code-corpus",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "OpenCoder-LLM/opc-annealing-corpus": {
+      "repo": "OpenCoder-LLM/opc-annealing-corpus",
+      "config": "algorithmic_corpus",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "OpenCoder-LLM/opc-sft-stage2": {
+      "repo": "OpenCoder-LLM/opc-sft-stage2",
+      "config": "educational_instruct",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.02,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "nvidia/OpenCodeReasoning-2": {
+      "repo": "nvidia/OpenCodeReasoning-2",
+      "config": "train",
+      "split": "python",
+      "http_status": 422,
+      "sampled_rows": 0
+    },
+    "LLM4Binary/decompile-bench": {
+      "repo": "LLM4Binary/decompile-bench",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "LLM4Binary/decompile-ghidra-100k": {
+      "repo": "LLM4Binary/decompile-ghidra-100k",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.38,
+      "within_norm_dup_rate": 0.38,
+      "within_near_dup_rate": 0.42,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "NickIBrody/powershell-code-corpus": {
+      "repo": "NickIBrody/powershell-code-corpus",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": [],
+      "row_licenses_observed": {
+        "mit": 50
+      }
+    },
+    "RevoGen/powershell-compat": {
+      "repo": "RevoGen/powershell-compat",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "dougiefresh/manpages": {
+      "repo": "dougiefresh/manpages",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "memorylost731/linux_man_pages_library": {
+      "repo": "memorylost731/linux_man_pages_library",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.14,
+      "within_norm_dup_rate": 0.14,
+      "within_near_dup_rate": 0.14,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "aelhalili/bash-commands-dataset": {
+      "repo": "aelhalili/bash-commands-dataset",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.2,
+      "within_norm_dup_rate": 0.2,
+      "within_near_dup_rate": 0.2,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "westenfelder/NL2SH-ALFA": {
+      "repo": "westenfelder/NL2SH-ALFA",
+      "config": "test",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "switlydev/linux-kernel-bugfixes-diffs": {
+      "repo": "switlydev/linux-kernel-bugfixes-diffs",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "SWE-bench/SWE-smith-trajectories": {
+      "repo": "SWE-bench/SWE-smith-trajectories",
+      "config": "default",
+      "split": "tool",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "SWE-bench-Live/MultiLang": {
+      "repo": "SWE-bench-Live/MultiLang",
+      "config": "default",
+      "split": "c",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "nvidia/SWE-Zero-openhands-trajectories": {
+      "repo": "nvidia/SWE-Zero-openhands-trajectories",
+      "config": "default",
+      "split": "train",
+      "http_status": 422,
+      "sampled_rows": 0
+    },
+    "R2E-Gym/R2EGym-SFT-Trajectories": {
+      "repo": "R2E-Gym/R2EGym-SFT-Trajectories",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.98,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "harborframework/terminal-bench-2.0": {
+      "repo": "harborframework/terminal-bench-2.0",
+      "config": "default",
+      "split": "test",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "IntelligenceLab/Long-Horizon-Terminal-Bench": {
+      "repo": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+      "config": "tasks-2.0",
+      "split": "test",
+      "http_status": 200,
+      "sampled_rows": 50,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [],
+      "cross_near_overlap_sources": []
+    },
+    "witfoo/precinct6-cybersecurity": {
+      "repo": "witfoo/precinct6-cybersecurity",
+      "config": "attack_reports",
+      "split": "train",
+      "http_status": 501,
+      "sampled_rows": 0
+    },
+    "Trendyol/Trendyol-Cybersecurity-Instruction-Tuning-Dataset": {
+      "repo": "Trendyol/Trendyol-Cybersecurity-Instruction-Tuning-Dataset",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1": {
+      "repo": "AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.96,
+      "cross_exact_overlap_sources": []
+    },
+    "samyakbayar/cve-vulnerability-catalogue": {
+      "repo": "samyakbayar/cve-vulnerability-catalogue",
+      "config": "default",
+      "split": "train",
+      "http_status": -1,
+      "sampled_rows": 0
+    },
+    "HPC-Forran2Cpp/HPC_Fortran_CPP": {
+      "repo": "HPC-Forran2Cpp/HPC_Fortran_CPP",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "nvidia/OpenMathReasoning": {
+      "repo": "nvidia/OpenMathReasoning",
+      "config": "default",
+      "split": "cot",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "HuggingFaceTB/finemath": {
+      "repo": "HuggingFaceTB/finemath",
+      "config": "finemath-4plus",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "TerryJCZhang/OpenSciReasoning-Chemistry-20K": {
+      "repo": "TerryJCZhang/OpenSciReasoning-Chemistry-20K",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "deep-principle/science_chemistry": {
+      "repo": "deep-principle/science_chemistry",
+      "config": "multiple-choice",
+      "split": "test",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "systems-genomics-lab/greengenes": {
+      "repo": "systems-genomics-lab/greengenes",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "HuggingFaceFW/fineweb-edu": {
+      "repo": "HuggingFaceFW/fineweb-edu",
+      "config": "sample-10BT",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:FineWeb-Edu"
+      ]
+    },
+    "open-web-math/open-web-math": {
+      "repo": "open-web-math/open-web-math",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:OpenWebMath"
+      ]
+    },
+    "SWE-Gym/SWE-Gym": {
+      "repo": "SWE-Gym/SWE-Gym",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:SWE-Gym"
+      ]
+    },
+    "SWE-Gym/OpenHands-SFT-Trajectories": {
+      "repo": "SWE-Gym/OpenHands-SFT-Trajectories",
+      "config": "default",
+      "split": "train.success.oss",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.96,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:OpenHands-SFT"
+      ]
+    },
+    "m-a-p/Code-Feedback": {
+      "repo": "m-a-p/Code-Feedback",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:Code-Feedback"
+      ]
+    },
+    "nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1": {
+      "repo": "nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.96,
+      "cross_exact_overlap_sources": []
+    },
+    "ise-uiuc/Magicoder-OSS-Instruct-75K": {
+      "repo": "ise-uiuc/Magicoder-OSS-Instruct-75K",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:Magicoder-OSS"
+      ]
+    },
+    "project-numina/NuminaMath-CoT": {
+      "repo": "project-numina/NuminaMath-CoT",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:NuminaMath-CoT"
+      ]
+    },
+    "nvidia/HelpSteer2": {
+      "repo": "nvidia/HelpSteer2",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.08,
+      "cross_exact_overlap_sources": [
+        "MICROCORE:HelpSteer2"
+      ]
+    },
+    "nvidia/HelpSteer3": {
+      "repo": "nvidia/HelpSteer3",
+      "config": "preference",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "OpenAssistant/oasst1": {
+      "repo": "OpenAssistant/oasst1",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "OpenAssistant/oasst2": {
+      "repo": "OpenAssistant/oasst2",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "open-r1/OpenR1-Math-220k": {
+      "repo": "open-r1/OpenR1-Math-220k",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "deepmind/code_contests": {
+      "repo": "deepmind/code_contests",
+      "config": "default",
+      "split": "train",
+      "http_status": 422,
+      "sampled_rows": 0
+    },
+    "open-r1/codeforces": {
+      "repo": "open-r1/codeforces",
+      "config": "verifiable",
+      "split": "train",
+      "http_status": 429,
+      "sampled_rows": 0
+    },
+    "nebius/SWE-rebench-openhands-trajectories": {
+      "repo": "nebius/SWE-rebench-openhands-trajectories",
+      "config": "default",
+      "split": "train",
+      "http_status": 429,
+      "sampled_rows": 0
+    },
+    "nvidia/SWE-Hero-openhands-trajectories": {
+      "repo": "nvidia/SWE-Hero-openhands-trajectories",
+      "config": "default",
+      "split": "train",
+      "http_status": 422,
+      "sampled_rows": 0
+    },
+    "nvidia/Nemotron-Terminal-Corpus": {
+      "repo": "nvidia/Nemotron-Terminal-Corpus",
+      "config": "skill_based_easy",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.96,
+      "cross_exact_overlap_sources": []
+    },
+    "nvidia/OpenCodeInstruct": {
+      "repo": "nvidia/OpenCodeInstruct",
+      "config": "train",
+      "split": "train",
+      "http_status": 422,
+      "sampled_rows": 0
+    },
+    "nvidia/OpenCodeReasoning": {
+      "repo": "nvidia/OpenCodeReasoning",
+      "config": "split_0",
+      "split": "split_0",
+      "http_status": 422,
+      "sampled_rows": 0
+    },
+    "OpenCoder-LLM/opc-sft-stage1": {
+      "repo": "OpenCoder-LLM/opc-sft-stage1",
+      "config": "largescale_diverse_instruct",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "SWE-bench/SWE-bench_Multilingual": {
+      "repo": "SWE-bench/SWE-bench_Multilingual",
+      "config": "default",
+      "split": "test",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "SWE-bench-Live/SWE-bench-Live": {
+      "repo": "SWE-bench-Live/SWE-bench-Live",
+      "config": "default",
+      "split": "verified",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "SWE-bench/SWE-smith": {
+      "repo": "SWE-bench/SWE-smith",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.0,
+      "cross_exact_overlap_sources": []
+    },
+    "R2E-Gym/R2E-Gym-Subset": {
+      "repo": "R2E-Gym/R2E-Gym-Subset",
+      "config": "default",
+      "split": "train",
+      "http_status": 200,
+      "sampled_rows": 25,
+      "within_exact_dup_rate": 0.0,
+      "within_norm_dup_rate": 0.0,
+      "within_near_dup_rate": 0.04,
+      "cross_exact_overlap_sources": []
+    }
+  },
+  "direct_artifacts": {
+    "GAIR/daVinci-Agency": {
+      "url": "https://huggingface.co/datasets/GAIR/daVinci-Agency/resolve/main/davinci-agency.json",
+      "status": 200,
+      "content_length": "101487002"
+    },
+    "Muni.cz-ShellHistory": {
+      "url": "https://zenodo.org/api/records/8136017/files/data.zip/content",
+      "status": 200,
+      "content_length": "411710"
+    },
+    "Loghub-2.0-Zookeeper": {
+      "url": "https://zenodo.org/api/records/8275861/files/Zookeeper.zip/content",
+      "status": 200,
+      "content_length": "870580"
+    },
+    "Loghub-v1-SSH": {
+      "url": "https://zenodo.org/api/records/8196385/files/SSH.tar.gz/content",
+      "status": 200,
+      "content_length": "4596666"
+    },
+    "Project-CodeNet-TarGz": {
+      "url": "https://codait-cos-dax.s3.us.cloud-object-storage.appdomain.cloud/dax-project-codenet/1.0.0/Project_CodeNet.tar.gz",
+      "status": 200,
+      "content_length": "8343137473"
+    }
+  }
+}
