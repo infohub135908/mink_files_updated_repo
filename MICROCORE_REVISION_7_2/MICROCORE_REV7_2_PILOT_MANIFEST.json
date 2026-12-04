@@ -1,0 +1,54 @@
+{
+  "pilot_id": "MICROCORE_PILOT_001",
+  "date": "2026-11-17",
+  "status": "NOT_READY",
+  "model_target": {
+    "parameters": 750000000,
+    "max_tokens": 100000000
+  },
+  "tokenizer": {
+    "provisional": "tiktoken_0.14.0_cl100k_base",
+    "microcore_tokenizer_built": false,
+    "status": "BLOCKING"
+  },
+  "sources": [
+    {
+      "dataset_id": "REV72-PT-001",
+      "canonical_name": "FineWeb-Edu",
+      "stage": "base_pretrain",
+      "licence": "ODC-By",
+      "access": "OPEN_DOWNLOAD",
+      "estimated_tokens": 8575368851,
+      "pilot_allocation": 50000000,
+      "status": "PROVISIONAL",
+      "blockers": ["immutable_revision", "tokenizer", "actual_filtering", "actual_dedup"]
+    },
+    {
+      "dataset_id": "REV72-PT-002",
+      "canonical_name": "OpenWebMath",
+      "stage": "base_pretrain",
+      "licence": "ODC-By",
+      "access": "OPEN_DOWNLOAD",
+      "estimated_tokens": 15042463990,
+      "pilot_allocation": 50000000,
+      "status": "PROVISIONAL",
+      "blockers": ["immutable_revision", "tokenizer", "actual_filtering", "actual_dedup"]
+    }
+  ],
+  "total_pilot_tokens": 100000000,
+  "shards": [],
+  "checksums": [],
+  "blockers": [
+    "No MICROCORE tokenizer",
+    "No immutable source revisions",
+    "No actual filtering/dedup executed",
+    "No benchmark quarantine implemented"
+  ],
+  "next_steps": [
+    "Build MICROCORE tokenizer",
+    "Pin source revisions",
+    "Run pipeline on FineWeb-Edu + OpenWebMath",
+    "Implement benchmark quarantine",
+    "Generate pilot shards with checksums"
+  ]
+}

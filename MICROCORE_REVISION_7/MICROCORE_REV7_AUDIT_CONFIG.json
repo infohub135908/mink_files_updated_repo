@@ -1,0 +1,100 @@
+{
+  "audit_id": "MICROCORE_REV7",
+  "audit_date": "2026-11-17",
+  "auditor": "Kilo",
+  "model_target": {
+    "parameters": 750000000,
+    "base_pretrain_tokens": 15000000000,
+    "agent_adaptation_tokens": 500000000,
+    "sft_tokens": 300000000,
+    "preference_tokens": 100000000,
+    "total_downstream_tokens": 900000000
+  },
+  "tokenizer": {
+    "provisional": "tiktoken_0.14.0_cl100k_base",
+    "microcore_tokenizer_built": false,
+    "tokenizer_dependency_blocking": true
+  },
+  "languages": {
+    "count": 22,
+    "list": ["bash", "c", "cpp", "csharp", "dart", "go", "java", "javascript", "kotlin", "lua", "matlab", "php", "python", "r", "ruby", "rust", "sql", "swift", "typescript", "yaml", "html", "css"],
+    "scala_excluded": true
+  },
+  "domains": {
+    "count": 13,
+    "list": ["python_programming", "operating_systems", "terminal_commands", "computer_science", "cybersecurity", "software_engineering", "repository_maintenance", "scientific_research_computing", "professional_work", "long_horizon_execution", "recovery_from_failure", "advanced_technical_english", "computational_mathematics"]
+  },
+  "hard_gates": {
+    "no_gated": true,
+    "no_unavailable": true,
+    "strict_licence": true,
+    "privacy_secrets": true,
+    "quality_exclusion": true
+  },
+  "licence_allowlist": ["Apache-2.0", "MIT", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib", "CC0-1.0", "Public Domain", "CC-BY-4.0", "CC-BY-3.0", "ODC-By"],
+  "licence_denylist": ["CC-BY-SA-3.0", "CC-BY-SA-4.0", "CC-BY-NC-4.0", "CC-BY-NC-SA", "GPL", "AGPL", "Research-only", "Non-commercial", "NOASSERTION", "OTHER"],
+  "selection_threshold": 85,
+  "scoring_weights": {
+    "technical_quality": 25,
+    "domain_relevance": 20,
+    "provenance_licence": 20,
+    "language_domain_coverage": 15,
+    "novelty_dedup": 10,
+    "access_reproducibility": 5,
+    "format_usefulness": 5
+  },
+  "deduplication": {
+    "intra_exact_hash": false,
+    "cross_exact_hash": false,
+    "near_dupe_prose_minhash": false,
+    "near_dupe_code_ast": false,
+    "benchmark_quarantine": false,
+    "projected_reduction_pct": 25
+  },
+  "subsampling": {
+    "methods_defined": false,
+    "allocations_requiring_subsample": [
+      "FineWeb-Edu: 1.20B from 8.58B",
+      "OpenWebMath: 1.85B from 15.0B (3 categories)",
+      "Nemotron-Pivot: 100M from 159.8M",
+      "Code-Feedback: 70M from 85.9M",
+      "NuminaMath-CoT: 40M from 844.6M"
+    ]
+  },
+  "evidence_standards": {
+    "primary": ["HF_API_licence", "HF_API_rowcount", "HF_datasets_server_sample", "Dataset_card", "Paper_cross_validation"],
+    "secondary": ["GitHub_API", "StackExchange_API", "Manual_review"],
+    "minimum_sample_per_source": 10,
+    "minimum_sample_per_language": 30
+  },
+  "output_schema_versions": {
+    "selected_manifest": "1.0",
+    "rejected_manifest": "1.0",
+    "unverified_candidates": "1.0",
+    "evidence_register": "1.0",
+    "sample_audit": "1.0",
+    "licence_audit": "1.0",
+    "access_tests": "1.0",
+    "language_coverage": "1.0",
+    "domain_coverage": "1.0",
+    "token_budget": "1.0",
+    "deduplication_stats": "1.0"
+  },
+  "validation_checks": {
+    "arithmetic_sums": true,
+    "hard_gate_compliance": true,
+    "scala_absent": true,
+    "double_count_check": false,
+    "independent_recalculation": true,
+    "tokenizer_dependency_documented": true
+  },
+  "known_limitations": [
+    "No MICROCORE tokenizer — all counts provisional",
+    "Cross-source deduplication not run",
+    "Subsampling methods undefined",
+    "No multilingual code source secured",
+    "No cybersecurity source secured",
+    "21 of 22 languages at 0% base pretrain coverage",
+    "Benchmark quarantine not implemented"
+  ]
+}

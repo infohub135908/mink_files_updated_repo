@@ -1,0 +1,15 @@
+domain,target_tokens,available_eligible_tokens,allocated_tokens,unique_records,contributing_datasets,foundation_coverage,intermediate_coverage,advanced_coverage,practical_coverage,quality_status,shortfall_tokens,limitations
+python_programming,2500000000,42342177,42342177,75197,"REV7-PO-001",WEAK,MISSING,MISSING,WEAK,WEAK,2457657823,"Only Magicoder-OSS SFT; no base pretrain Python code"
+operating_systems,1500000000,159801651,159801651,31111,"REV7-AG-004",PARTIAL,WEAK,MISSING,PARTIAL,WEAK,1340198349,"Terminal-Pivot has OS interaction but not systematic OS foundations"
+terminal_commands,1000000000,159801651,159801651,31111,"REV7-AG-004",PARTIAL,PARTIAL,WEAK,PARTIAL,WEAK,840198349,"Terminal-Pivot provides real command/output trajectories; strongest domain"
+computer_science,1500000000,21223989592,0,0,"REV7-PT-001, REV7-PT-002 (web/math)",MISSING,MISSING,MISSING,MISSING,MISSING,1500000000,"FineWeb-Edu + OpenWebMath contain CS content but not isolated/measured; no dedicated CS source"
+cybersecurity,1000000000,0,0,0,"",MISSING,MISSING,MISSING,MISSING,MISSING,1000000000,"NO cybersecurity source in selected datasets. Critical gap."
+software_engineering,1500000000,10745104,10745104,2929,"REV7-AG-001, REV7-AG-002",WEAK,WEAK,MISSING,WEAK,WEAK,1489254896,"SWE-Gym env specs + OpenHands trajectories; no code review, refactoring, CI/CD data"
+repository_maintenance,1000000000,10745104,10745104,2929,"REV7-AG-001, REV7-AG-002",WEAK,MISSING,MISSING,WEAK,WEAK,989254896,"Same as software_engineering; no git workflow, dependency mgmt, release engineering"
+scientific_research_computing,800000000,15042463990,350000000,6315233,"REV7-PT-002",STRONG,WEAK,WEAK,PARTIAL,PARTIAL,450000000,"OpenWebMath provides math/scientific computing; allocated 350M from 15B pool"
+professional_work,800000000,34207859,34207859,110200,"REV7-PO-003, REV7-PO-004",WEAK,MISSING,MISSING,WEAK,WEAK,765792141,"HelpSteer2 + oasst1 only; no technical docs, design docs, incident reports"
+long_horizon_execution,500000000,161218333,161218333,31602,"REV7-AG-004, REV7-AG-002",PARTIAL,WEAK,MISSING,PARTIAL,WEAK,338781667,"Terminal-Pivot (median 45 steps) + OpenHands (3.3 turns); no 100+ step trajectories"
+recovery_from_failure,500000000,245686731,245686731,97494,"REV7-AG-003, REV7-AG-004",STRONG,PARTIAL,WEAK,STRONG,PARTIAL,254313269,"Code-Feedback (error recovery loops) + Terminal-Pivot (fault injection) — strongest domain"
+advanced_technical_english,800000000,1350000000,1350000000,16087915,"REV7-PT-001, REV7-PT-002",STRONG,WEAK,MISSING,WEAK,PARTIAL,650000000,"FineWeb-Edu (1.2B allocated) + OpenWebMath (0.35B allocated) — technical web/math English"
+computational_mathematics,1000000000,15042463990,350000000,6315233,"REV7-PT-002, REV7-PO-002",STRONG,PARTIAL,WEAK,PARTIAL,PARTIAL,650000000,"OpenWebMath (350M allocated from 15B) + NuminaMath-CoT (40M SFT) — strongest domain"
+TOTAL_13_DOMAINS,15000000000,1555000000,2663982553,292339,"",,,,,,,,

@@ -1,0 +1,24 @@
+language,target_tokens,available_eligible_tokens,validated_code_tokens,syntax_valid_tokens,deduplicated_tokens,allocated_tokens,shortfall_tokens,sample_size,validation_precision,confidence_interval_lower,confidence_interval_upper,contributing_sources,quality_status,notes
+Python,1000000000,42342177,0,0,0,42342177,957657823,0,unmeasured,0.0,0.0,REV71-PO-001,WEAK,Provisional tokenizer; syntax validation not yet run; cross-dedup not run
+JavaScript,750000000,0,0,0,0,0,750000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+TypeScript,650000000,0,0,0,0,0,650000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Cpp,600000000,0,0,0,0,0,600000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Java,500000000,0,0,0,0,0,500000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+C,450000000,0,0,0,0,0,450000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Go,400000000,0,0,0,0,0,400000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Rust,400000000,0,0,0,0,0,400000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+CSharp,400000000,0,0,0,0,0,400000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+SQL,350000000,0,0,0,0,0,350000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Bash,300000000,159801651,0,0,0,159801651,140198349,0,unmeasured,0.0,0.0,REV71-AG-004,STRONG,Provisional tokenizer; syntax validation not yet run; cross-dedup not run
+PHP,250000000,0,0,0,0,0,250000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+HTML,250000000,0,0,0,0,0,250000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Kotlin,180000000,0,0,0,0,0,180000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+R,180000000,0,0,0,0,0,180000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+YAML,170000000,0,0,0,0,0,170000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Ruby,150000000,0,0,0,0,0,150000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+CSS,150000000,0,0,0,0,0,150000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Swift,150000000,0,0,0,0,0,150000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Dart,120000000,0,0,0,0,0,120000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+Lua,100000000,0,0,0,0,0,100000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+MATLAB,100000000,0,0,0,0,0,100000000,0,unmeasured,0.0,0.0,,MISSING,No code tokens in selected sources. Critical gap.
+TOTAL_22_LANGS,7600000000,202143828,0,0,0,202143828,7397856172,0,unmeasured,0.0,0.0,,,Only 2.66% of 7.6B target covered. 20 of 22 languages at 0%. Provisional tokenizer.
