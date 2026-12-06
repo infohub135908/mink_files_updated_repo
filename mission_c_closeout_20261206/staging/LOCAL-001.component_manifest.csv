@@ -1,0 +1,17 @@
+component,source_family,bytes,sha256,declared_license,role,action,reason,present_in_promoted_clean
+python/LICENSE,python,13804,b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231,PSF-2.0,license_evidence,EVIDENCE_ONLY_NOT_CORPUS,"license notice retained as evidence, not training text",False
+python/tasks.py,python,41529,fd44ce8967b970be99b0f5f56ffc0c44b1a48aa135d42d537ef4a799e3ccb18b,PSF-2.0,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+python/encoder.py,python,17186,ff6c98fdfbc0f4dcd1e6b8d855ab9cfed4366ae47bda84eeebd2b9a9812f16bf,PSF-2.0,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+go/LICENSE,go,1453,911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad,BSD-3-Clause,license_evidence,EVIDENCE_ONLY_NOT_CORPUS,"license notice retained as evidence, not training text",False
+go/server.go,go,147994,de1a70c9ff5baa05db4666e72212d124073fb353072d4a316158bd78050c04ea,BSD-3-Clause,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+go/encode.go,go,39765,8203ffe95480b9d79b113b081a5eefba136436cde810a96f37c39141907f90da,BSD-3-Clause,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+rust/LICENSE-MIT,rust,1068,b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1,MIT OR Apache-2.0,license_evidence,EVIDENCE_ONLY_NOT_CORPUS,"license notice retained as evidence, not training text",False
+rust/mod.rs,rust,119191,895b540d9c166ea02edb796425a8c453ed8f1420bbe1d952fc0c88917ecf51d7,MIT OR Apache-2.0,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+typescript/LICENSE.txt,typescript,9142,a5e9f9b1575301c7a7a03508fdaa2e05a918cc17fd21c6e898096a96d6a34f61,Apache-2.0,license_evidence,EVIDENCE_ONLY_NOT_CORPUS,"license notice retained as evidence, not training text",False
+rust/map.rs,rust,95658,e4685a821cf7f655cceafd274bff40f1c66e0d4cd7a90281e5a1351ffd1a8add,MIT OR Apache-2.0,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+node/LICENSE,node,154602,765258eabfa9de594cd78803ea2218d2802e34840bbe21c35ecdfcd5e2055db5,MIT,license_evidence,EVIDENCE_ONLY_NOT_CORPUS,"license notice retained as evidence, not training text",False
+node/net.js,node,94893,740f0518a1f209597b5a634bb0293a1f3ad3d509621b6453b51aa9ed0e6a1784,MIT,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+node/fs.js,node,114263,8ee25954106df36ebf66dbac0e55dd4a39804f071506f4c6ee1f7bc2eb602e49,MIT,source_code,INCLUDE_PERMISSIVE,permissive component retained in staged copy,True
+git/COPYING,git,18765,5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e,GPL-2.0-only,license_evidence,EVIDENCE_ONLY_NOT_CORPUS,"license notice retained as evidence, not training text",False
+git/commit.c,git,62349,9b15575dfcdba3d239cf642c71ce8aec8a3192364a86bcb808fb0f683332389f,GPL-2.0-only,source_code,EXCLUDE_GPL_COMPONENT,GPL-2.0 component excluded to avoid copyleft propagation,False
+fetch_manifest.json,manifest,4224,af3a1061bda5941de5c2a99d435e4673ce4b3c2541c6d671299bab8cab379d7e,N/A,provenance_evidence,EVIDENCE_ONLY_NOT_CORPUS,source/URL/SHA-256 provenance,False

@@ -1,0 +1,180 @@
+{
+  "artifact": "D:\\mink_research\\mission_c_final_closeout_20261206\\source_snapshot\\tokenizer\\artifacts\\byte_bpe_synthetic_v512.json",
+  "artifact_sha256": "12ac4febc9c17ab04f0b24b06757fc594cb656641c145139c0c0376956d18fd0",
+  "artifact_status": "SYNTHETIC_NON_PRODUCTION",
+  "checks_total": 34,
+  "checks_passed": 34,
+  "checks_failed": [],
+  "checks": [
+    {
+      "check": "artifact_algorithm",
+      "pass": true,
+      "detail": "mink_byte_bpe"
+    },
+    {
+      "check": "artifact_vocab_size",
+      "pass": true,
+      "detail": "512"
+    },
+    {
+      "check": "special_pad",
+      "pass": true,
+      "detail": "{'<|pad|>': 0, '<|bos|>': 1, '<|eos|>': 2}"
+    },
+    {
+      "check": "special_bos",
+      "pass": true,
+      "detail": "{'<|pad|>': 0, '<|bos|>': 1, '<|eos|>': 2}"
+    },
+    {
+      "check": "special_eos",
+      "pass": true,
+      "detail": "{'<|pad|>': 0, '<|bos|>': 1, '<|eos|>': 2}"
+    },
+    {
+      "check": "byte_offset",
+      "pass": true,
+      "detail": "byte IDs 3..258"
+    },
+    {
+      "check": "byte_ids",
+      "pass": true,
+      "detail": "3..258"
+    },
+    {
+      "check": "max_token_id",
+      "pass": true,
+      "detail": "511"
+    },
+    {
+      "check": "roundtrip_text_0",
+      "pass": true,
+      "detail": "len=0 ids=0"
+    },
+    {
+      "check": "deterministic_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_1",
+      "pass": true,
+      "detail": "len=11 ids=8"
+    },
+    {
+      "check": "deterministic_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_2",
+      "pass": true,
+      "detail": "len=27 ids=16"
+    },
+    {
+      "check": "deterministic_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_3",
+      "pass": true,
+      "detail": "len=30 ids=25"
+    },
+    {
+      "check": "deterministic_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_4",
+      "pass": true,
+      "detail": "len=16 ids=35"
+    },
+    {
+      "check": "deterministic_4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_5",
+      "pass": true,
+      "detail": "len=39 ids=33"
+    },
+    {
+      "check": "deterministic_5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_6",
+      "pass": true,
+      "detail": "len=13 ids=9"
+    },
+    {
+      "check": "deterministic_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_7",
+      "pass": true,
+      "detail": "len=5000 ids=5000"
+    },
+    {
+      "check": "deterministic_7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_text_8",
+      "pass": true,
+      "detail": "len=32 ids=24"
+    },
+    {
+      "check": "deterministic_8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "roundtrip_bytes_0",
+      "pass": true,
+      "detail": "len=4"
+    },
+    {
+      "check": "roundtrip_bytes_1",
+      "pass": true,
+      "detail": "len=256"
+    },
+    {
+      "check": "roundtrip_bytes_2",
+      "pass": true,
+      "detail": "len=0"
+    },
+    {
+      "check": "roundtrip_bytes_3",
+      "pass": true,
+      "detail": "len=5"
+    },
+    {
+      "check": "literal_special_not_control",
+      "pass": true,
+      "detail": "[63, 127, 101, 114, 118, 127, 309, 111, 330, 260]"
+    },
+    {
+      "check": "explicit_special_allowed",
+      "pass": true,
+      "detail": "[1]"
+    },
+    {
+      "check": "serialization_roundtrip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "serialization_deterministic_hash",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

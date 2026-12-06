@@ -1,0 +1,214 @@
+{
+  "fixtures": 23,
+  "passed": 23,
+  "failed": [],
+  "results": [
+    {
+      "fixture": "reserved_example_email",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "EMAIL",
+      "pass": true
+    },
+    {
+      "fixture": "personal_email",
+      "expected_class": "PROBABLE_PERSONAL",
+      "actual_class": "PROBABLE_PERSONAL",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "EMAIL",
+      "pass": true
+    },
+    {
+      "fixture": "public_org_email",
+      "expected_class": "PUBLIC_ORGANIZATIONAL_CONTACT",
+      "actual_class": "PUBLIC_ORGANIZATIONAL_CONTACT",
+      "expected_action": "RETAIN_PENDING_JUSTIFICATION",
+      "actual_action": "RETAIN_PENDING_JUSTIFICATION",
+      "rules": "EMAIL",
+      "pass": true
+    },
+    {
+      "fixture": "private_ipv4",
+      "expected_class": "FALSE_POSITIVE",
+      "actual_class": "FALSE_POSITIVE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "IPV4",
+      "pass": true
+    },
+    {
+      "fixture": "reserved_ipv4",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "IPV4",
+      "pass": true
+    },
+    {
+      "fixture": "public_ipv4",
+      "expected_class": "AMBIGUOUS",
+      "actual_class": "AMBIGUOUS",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "IPV4",
+      "pass": true
+    },
+    {
+      "fixture": "reserved_phone",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "PHONE",
+      "pass": true
+    },
+    {
+      "fixture": "probable_phone",
+      "expected_class": "PROBABLE_PERSONAL",
+      "actual_class": "PROBABLE_PERSONAL",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "PHONE",
+      "pass": true
+    },
+    {
+      "fixture": "test_ssn",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "SSN",
+      "pass": true
+    },
+    {
+      "fixture": "probable_ssn",
+      "expected_class": "PROBABLE_PERSONAL",
+      "actual_class": "PROBABLE_PERSONAL",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "SSN",
+      "pass": true
+    },
+    {
+      "fixture": "test_card",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "CARD",
+      "pass": true
+    },
+    {
+      "fixture": "luhn_card",
+      "expected_class": "CONFIRMED_PAYMENT_DATA",
+      "actual_class": "CONFIRMED_PAYMENT_DATA",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "CARD",
+      "pass": true
+    },
+    {
+      "fixture": "example_aws",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "AWS_KEY",
+      "pass": true
+    },
+    {
+      "fixture": "real_looking_aws",
+      "expected_class": "CONFIRMED_SECRET",
+      "actual_class": "CONFIRMED_SECRET",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "AWS_KEY",
+      "pass": true
+    },
+    {
+      "fixture": "private_key",
+      "expected_class": "CONFIRMED_SECRET",
+      "actual_class": "CONFIRMED_SECRET",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "PRIVATE_KEY",
+      "pass": true
+    },
+    {
+      "fixture": "synthetic_password",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "PASSWORD_ASSIGN",
+      "pass": true
+    },
+    {
+      "fixture": "secret_password",
+      "expected_class": "CONFIRMED_SECRET",
+      "actual_class": "CONFIRMED_SECRET",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "PASSWORD_ASSIGN",
+      "pass": true
+    },
+    {
+      "fixture": "db_credentials",
+      "expected_class": "CONFIRMED_SECRET",
+      "actual_class": "CONFIRMED_SECRET",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "DB_URL",
+      "pass": true
+    },
+    {
+      "fixture": "code_context_phone",
+      "expected_class": "AMBIGUOUS",
+      "actual_class": "AMBIGUOUS",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "PHONE",
+      "pass": true
+    },
+    {
+      "fixture": "no_pii",
+      "expected_class": "",
+      "actual_class": "",
+      "expected_action": "",
+      "actual_action": "",
+      "rules": "",
+      "pass": true
+    },
+    {
+      "fixture": "reserved_org_email",
+      "expected_class": "SYNTHETIC_OR_EXAMPLE",
+      "actual_class": "SYNTHETIC_OR_EXAMPLE",
+      "expected_action": "RETAIN",
+      "actual_action": "RETAIN",
+      "rules": "EMAIL",
+      "pass": true
+    },
+    {
+      "fixture": "bearer_token",
+      "expected_class": "CONFIRMED_SECRET",
+      "actual_class": "CONFIRMED_SECRET",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "BEARER",
+      "pass": true
+    },
+    {
+      "fixture": "jwt_token",
+      "expected_class": "CONFIRMED_SECRET",
+      "actual_class": "CONFIRMED_SECRET",
+      "expected_action": "QUARANTINE_RECORD",
+      "actual_action": "QUARANTINE_RECORD",
+      "rules": "JWT",
+      "pass": true
+    }
+  ]
+}

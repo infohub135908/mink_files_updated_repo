@@ -1,0 +1,24 @@
+{
+  "source": "MINK-SCI-021",
+  "zip_entries": 281,
+  "promoted_clean_records": 234,
+  "mapped_clean_records": 233,
+  "staged_retained_records": 212,
+  "excluded_noncommercial": 20,
+  "excluded_license_text": 1,
+  "excluded_unmapped": 1,
+  "license_category_counts": {
+    "REPO_MIT_DEFAULT": 210,
+    "LICENSE_TEXT": 1,
+    "NEC_NONCOMMERCIAL_RESEARCH_ONLY": 20,
+    "UNMAPPED_QUARANTINE": 1,
+    "MIT_EXPLICIT": 2
+  },
+  "leak_test_matches": [],
+  "leak_test_pass": true,
+  "filtered_sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+  "manifest_sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+  "license_text_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+  "critical_finding": "Repository-level MIT does not cover every file; 20 promoted records are noncommercial research-only and must not enter training.",
+  "note": "Human legal approval is still required for the filtered subset."
+}

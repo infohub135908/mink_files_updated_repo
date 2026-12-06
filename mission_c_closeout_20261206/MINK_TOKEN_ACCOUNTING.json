@@ -1,0 +1,456 @@
+{
+  "schema": "mink_token_accounting/1",
+  "generated_utc": "2026-12-06T15:15:00Z",
+  "status": "NOT_MEASURED",
+  "tokenizer_version": null,
+  "tokenizer_hash": null,
+  "tokenizer_algorithm": null,
+  "tokenizer_vocab_size": null,
+  "reason": "No finalized production MINK tokenizer exists. The only artifacts are synthetic v512 fixtures explicitly not approved for training. Token counts must never be derived from cl100k_base, GPT-Nano, substitute tokenizers, or estimated ratios.",
+  "prohibited_substitutes": [
+    "cl100k_base",
+    "GPT-Nano",
+    "synthetic_v512",
+    "byte_length_as_token_proxy",
+    "estimated_ratios"
+  ],
+  "per_dataset": [
+    {
+      "dataset_id": "MINK-AG-002",
+      "records": 67075,
+      "utf8_bytes": 16180457603,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-003",
+      "records": 79979,
+      "utf8_bytes": 4465302299,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-004",
+      "records": 6653,
+      "utf8_bytes": 4672898039,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-005",
+      "records": 31885,
+      "utf8_bytes": 259674558,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-009",
+      "records": 31109,
+      "utf8_bytes": 35617838,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-011",
+      "records": 59099,
+      "utf8_bytes": 145306199,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-013",
+      "records": 239,
+      "utf8_bytes": 86294354,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-014",
+      "records": 75498,
+      "utf8_bytes": 261151903,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-017",
+      "records": 4578,
+      "utf8_bytes": 101281750,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-AG-019",
+      "records": 2929,
+      "utf8_bytes": 49542573,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-CODE-003",
+      "records": 1672283,
+      "utf8_bytes": 4513959459,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-CODE-005",
+      "records": 655,
+      "utf8_bytes": 11324787,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-CODE-006",
+      "records": 216152,
+      "utf8_bytes": 5291647484,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-CODE-015",
+      "records": 435061,
+      "utf8_bytes": 1070889353,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-CODE-019",
+      "records": 624477,
+      "utf8_bytes": 978334928,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-CODE-023",
+      "records": 237,
+      "utf8_bytes": 1313188,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-GEN-002",
+      "records": 75197,
+      "utf8_bytes": 170703592,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-GEN-003",
+      "records": 66383,
+      "utf8_bytes": 391060514,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-GEN-004",
+      "records": 87299,
+      "utf8_bytes": 413513728,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-GEN-005",
+      "records": 276911,
+      "utf8_bytes": 108241609,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-GEN-015",
+      "records": 63952,
+      "utf8_bytes": 350414705,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-GEN-016",
+      "records": 517977,
+      "utf8_bytes": 902342723,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-LOCAL-001",
+      "records": 8,
+      "utf8_bytes": 670471,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-LOW-002",
+      "records": 56825,
+      "utf8_bytes": 48488356,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-LOW-005",
+      "records": 4316,
+      "utf8_bytes": 40564591,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-LOW-006",
+      "records": 4517,
+      "utf8_bytes": 36116924,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-LOW-007",
+      "records": 38447,
+      "utf8_bytes": 2970787,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-LOW-008",
+      "records": 28631,
+      "utf8_bytes": 55420065,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-LOW-009",
+      "records": 275,
+      "utf8_bytes": 1451925,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-004",
+      "records": 121430,
+      "utf8_bytes": 161544321,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-005",
+      "records": 313,
+      "utf8_bytes": 637654,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-007",
+      "records": 40819,
+      "utf8_bytes": 280822779,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-008",
+      "records": 271,
+      "utf8_bytes": 408126,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-009",
+      "records": 105,
+      "utf8_bytes": 1498054,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-010",
+      "records": 0,
+      "utf8_bytes": 0,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-014",
+      "records": 1748909,
+      "utf8_bytes": 2307287558,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-021",
+      "records": 234,
+      "utf8_bytes": 712839,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-025",
+      "records": 16,
+      "utf8_bytes": 209459,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SEC-002",
+      "records": 53201,
+      "utf8_bytes": 192921484,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SEC-003",
+      "records": 46669,
+      "utf8_bytes": 233632171,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SEC-004",
+      "records": 433155,
+      "utf8_bytes": 764988334,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SEC-011",
+      "records": 114,
+      "utf8_bytes": 589910,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "No finalized production MINK tokenizer; token counts forbidden."
+    },
+    {
+      "dataset_id": "MINK-SCI-010",
+      "records": 0,
+      "utf8_bytes": 0,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED_EXCLUDED",
+      "tokenizer_version": null,
+      "tokenizer_hash": null,
+      "reason": "Excluded unsupported biological sequence; contributes 0 records and 0 bytes."
+    }
+  ],
+  "totals": {
+    "datasets": 42,
+    "records": 6973883,
+    "utf8_bytes": 44592208994,
+    "mink_tokens": null,
+    "token_status": "NOT_MEASURED"
+  }
+}

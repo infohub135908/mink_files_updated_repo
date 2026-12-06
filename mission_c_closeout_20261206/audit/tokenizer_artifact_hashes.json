@@ -1,0 +1,14 @@
+{
+  "byte_bpe_synthetic_v512.json": {
+    "bytes": 19733,
+    "sha256": "12ac4febc9c17ab04f0b24b06757fc594cb656641c145139c0c0376956d18fd0"
+  },
+  "mink_hbt_synthetic_v512.json": {
+    "bytes": 20130,
+    "sha256": "1555b39ca0a9a51ed6e8b7d0303a68174a086c502e027a47a78e4655f8db9f5a"
+  },
+  "mission_b_synthetic_v512.json": {
+    "bytes": 8914,
+    "sha256": "dd6852bb07f6cd847b5cce6c9cd4bf7d6675a3c6cc51640e7ab378e1878440ea"
+  }
+}

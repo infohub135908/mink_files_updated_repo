@@ -1,0 +1,434 @@
+{
+  "schema": "mink_pii_scan_summary/1",
+  "generated_utc": "2026-12-06T15:30:00Z",
+  "detector_version": "mink-privacy-scan-3.0.0",
+  "status": "COMPLETE_WITH_DOCUMENTED_COVERAGE",
+  "coverage": {
+    "full_corpus_secret_credential_census": true,
+    "full_corpus_benchmark_marker_census": true,
+    "contextual_pii_classification": "DETERMINISTIC_SAMPLE",
+    "sample_modulus": 20,
+    "sample_fraction": 0.05,
+    "always_head_records_per_dataset": 100,
+    "note": "Secret/credential keyword census and benchmark-marker census cover every record. Layered contextual PII classification (email, IPv4, phone, SSN, card, secrets) runs on a deterministic content-hash sample plus the first 100 records of each dataset."
+  },
+  "corpus": {
+    "datasets": 42,
+    "records": 6973883,
+    "utf8_bytes": 44592208994
+  },
+  "totals": {
+    "records_scanned_full_census": 6973883,
+    "records_contextually_classified": 353193,
+    "contextual_sample_rate": 0.050645,
+    "flagged_sampled_records": 31131,
+    "strong_eval_records": 7257
+  },
+  "full_corpus_heuristic_hint_counts": {
+    "email_records": 597956,
+    "ipv4_records": 74754,
+    "phone_like_records": 181313,
+    "ssn_like_records": 352
+  },
+  "full_corpus_secret_keyword_record_counts": {
+    "PASSWORD_ASSIGN": 299645,
+    "DB_URL": 47240,
+    "AWS_KEY": 39540,
+    "BEARER": 6561,
+    "JWT": 2613,
+    "GOOGLE_API_KEY": 718,
+    "PRIVATE_KEY": 691,
+    "GITHUB_TOKEN": 529,
+    "STRIPE_KEY": 256,
+    "SLACK_TOKEN": 18,
+    "GOOGLE_OAUTH_SECRET": 1
+  },
+  "sampled_rule_record_counts": {
+    "EMAIL": 30096,
+    "IPV4": 3816,
+    "PASSWORD_ASSIGN": 758,
+    "CARD": 427,
+    "PHONE": 410,
+    "IPV6": 63,
+    "SSN": 14,
+    "DB_URL": 11,
+    "BEARER": 6,
+    "JWT": 1,
+    "STRIPE_KEY": 1
+  },
+  "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 21239,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 8713,
+    "AMBIGUOUS": 2558,
+    "FALSE_POSITIVE": 1821,
+    "SYNTHETIC_OR_EXAMPLE": 1184,
+    "CONFIRMED_PAYMENT_DATA": 71,
+    "CONFIRMED_SECRET": 17
+  },
+  "sampled_action_counts": {
+    "QUARANTINE_RECORD": 22732,
+    "RETAIN_PENDING_JUSTIFICATION": 8399
+  },
+  "benchmark_indicator_counts": {
+    "BENCHMARK_MENTION": 9719,
+    "kw:instance_id": 8301,
+    "STRONG_EVAL_RECORD": 7257,
+    "kw:test_patch": 1115,
+    "kw:swebench": 324,
+    "kw:swe-bench": 220,
+    "kw:mmlu": 128,
+    "kw:pass_to_pass": 124,
+    "kw:fail_to_pass": 108,
+    "kw:mbpp": 21,
+    "kw:multi-swe-bench": 5,
+    "kw:humaneval": 3,
+    "kw:gsm8k": 3,
+    "kw:evalplus": 2,
+    "kw:human_eval": 2,
+    "kw:terminal-bench": 1
+  },
+  "per_dataset": [
+    {
+      "dataset_id": "MINK-AG-002",
+      "records": 67075,
+      "sampled_records": 3392,
+      "flagged_sampled_records": 3392,
+      "strong_eval_records": 449,
+      "seconds": 1100.3
+    },
+    {
+      "dataset_id": "MINK-AG-003",
+      "records": 79979,
+      "sampled_records": 4056,
+      "flagged_sampled_records": 390,
+      "strong_eval_records": 55,
+      "seconds": 263.3
+    },
+    {
+      "dataset_id": "MINK-AG-004",
+      "records": 6653,
+      "sampled_records": 422,
+      "flagged_sampled_records": 129,
+      "strong_eval_records": 6652,
+      "seconds": 317.4
+    },
+    {
+      "dataset_id": "MINK-AG-005",
+      "records": 31885,
+      "sampled_records": 1788,
+      "flagged_sampled_records": 71,
+      "strong_eval_records": 4,
+      "seconds": 18.2
+    },
+    {
+      "dataset_id": "MINK-AG-009",
+      "records": 31109,
+      "sampled_records": 1586,
+      "flagged_sampled_records": 6,
+      "strong_eval_records": 0,
+      "seconds": 2.5
+    },
+    {
+      "dataset_id": "MINK-AG-011",
+      "records": 59099,
+      "sampled_records": 3125,
+      "flagged_sampled_records": 41,
+      "strong_eval_records": 2,
+      "seconds": 9.2
+    },
+    {
+      "dataset_id": "MINK-AG-013",
+      "records": 239,
+      "sampled_records": 107,
+      "flagged_sampled_records": 20,
+      "strong_eval_records": 2,
+      "seconds": 26.0
+    },
+    {
+      "dataset_id": "MINK-AG-014",
+      "records": 75498,
+      "sampled_records": 3838,
+      "flagged_sampled_records": 24,
+      "strong_eval_records": 3,
+      "seconds": 16.8
+    },
+    {
+      "dataset_id": "MINK-AG-017",
+      "records": 4578,
+      "sampled_records": 327,
+      "flagged_sampled_records": 16,
+      "strong_eval_records": 0,
+      "seconds": 8.4
+    },
+    {
+      "dataset_id": "MINK-AG-019",
+      "records": 2929,
+      "sampled_records": 240,
+      "flagged_sampled_records": 13,
+      "strong_eval_records": 6,
+      "seconds": 6.4
+    },
+    {
+      "dataset_id": "MINK-CODE-003",
+      "records": 1672283,
+      "sampled_records": 84080,
+      "flagged_sampled_records": 1204,
+      "strong_eval_records": 19,
+      "seconds": 332.6
+    },
+    {
+      "dataset_id": "MINK-CODE-005",
+      "records": 655,
+      "sampled_records": 128,
+      "flagged_sampled_records": 2,
+      "strong_eval_records": 0,
+      "seconds": 1.7
+    },
+    {
+      "dataset_id": "MINK-CODE-006",
+      "records": 216152,
+      "sampled_records": 10794,
+      "flagged_sampled_records": 137,
+      "strong_eval_records": 52,
+      "seconds": 314.9
+    },
+    {
+      "dataset_id": "MINK-CODE-015",
+      "records": 435061,
+      "sampled_records": 21967,
+      "flagged_sampled_records": 198,
+      "strong_eval_records": 0,
+      "seconds": 66.5
+    },
+    {
+      "dataset_id": "MINK-CODE-019",
+      "records": 624477,
+      "sampled_records": 31366,
+      "flagged_sampled_records": 4049,
+      "strong_eval_records": 4,
+      "seconds": 62.6
+    },
+    {
+      "dataset_id": "MINK-CODE-023",
+      "records": 237,
+      "sampled_records": 108,
+      "flagged_sampled_records": 8,
+      "strong_eval_records": 0,
+      "seconds": 0.3
+    },
+    {
+      "dataset_id": "MINK-GEN-002",
+      "records": 75197,
+      "sampled_records": 3865,
+      "flagged_sampled_records": 29,
+      "strong_eval_records": 0,
+      "seconds": 10.4
+    },
+    {
+      "dataset_id": "MINK-GEN-003",
+      "records": 66383,
+      "sampled_records": 3389,
+      "flagged_sampled_records": 61,
+      "strong_eval_records": 3,
+      "seconds": 23.1
+    },
+    {
+      "dataset_id": "MINK-GEN-004",
+      "records": 87299,
+      "sampled_records": 4565,
+      "flagged_sampled_records": 29,
+      "strong_eval_records": 0,
+      "seconds": 25.2
+    },
+    {
+      "dataset_id": "MINK-GEN-005",
+      "records": 276911,
+      "sampled_records": 13965,
+      "flagged_sampled_records": 13,
+      "strong_eval_records": 0,
+      "seconds": 8.9
+    },
+    {
+      "dataset_id": "MINK-GEN-015",
+      "records": 63952,
+      "sampled_records": 3291,
+      "flagged_sampled_records": 39,
+      "strong_eval_records": 0,
+      "seconds": 21.9
+    },
+    {
+      "dataset_id": "MINK-GEN-016",
+      "records": 517977,
+      "sampled_records": 26002,
+      "flagged_sampled_records": 76,
+      "strong_eval_records": 0,
+      "seconds": 60.6
+    },
+    {
+      "dataset_id": "MINK-LOCAL-001",
+      "records": 8,
+      "sampled_records": 8,
+      "flagged_sampled_records": 0,
+      "strong_eval_records": 0,
+      "seconds": 0.4
+    },
+    {
+      "dataset_id": "MINK-LOW-002",
+      "records": 56825,
+      "sampled_records": 3036,
+      "flagged_sampled_records": 0,
+      "strong_eval_records": 0,
+      "seconds": 3.3
+    },
+    {
+      "dataset_id": "MINK-LOW-005",
+      "records": 4316,
+      "sampled_records": 322,
+      "flagged_sampled_records": 7,
+      "strong_eval_records": 0,
+      "seconds": 2.4
+    },
+    {
+      "dataset_id": "MINK-LOW-006",
+      "records": 4517,
+      "sampled_records": 340,
+      "flagged_sampled_records": 39,
+      "strong_eval_records": 0,
+      "seconds": 2.3
+    },
+    {
+      "dataset_id": "MINK-LOW-007",
+      "records": 38447,
+      "sampled_records": 2029,
+      "flagged_sampled_records": 3,
+      "strong_eval_records": 0,
+      "seconds": 0.5
+    },
+    {
+      "dataset_id": "MINK-LOW-008",
+      "records": 28631,
+      "sampled_records": 1476,
+      "flagged_sampled_records": 9,
+      "strong_eval_records": 0,
+      "seconds": 3.4
+    },
+    {
+      "dataset_id": "MINK-LOW-009",
+      "records": 275,
+      "sampled_records": 108,
+      "flagged_sampled_records": 8,
+      "strong_eval_records": 0,
+      "seconds": 0.4
+    },
+    {
+      "dataset_id": "MINK-SCI-004",
+      "records": 121430,
+      "sampled_records": 6170,
+      "flagged_sampled_records": 3,
+      "strong_eval_records": 0,
+      "seconds": 10.4
+    },
+    {
+      "dataset_id": "MINK-SCI-005",
+      "records": 313,
+      "sampled_records": 110,
+      "flagged_sampled_records": 0,
+      "strong_eval_records": 0,
+      "seconds": 0.1
+    },
+    {
+      "dataset_id": "MINK-SCI-007",
+      "records": 40819,
+      "sampled_records": 2136,
+      "flagged_sampled_records": 0,
+      "strong_eval_records": 0,
+      "seconds": 18.4
+    },
+    {
+      "dataset_id": "MINK-SCI-008",
+      "records": 271,
+      "sampled_records": 108,
+      "flagged_sampled_records": 0,
+      "strong_eval_records": 0,
+      "seconds": 0.1
+    },
+    {
+      "dataset_id": "MINK-SCI-009",
+      "records": 105,
+      "sampled_records": 102,
+      "flagged_sampled_records": 4,
+      "strong_eval_records": 0,
+      "seconds": 0.9
+    },
+    {
+      "dataset_id": "MINK-SCI-010",
+      "records": 0,
+      "sampled_records": 0,
+      "flagged_sampled_records": 0,
+      "strong_eval_records": 0,
+      "seconds": 0.0
+    },
+    {
+      "dataset_id": "MINK-SCI-014",
+      "records": 1748909,
+      "sampled_records": 87769,
+      "flagged_sampled_records": 219,
+      "strong_eval_records": 0,
+      "seconds": 157.5
+    },
+    {
+      "dataset_id": "MINK-SCI-021",
+      "records": 234,
+      "sampled_records": 105,
+      "flagged_sampled_records": 11,
+      "strong_eval_records": 0,
+      "seconds": 0.2
+    },
+    {
+      "dataset_id": "MINK-SCI-025",
+      "records": 16,
+      "sampled_records": 16,
+      "flagged_sampled_records": 1,
+      "strong_eval_records": 0,
+      "seconds": 0.1
+    },
+    {
+      "dataset_id": "MINK-SEC-002",
+      "records": 53201,
+      "sampled_records": 2762,
+      "flagged_sampled_records": 6,
+      "strong_eval_records": 0,
+      "seconds": 13.1
+    },
+    {
+      "dataset_id": "MINK-SEC-003",
+      "records": 46669,
+      "sampled_records": 2413,
+      "flagged_sampled_records": 24,
+      "strong_eval_records": 0,
+      "seconds": 15.8
+    },
+    {
+      "dataset_id": "MINK-SEC-004",
+      "records": 433155,
+      "sampled_records": 21682,
+      "flagged_sampled_records": 20848,
+      "strong_eval_records": 6,
+      "seconds": 47.0
+    },
+    {
+      "dataset_id": "MINK-SEC-011",
+      "records": 114,
+      "sampled_records": 100,
+      "flagged_sampled_records": 2,
+      "strong_eval_records": 0,
+      "seconds": 0.3
+    }
+  ],
+  "limitations": [
+    "Contextual PII classification is a 5% deterministic sample, not every record.",
+    "Email/IPv4/phone/SSN total hints are heuristic substring counts from the content audit.",
+    "No sensitive value is stored; only record hashes, rule ids and classes.",
+    "Detector is heuristic; human privacy approval is required."
+  ]
+}

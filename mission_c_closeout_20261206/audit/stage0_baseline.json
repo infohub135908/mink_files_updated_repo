@@ -1,0 +1,377 @@
+{
+  "generated_utc": "2026-12-06T10:12:54.331256+00:00",
+  "workspace": "D:\\mink_research\\mission_c_final_closeout_20261206",
+  "staging": "D:\\mink_mission_staging",
+  "handoff_report": "D:\\mink_mission_staging\\deliverables\\MINK_MISSION_FINAL_REPORT.md",
+  "handoff_facts": "D:\\mink_mission_staging\\audit\\final_facts.json",
+  "handoff_verdict": "CONTENT INTEGRITY VERIFIED - TRAINING BLOCKED (PHASE G)",
+  "handoff_deliverables": {
+    "MINK_DATASET_AUDIT_EVIDENCE.json": {
+      "bytes": 157255,
+      "sha256": "9dd0e66cfe6249471a6a7f9703064a589f586c76baa586bc6a7faf43e60b8e98"
+    },
+    "MINK_DATASET_DISPOSITION_CORRECTIONS.json": {
+      "bytes": 1665,
+      "sha256": "1e8f5b3b0ecd53f2328dcbbfec8d4041548a3385b99f911061926fb54797aa41"
+    },
+    "MINK_DATASET_EXCLUSION_LEDGER.json": {
+      "bytes": 162829,
+      "sha256": "0f66e6dcccf19add6c46eface1a845e5fa58d0a7aed7ad0f9624cadee05e8f52"
+    },
+    "MINK_FINAL_CORPUS_README.md": {
+      "bytes": 8348,
+      "sha256": "b62d36e12cc8484b45ea85a2481b8b42f53cf00df24460cb2f772a03d1f63a98"
+    },
+    "MINK_FINAL_CORPUS_README_CORRECTIONS.md": {
+      "bytes": 1395,
+      "sha256": "9a9bd20655a1fa70483622ff1e642075a73d9669c8c036149ac6696d481675ba"
+    },
+    "MINK_FINAL_CORPUS_TOTALS.json": {
+      "bytes": 60203,
+      "sha256": "6c8a1aa5deb982ba914716feb68081b24d1f9544c338242270a92b760253f368"
+    },
+    "MINK_FINAL_UNIQUE_DATASET_CORPUS.csv": {
+      "bytes": 1616,
+      "sha256": "4a9fe47145f3f9ec283dd618f407ba5997da8f603214c2ad469b8f1d3ab90586"
+    },
+    "MINK_GLOBAL_DEDUP_REPORT.json": {
+      "bytes": 51120,
+      "sha256": "ac048cfd5c977b738a37577a06b13c4905c0a216290e9dc1186317ae450eb5f2"
+    },
+    "final_validation_report.txt": {
+      "bytes": 213,
+      "sha256": "aae386ccfa8fd6a1cb6a77be80f7aefe9209b1d7fae95293a53f738145ee7d26"
+    }
+  },
+  "handoff_hash_mismatches": [],
+  "production_clean": {
+    "files": 42,
+    "bytes": 10133520524,
+    "sha256": [
+      {
+        "name": "MINK-AG-002.clean.jsonl.gz",
+        "bytes": 2641526952,
+        "sha256": "04a2f25fc3664498577b63412ca3433ae9fad3eced80530cec09de09239be376"
+      },
+      {
+        "name": "MINK-AG-003.clean.jsonl.gz",
+        "bytes": 501467841,
+        "sha256": "fc58906bff51bb80079d295565603c61c2144a8e0a8dd11c5f864636127a952c"
+      },
+      {
+        "name": "MINK-AG-004.clean.jsonl.gz",
+        "bytes": 870143594,
+        "sha256": "c9f83828ba062ac7429f312d0dedb858927b3de1c27c2c98e9fac8550da18e15"
+      },
+      {
+        "name": "MINK-AG-005.clean.jsonl.gz",
+        "bytes": 73503931,
+        "sha256": "ee5747044838d28bb9203cba70c8c783a79959402ee5911fc1fb4c9d1233aea5"
+      },
+      {
+        "name": "MINK-AG-009.clean.jsonl.gz",
+        "bytes": 8854049,
+        "sha256": "c4e2a3861b291b0239d39a6906ff26866d8d6aedf935cea0756a2f355619009d"
+      },
+      {
+        "name": "MINK-AG-011.clean.jsonl.gz",
+        "bytes": 36374656,
+        "sha256": "a9eb705ff82ab6b8b16c5c0af9ac3d85abf5af6fda3141b09a4378d5b055edfe"
+      },
+      {
+        "name": "MINK-AG-013.clean.jsonl.gz",
+        "bytes": 12171719,
+        "sha256": "345e620cc2c1b070357975a3085cc3743d86403c5c8c108ee6e1fad60f431386"
+      },
+      {
+        "name": "MINK-AG-014.clean.jsonl.gz",
+        "bytes": 74998735,
+        "sha256": "772b5ce9dca18dbc6053bf55c00f260ae25562c3f0c40422bea195170fb241b1"
+      },
+      {
+        "name": "MINK-AG-017.clean.jsonl.gz",
+        "bytes": 12552781,
+        "sha256": "3a62f4699f705ec55eefead064a9fa2f7df53dbc75fa8f28f5bbdc7a20ae83ce"
+      },
+      {
+        "name": "MINK-AG-019.clean.jsonl.gz",
+        "bytes": 10895284,
+        "sha256": "5cdc82409bf64cd2c72f5e8e0ac2b3623288d9d1d9743056881e1aaca300cdd3"
+      },
+      {
+        "name": "MINK-CODE-003.clean.jsonl.gz",
+        "bytes": 1612317900,
+        "sha256": "a4d1c7ddb70026d99968699a2f346d0ec15e1b481d533d6682b0be2532fb47ab"
+      },
+      {
+        "name": "MINK-CODE-005.clean.jsonl.gz",
+        "bytes": 3729192,
+        "sha256": "575e45fcc9d840eea37f86d396800d6d7bada12307fdc1cbf84df702d1a4c308"
+      },
+      {
+        "name": "MINK-CODE-006.clean.jsonl.gz",
+        "bytes": 1822076536,
+        "sha256": "a0f72cc738714e6c8cac1a3a945dfe5ce03968c36e253909a49998cecc995b65"
+      },
+      {
+        "name": "MINK-CODE-015.clean.jsonl.gz",
+        "bytes": 326418595,
+        "sha256": "1bc5b55bee4aebe2b4a71fbd6108fbaf42dc3b09e3c69e0f998772fdac92ae1c"
+      },
+      {
+        "name": "MINK-CODE-019.clean.jsonl.gz",
+        "bytes": 236989939,
+        "sha256": "55febd4da0e521865c3e2a2dbfc842b9030645ec2093fe4265f8f138de3d1431"
+      },
+      {
+        "name": "MINK-CODE-023.clean.jsonl.gz",
+        "bytes": 303083,
+        "sha256": "5345fcbc609ed8c69df3a862426d1759a4c69eafc51378b815d3839c80d9a6d3"
+      },
+      {
+        "name": "MINK-GEN-002.clean.jsonl.gz",
+        "bytes": 47450234,
+        "sha256": "129e1c4b5d56db79017639a9cf02c1a7b4d80bfd433cee034e712301d6d452b3"
+      },
+      {
+        "name": "MINK-GEN-003.clean.jsonl.gz",
+        "bytes": 106611919,
+        "sha256": "702a9134377a73b1cf34bdbc222d006f207430028e3f9f36233fde85c25c21e0"
+      },
+      {
+        "name": "MINK-GEN-004.clean.jsonl.gz",
+        "bytes": 121236000,
+        "sha256": "b852b7c8a789a601946b89260017199eed5541cd218165aca0329e4d908714af"
+      },
+      {
+        "name": "MINK-GEN-005.clean.jsonl.gz",
+        "bytes": 53203340,
+        "sha256": "9ff5cd5aeebdcfe6291b3d284487d1de97c6ab0d5b96861db1ce16b12564f1bc"
+      },
+      {
+        "name": "MINK-GEN-015.clean.jsonl.gz",
+        "bytes": 108606535,
+        "sha256": "94a7c4cdc7954aa21d85f3d0861872919cc4ace862842b3f5f96c356f9485106"
+      },
+      {
+        "name": "MINK-GEN-016.clean.jsonl.gz",
+        "bytes": 327023332,
+        "sha256": "c8e3967e37a57302f0be0f92906ebf87f6f53fcd67ebf1960ed40a0b9bd33386"
+      },
+      {
+        "name": "MINK-LOCAL-001.clean.jsonl.gz",
+        "bytes": 153389,
+        "sha256": "b0c3b575ece6c9f1ba53ba5b1aff38126d7be2d0dcb607224a3e10a8c0419a16"
+      },
+      {
+        "name": "MINK-LOW-002.clean.jsonl.gz",
+        "bytes": 10148249,
+        "sha256": "90567f26a63e3060d609fa21bbd0d957b9d4a64a78734f760b09a48797821eb4"
+      },
+      {
+        "name": "MINK-LOW-005.clean.jsonl.gz",
+        "bytes": 6391328,
+        "sha256": "d08a22cd6096fcc750f016ed5769a881476ae36cf0c67f8fe872a17049bca27b"
+      },
+      {
+        "name": "MINK-LOW-006.clean.jsonl.gz",
+        "bytes": 4719696,
+        "sha256": "788da092a1a79d1ef66ff3c2b367d609c7edb9d1d94ba95bc37149eaa54dd661"
+      },
+      {
+        "name": "MINK-LOW-007.clean.jsonl.gz",
+        "bytes": 2545743,
+        "sha256": "15087163a2db6ce5c55f965a6a1488a7d07a089ab317cf0364b57c6a305da5ac"
+      },
+      {
+        "name": "MINK-LOW-008.clean.jsonl.gz",
+        "bytes": 18088825,
+        "sha256": "5454fe99ae377f88b93797674a5276e669ba6c71aacc3515c493478f1b664d0e"
+      },
+      {
+        "name": "MINK-LOW-009.clean.jsonl.gz",
+        "bytes": 255072,
+        "sha256": "b567161589eb1d5725d8e15f684c1134125ade1fda9e70ce5a88873a44158f25"
+      },
+      {
+        "name": "MINK-SCI-004.clean.jsonl.gz",
+        "bytes": 51727769,
+        "sha256": "6ff20a603823966ecf4690a9e4e37892d7ed550361c4b09fd66ab947bd1fba2d"
+      },
+      {
+        "name": "MINK-SCI-005.clean.jsonl.gz",
+        "bytes": 128681,
+        "sha256": "0a7cacd7c430909be9de8201affcd33d46d1fd3a0aedbb620e8b20702a28e160"
+      },
+      {
+        "name": "MINK-SCI-007.clean.jsonl.gz",
+        "bytes": 74974181,
+        "sha256": "7ede49f6612ec5f1c5b9890b9c62b17c28650a1992ba12d64f17f59d1bc6fe62"
+      },
+      {
+        "name": "MINK-SCI-008.clean.jsonl.gz",
+        "bytes": 117855,
+        "sha256": "67ab0c6c3a98bc847b5f7a70e5bcd46ab5ce6e3cc7a3347a6d4133114df5ad7b"
+      },
+      {
+        "name": "MINK-SCI-009.clean.jsonl.gz",
+        "bytes": 316834,
+        "sha256": "bddd8afe66eabf4e885cf90dca5cf2d9630d751eb71531921b113f9fa3d32669"
+      },
+      {
+        "name": "MINK-SCI-010.clean.jsonl.gz",
+        "bytes": 57,
+        "sha256": "9f6717bc1f4a596a73670475179f88bfc27a82571b13cb0bf40d9f2e90a19a23"
+      },
+      {
+        "name": "MINK-SCI-014.clean.jsonl.gz",
+        "bytes": 776165325,
+        "sha256": "b9bef6fd0cb98b0a4134f83af6000bd98df395d380576f241c361c4ecdbf02e7"
+      },
+      {
+        "name": "MINK-SCI-021.clean.jsonl.gz",
+        "bytes": 126582,
+        "sha256": "62ef5cb40bd8c0ede050b1bb6ba8b9608befb11ec0718d58705306902a630a6b"
+      },
+      {
+        "name": "MINK-SCI-025.clean.jsonl.gz",
+        "bytes": 68171,
+        "sha256": "ee1aa004a120c17d575e25e0dc61aa7e9d872d9263c0debf1ebf6dbc7dae7547"
+      },
+      {
+        "name": "MINK-SEC-002.clean.jsonl.gz",
+        "bytes": 40294977,
+        "sha256": "b8dde36581626d8f50cfaff942fb597079c4d26cab020a1076f27fd6626dc99e"
+      },
+      {
+        "name": "MINK-SEC-003.clean.jsonl.gz",
+        "bytes": 53527355,
+        "sha256": "34d3e3bc418336d076434450e4086c27f8c420784ae58748b853153aeb97d4e1"
+      },
+      {
+        "name": "MINK-SEC-004.clean.jsonl.gz",
+        "bytes": 85234170,
+        "sha256": "28c1671950eb77d9121bbf36bf117195c303cfc2aac62531ae4be5e8609c5319"
+      },
+      {
+        "name": "MINK-SEC-011.clean.jsonl.gz",
+        "bytes": 80118,
+        "sha256": "a12993669086951bf233c05417130fe5201a16ffec43013dc6f82bd45cd0db15"
+      }
+    ]
+  },
+  "raw_dataset_directories": 42,
+  "raw_dataset_ids": [
+    "MINK-AG-002",
+    "MINK-AG-003",
+    "MINK-AG-004",
+    "MINK-AG-005",
+    "MINK-AG-009",
+    "MINK-AG-011",
+    "MINK-AG-013",
+    "MINK-AG-014",
+    "MINK-AG-017",
+    "MINK-AG-019",
+    "MINK-CODE-003",
+    "MINK-CODE-005",
+    "MINK-CODE-006",
+    "MINK-CODE-015",
+    "MINK-CODE-019",
+    "MINK-CODE-023",
+    "MINK-GEN-002",
+    "MINK-GEN-003",
+    "MINK-GEN-004",
+    "MINK-GEN-005",
+    "MINK-GEN-015",
+    "MINK-GEN-016",
+    "MINK-LOCAL-001",
+    "MINK-LOW-002",
+    "MINK-LOW-005",
+    "MINK-LOW-006",
+    "MINK-LOW-007",
+    "MINK-LOW-008",
+    "MINK-LOW-009",
+    "MINK-SCI-004",
+    "MINK-SCI-005",
+    "MINK-SCI-007",
+    "MINK-SCI-008",
+    "MINK-SCI-009",
+    "MINK-SCI-010",
+    "MINK-SCI-014",
+    "MINK-SCI-021",
+    "MINK-SCI-025",
+    "MINK-SEC-002",
+    "MINK-SEC-003",
+    "MINK-SEC-004",
+    "MINK-SEC-011"
+  ],
+  "tokenizer_git": {
+    "head": {
+      "returncode": 0,
+      "stdout": "08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc",
+      "stderr": ""
+    },
+    "branch": {
+      "returncode": 0,
+      "stdout": "main",
+      "stderr": ""
+    },
+    "status": {
+      "returncode": 0,
+      "stdout": "## main...origin/main [ahead 12, behind 12]\nD  mink_architecture_redesign/benchmarks/__pycache__/estimate_scale.cpython-314.pyc\nD  mink_architecture_redesign/src/__pycache__/models.cpython-314.pyc\nD  mink_architecture_redesign/src/__pycache__/train_synthetic.cpython-314.pyc\nD  mink_architecture_redesign/tests/__pycache__/test_core.cpython-314.pyc\nD  mink_architecture_redesign/tests/__pycache__/test_retrieval_protocol.cpython-314.pyc\nD  mink_cpr_audit/__pycache__/benchmark.cpython-314.pyc\nD  mink_cpr_audit/__pycache__/model.cpython-314.pyc\nD  mink_cpr_audit/__pycache__/test_ablation.cpython-314.pyc\nD  mink_cpr_audit/__pycache__/test_causality.cpython-314.pyc\nD  mink_cpr_audit/__pycache__/test_retrieval.cpython-314.pyc\nD  mink_cpr_audit/__pycache__/train_synthetic.cpython-314.pyc\nD  mink_final_validation/amd/__pycache__/amd_full_model_smoke_test.cpython-314.pyc\nD  mink_final_validation/amd/__pycache__/amd_smoke_test.cpython-314.pyc\nD  mink_final_validation/scripts/__pycache__/inspect_assets.cpython-314.pyc\nD  mink_final_validation/scripts/__pycache__/validate_dataset_metadata.cpython-314.pyc\nD  mink_final_validation/scripts/__pycache__/validate_retrieval_generator.cpython-314.pyc\nD  mink_final_validation/scripts/__pycache__/validate_tokenizer.cpython-314.pyc\nD  mink_final_validation/src/__pycache__/amd_smoke_test.cpython-314.pyc\nD  mink_final_validation/src/__pycache__/gqa_model.cpython-314.pyc\nD  mink_final_validation/src/__pycache__/retrieval_tasks.cpython-314.pyc\nD  mink_final_validation/src/__pycache__/train_eval.cpython-314.pyc\nD  mink_final_validation/tests/__pycache__/test_gqa.cpython-314.pyc\nD  mink_final_validation/tests/__pycache__/test_retrieval_tasks.cpython-314.pyc\nD  mink_hybrid_validation/benchmarks/__pycache__/hybrid_benchmark_template.cpython-314.pyc\nD  mink_hybrid_validation/src/__pycache__/amd_hybrid_smoke.cpython-314.pyc\nD  mink_hybrid_validation/src/__pycache__/parameter_audit.cpython-314.pyc\nD  mink_hybrid_validation/src/__pycache__/upstream_fla_preflight.cpython-314.pyc\nD  mink_hybrid_validation/tests/__pycache__/test_schedule.cpython-314.pyc\n M tokenizer/benchmarks/mission_a2/INDEX_SCALING.csv\n M tokenizer/benchmarks/mission_a2/RANDOM_ACCESS_SCALING.csv\n M tokenizer/benchmarks/mission_a2/SOURCE_PREFIX_SCENARIOS.csv\n M tokenizer/benchmarks/mission_b/pytest-full-final.log\nD  tokenizer/corpus/fixtures/__pycache__/fixture_loader.cpython-314.pyc\n M tokenizer/reports/MISSION_B1_ARCHITECTURE_COMPARISON.md\n M tokenizer/reports/MISSION_B1_CORRECTNESS_REPORT.md\n M tokenizer/reports/MISSION_B1_SEMANTICS.md\n M tokenizer/reports/MISSION_B2_CHECKPOINT_REPORT.md\n M tokenizer/reports/MISSION_B2_PACKED_ARCHITECTURE_DESIGN.md\n M tokenizer/reports/MISSION_B2_SCALABILITY_REPORT.md\n M tokenizer/reports/MISSION_B2_STREAMING_REPORT.md\n M tokenizer/reports/MISSION_B3_QUALITY_REPORT.md\n M tokenizer/reports/MISSION_B_FINAL_VERDICT.md\n M tokenizer/reports/MISSION_B_REMEDIATION_PLAN.md\n M tokenizer/reports/MISSION_B_REPORT.md\nD  tokenizer/src/mink_tokenizer/__pycache__/__init__.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/bpe.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/bpe_fast.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/bpe_train_compact.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/bpe_train_fast.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/bpe_train_packed.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/hybrid.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/serialization.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/storage.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/streaming.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/training.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/unigram.cpython-314.pyc\nD  tokenizer/src/mink_tokenizer/__pycache__/unigram_fast.cpython-314.pyc\n M tokenizer/src/mink_tokenizer/bpe.py\n M tokenizer/src/mink_tokenizer/bpe_train_compact.py\n M tokenizer/src/mink_tokenizer/bpe_train_fast.py\n M tokenizer/src/mink_tokenizer/bpe_train_packed.py\n M tokenizer/src/mink_tokenizer/training.py\nD  tokenizer/tests/__pycache__/support.cpython-314.pyc\nD  tokenizer/tests/__pycache__/test_algorithms.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_bpe_mission_b.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_bpe_training.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_compatibility.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_concurrency.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_correctness.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_crash_recovery.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_determinism.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_index_scalability.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_memory_process.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_memory_scalability.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_offset_optimization.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_optimization_equivalence.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_random_access.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_recovery_failpoints.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_source_identity.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_source_prefix_sequential.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_streaming.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tests/__pycache__/test_stress_corpus.cpython-314-pytest-9.2.0.pyc\nD  tokenizer/tools/__pycache__/benchmark_bpe_training.cpython-314.pyc\nD  tokenizer/tools/__pycache__/benchmark_scalability.cpython-314.pyc\nD  tokenizer/tools/__pycache__/benchmark_storage_scalability.cpython-314.pyc\nD  tokenizer/tools/__pycache__/benchmark_tokenizer.cpython-314.pyc\nD  tokenizer/tools/__pycache__/decode.cpython-314.pyc\nD  tokenizer/tools/__pycache__/encode.cpython-314.pyc\nD  tokenizer/tools/__pycache__/generate_stress_corpus.cpython-314.pyc\nD  tokenizer/tools/__pycache__/inspect_vocab.cpython-314.pyc\nD  tokenizer/tools/__pycache__/model_vocab_sweep.cpython-314.pyc\nD  tokenizer/tools/__pycache__/probe_representation_cache.cpython-314.pyc\nD  tokenizer/tools/__pycache__/profile_memory.cpython-314.pyc\nD  tokenizer/tools/__pycache__/profile_tokenizer.cpython-314.pyc\nD  tokenizer/tools/__pycache__/summarize_benchmarks.cpython-314.pyc\nD  tokenizer/tools/__pycache__/summarize_scalability.cpython-314.pyc\nD  tokenizer/tools/__pycache__/train_bpe_corpus.cpython-314.pyc\nD  tokenizer/tools/__pycache__/train_tokenizer.cpython-314.pyc\nD  tokenizer/tools/__pycache__/vocabulary_scaling.cpython-314.pyc\n?? .gitignore\n?? MINK_MASTER_DATASET_SELECTION.csv\n?? tokenizer/benchmarks/mission_b/differential_audit.json\n?? tokenizer/benchmarks/mission_b3/REAL_QUALITY_RESULTS.csv\n?? tokenizer/benchmarks/mission_b3/REAL_QUALITY_RESULTS.summary.json\n?? tokenizer/corpus/licensed/\n?? tokenizer/reports/MISSION_B1_FINAL_VERDICT.md\n?? tokenizer/reports/MISSION_B2_FINAL_VERDICT.md\n?? tokenizer/reports/MISSION_B3_DATASET_CARD.md\n?? tokenizer/reports/MISSION_B3_FINAL_EVALUATION.md\n?? tokenizer/reports/MISSION_B_FINAL_AUDIT_BASELINE.md\n?? tokenizer/reports/mission_b4_final_revalidation/\n?? tokenizer/reports/mission_b_finalization/\n?? tokenizer/reports/mission_c_inventory/\n?? tokenizer/reports/post_debloat_revalidation/\n?? tokenizer/tests/test_b3_weighted_fractional.py\n?? tokenizer/tests/test_bpe_audit_closure.py\n?? tokenizer/tokenizer/\n?? tokenizer/tools/audit_bpe_differential.py\n?? tokenizer/tools/eval_bpe_quality_real.py",
+      "stderr": ""
+    },
+    "note": "Working tree intentionally dirty before closeout; not modified by this mission."
+  },
+  "tokenizer_source_hashes": {
+    "README.md": {
+      "bytes": 1936,
+      "sha256": "1c5aeffcbfad4c2aa37d473e2e969db2ca4c0a09c98b74d07684626c60e0f018"
+    },
+    "configs/vocabulary/model_integration_contract.json": {
+      "bytes": 831,
+      "sha256": "9bebcd414e90d458e66243d2d90202faa6d272b9e99495474ce27bd8f7dd2d4d"
+    },
+    "src/mink_tokenizer/bpe.py": {
+      "bytes": 13717,
+      "sha256": "f34f8370e5385265b85eade6e0030e7e5ae4753174a85fbf3a32317da4893c7d"
+    },
+    "src/mink_tokenizer/bpe_fast.py": {
+      "bytes": 2747,
+      "sha256": "14f41e0684596a4ebc4d6bc58b14171c9693c52d9b3eaae9bd0e9a2920ed772d"
+    },
+    "src/mink_tokenizer/unigram.py": {
+      "bytes": 5777,
+      "sha256": "e49c24835866832ef219343f9ae3f7d673fe84b14118060d19d3d0fb6389edef"
+    },
+    "src/mink_tokenizer/unigram_fast.py": {
+      "bytes": 1218,
+      "sha256": "68dc75e2072106094f32ee56088d62f52a985d774db8c6056793d20d99705d85"
+    },
+    "src/mink_tokenizer/serialization.py": {
+      "bytes": 668,
+      "sha256": "34c5cdba40f6047b5c21eab09eac5f99292118f2c047e60fe687b5fce88e1c97"
+    },
+    "src/mink_tokenizer/training.py": {
+      "bytes": 26648,
+      "sha256": "a170e034fd0f6bcf6a731ac4ab09a85552f8cfd5fdf4208ce210fc57a87ca851"
+    }
+  },
+  "model_source": {
+    "path": "D:\\code\\mink\\mink_final_validation\\src\\gqa_model.py",
+    "bytes": 6352,
+    "sha256": "09cd0e452b85cf2bcb725036c0e069bcb81e1c8277282488aa87c5774a2d7c00"
+  },
+  "protected_assets_declared": [
+    "raw datasets",
+    "production clean outputs",
+    "recovery snapshot",
+    "production SQLite trio",
+    "checkpoints",
+    "original final reports",
+    "original finalizer and validator",
+    "original tokenizer tree",
+    "production GQA implementation",
+    "Problem 3 results"
+  ]
+}

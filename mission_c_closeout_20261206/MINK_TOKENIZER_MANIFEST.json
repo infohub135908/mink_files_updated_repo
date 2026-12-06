@@ -1,0 +1,99 @@
+{
+  "schema": "mink_tokenizer_manifest/1",
+  "generated_utc": "2026-12-06T15:16:00Z",
+  "status": "NOT_FINALIZED_PHASE_G_PARTIAL",
+  "training_ready": false,
+  "final_tokenizer": {
+    "algorithm": null,
+    "vocab_size": null,
+    "hash": null,
+    "path": null,
+    "approved_for_training": false,
+    "reason": "No approved, privacy-cleared, benchmark-cleared eligible corpus exists; no production tokenizer was trained in Mission C."
+  },
+  "source": {
+    "repo": "D:\\code\\mink",
+    "branch": "main",
+    "head": "08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc",
+    "snapshot_path": "D:\\mink_research\\mission_c_final_closeout_20261206\\source_snapshot\\tokenizer",
+    "snapshot_files": 187,
+    "source_tree_modified": false
+  },
+  "contract": {
+    "serialization": "mink_tokenizer version 1",
+    "special_token_ids": {"pad": 0, "bos": 1, "eos": 2},
+    "byte_token_id_range": [3, 258],
+    "byte_offset": 3,
+    "ordinary_special_string_policy": "ordinary input text is encoded as bytes; control IDs require an explicit allowed_special request",
+    "document_boundary": "caller appends EOS explicitly; tokenizer does not inject EOS by default",
+    "model_vocab_equals_tokenizer_vocab": true,
+    "tied_embedding_and_output": true
+  },
+  "contract_verification": {
+    "artifact": "byte_bpe_synthetic_v512.json",
+    "artifact_status": "SYNTHETIC_NON_PRODUCTION",
+    "checks_total": 34,
+    "checks_passed": 34,
+    "checks_failed": [],
+    "verified": [
+      "special token ids PAD=0/BOS=1/EOS=2",
+      "byte ids 3..258",
+      "byte-exact round-trip for UTF-8, CJK, emoji, control and invalid UTF-8 bytes",
+      "empty input and 5,000-character input",
+      "literal special spelling does not become a control id",
+      "allowed_special honoured",
+      "in-process determinism",
+      "serialization round-trip and deterministic hash"
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "byte_bpe_synthetic_v512.json",
+      "bytes": 19733,
+      "sha256": "12ac4febc9c17ab04f0b24b06757fc594cb656641c145139c0c0376956d18fd0",
+      "algorithm": "mink_byte_bpe",
+      "vocab_size": 512,
+      "status": "SYNTHETIC_NON_PRODUCTION"
+    },
+    {
+      "name": "mink_hbt_synthetic_v512.json",
+      "bytes": 20130,
+      "sha256": "1555b39ca0a9a51ed6e8b7d0303a68174a086c502e027a47a78e4655f8db9f5a",
+      "algorithm": "mink_hbt",
+      "vocab_size": 512,
+      "status": "SYNTHETIC_NON_PRODUCTION"
+    },
+    {
+      "name": "mission_b_synthetic_v512.json",
+      "bytes": 8914,
+      "sha256": "dd6852bb07f6cd847b5cce6c9cd4bf7d6675a3c6cc51640e7ab378e1878440ea",
+      "algorithm": "mink_byte_bpe",
+      "vocab_size": 512,
+      "status": "SYNTHETIC_NON_PRODUCTION"
+    }
+  ],
+  "token_counts": {
+    "status": "NOT_MEASURED",
+    "total_mink_tokens": null,
+    "prohibited_substitutes": ["cl100k_base", "GPT-Nano", "synthetic_v512", "estimated_ratios"]
+  },
+  "comparison_grid": {
+    "algorithms": ["byte_bpe", "byte_unigram"],
+    "vocab_sizes": [8192, 16384, 24576, 32768, 48000],
+    "measured_real_points": {"byte_bpe": [8192, 16384]},
+    "not_run_points": "all other grid points"
+  },
+  "requirements_to_finalize": [
+    "Close the legal approval register (A-01 .. A-09).",
+    "Pass the privacy gate and benchmark decontamination gate.",
+    "Assemble an approved, versioned eligible corpus with per-domain manifests and hashes.",
+    "Train byte-BPE and byte-unigram at 8,192 / 16,384 / 24,576 / 32,768 / 48,000 on the eligible corpus.",
+    "Select and freeze the production tokenizer; re-run the 34-check contract suite.",
+    "Measure token counts with the frozen production tokenizer only."
+  ],
+  "blockers": [
+    "No approved eligible corpus (legal + privacy + benchmark gates open).",
+    "Model declares vocab_size=48,000; no tokenizer artifact exists at that size.",
+    "Token counts are NOT_MEASURED by rule."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  ".gitattributes": {
+    "bytes": 2506,
+    "sha256": "81544c05b085b6c799bd402423267504e749d2f164bc28a08cb25389c69b2819"
+  },
+  "README.md": {
+    "bytes": 6056,
+    "sha256": "03b43fe72534895b1743fc7cba002d477299b623ed02023471e9ee869b869ca5"
+  },
+  "gg_2024_09_testing.fna.gz": {
+    "bytes": 25272074,
+    "sha256": "d79347cb231edc72371c20daa8384581a1e6fbb9fa8ad6e172a3eecba29b5709"
+  },
+  "gg_2024_09_testing.tsv.gz": {
+    "bytes": 828270,
+    "sha256": "d5268e7980ce81a39a521e22ff6078f622843c792682e7f95519188475c6d6bb"
+  },
+  "gg_2024_09_training.fna.gz": {
+    "bytes": 101082158,
+    "sha256": "277d990a1e476c149ba219fef69089a892e07b3271e9bc18cb7d58a0cec1214d"
+  },
+  "gg_2024_09_training.tsv.gz": {
+    "bytes": 2756664,
+    "sha256": "266a90b974562e09f6467c96ce73c4ca09042ee896786aee211d08ee031ed83b"
+  }
+}

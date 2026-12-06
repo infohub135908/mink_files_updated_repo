@@ -1,0 +1,1395 @@
+{
+ "completed": {
+  "MINK-AG-002": {
+   "records": 67075,
+   "sampled_records": 3392,
+   "flagged_sampled_records": 3392,
+   "strong_eval_records": 449,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 35362,
+    "AWS_KEY": 981,
+    "BEARER": 1074,
+    "DB_URL": 7319,
+    "JWT": 551,
+    "PRIVATE_KEY": 191,
+    "STRIPE_KEY": 53,
+    "GITHUB_TOKEN": 26,
+    "GOOGLE_API_KEY": 64
+   },
+   "sampled_rule_record_counts": {
+    "PASSWORD_ASSIGN": 124,
+    "EMAIL": 3391,
+    "IPV4": 549,
+    "CARD": 104,
+    "PHONE": 10,
+    "IPV6": 15,
+    "JWT": 1,
+    "SSN": 3,
+    "DB_URL": 1
+   },
+   "sampled_class_record_counts": {
+    "AMBIGUOUS": 333,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 1686,
+    "PROBABLE_PERSONAL": 1714,
+    "FALSE_POSITIVE": 268,
+    "SYNTHETIC_OR_EXAMPLE": 186,
+    "CONFIRMED_PAYMENT_DATA": 9,
+    "CONFIRMED_SECRET": 2
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 1901,
+    "RETAIN_PENDING_JUSTIFICATION": 1491
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 1546,
+    "kw:instance_id": 633,
+    "kw:test_patch": 891,
+    "STRONG_EVAL_RECORD": 449,
+    "kw:humaneval": 2,
+    "kw:swebench": 23
+   },
+   "seconds": 1100.3
+  },
+  "MINK-AG-003": {
+   "records": 79979,
+   "sampled_records": 4056,
+   "flagged_sampled_records": 390,
+   "strong_eval_records": 55,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 10447,
+    "BEARER": 460,
+    "DB_URL": 3066,
+    "AWS_KEY": 292,
+    "JWT": 62,
+    "GITHUB_TOKEN": 55,
+    "PRIVATE_KEY": 100,
+    "SLACK_TOKEN": 1
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 200,
+    "EMAIL": 303,
+    "PASSWORD_ASSIGN": 67,
+    "CARD": 41,
+    "IPV6": 1,
+    "BEARER": 1,
+    "PHONE": 1,
+    "DB_URL": 1
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 115,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 159,
+    "PROBABLE_PERSONAL": 94,
+    "AMBIGUOUS": 140,
+    "FALSE_POSITIVE": 95,
+    "CONFIRMED_SECRET": 1,
+    "CONFIRMED_PAYMENT_DATA": 11
+   },
+   "action_counts": {
+    "RETAIN_PENDING_JUSTIFICATION": 153,
+    "QUARANTINE_RECORD": 237
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 440,
+    "kw:swebench": 157,
+    "kw:test_patch": 126,
+    "kw:instance_id": 164,
+    "STRONG_EVAL_RECORD": 55
+   },
+   "seconds": 263.3
+  },
+  "MINK-AG-004": {
+   "records": 6653,
+   "sampled_records": 422,
+   "flagged_sampled_records": 129,
+   "strong_eval_records": 6652,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 4345,
+    "BEARER": 784,
+    "AWS_KEY": 286,
+    "JWT": 247,
+    "GOOGLE_API_KEY": 23,
+    "DB_URL": 913,
+    "GITHUB_TOKEN": 103,
+    "STRIPE_KEY": 115,
+    "PRIVATE_KEY": 5,
+    "SLACK_TOKEN": 1
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 186,
+    "CARD": 45,
+    "EMAIL": 7,
+    "PHONE": 1,
+    "PASSWORD_ASSIGN": 3
+   },
+   "sampled_class_record_counts": {
+    "AMBIGUOUS": 111,
+    "CONFIRMED_PAYMENT_DATA": 11,
+    "FALSE_POSITIVE": 72,
+    "SYNTHETIC_OR_EXAMPLE": 40,
+    "PROBABLE_PERSONAL": 4,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 4
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 125,
+    "RETAIN_PENDING_JUSTIFICATION": 4
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 6652,
+    "kw:instance_id": 6652,
+    "STRONG_EVAL_RECORD": 6652,
+    "kw:pass_to_pass": 124,
+    "kw:swebench": 144,
+    "kw:mbpp": 4,
+    "kw:swe-bench": 220,
+    "kw:fail_to_pass": 108,
+    "kw:test_patch": 14,
+    "kw:terminal-bench": 1,
+    "kw:multi-swe-bench": 5,
+    "kw:evalplus": 2,
+    "kw:mmlu": 4
+   },
+   "seconds": 317.4
+  },
+  "MINK-AG-005": {
+   "records": 31885,
+   "sampled_records": 1788,
+   "flagged_sampled_records": 71,
+   "strong_eval_records": 4,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 2558,
+    "DB_URL": 769,
+    "JWT": 97,
+    "BEARER": 151,
+    "PRIVATE_KEY": 13,
+    "AWS_KEY": 59,
+    "GITHUB_TOKEN": 6,
+    "STRIPE_KEY": 5,
+    "SLACK_TOKEN": 2,
+    "GOOGLE_API_KEY": 3
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 56,
+    "IPV4": 58,
+    "CARD": 2,
+    "PASSWORD_ASSIGN": 8,
+    "PHONE": 1
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 22,
+    "SYNTHETIC_OR_EXAMPLE": 27,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 24,
+    "AMBIGUOUS": 25,
+    "FALSE_POSITIVE": 27
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 47,
+    "RETAIN_PENDING_JUSTIFICATION": 24
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 41,
+    "kw:instance_id": 37,
+    "STRONG_EVAL_RECORD": 4,
+    "kw:mmlu": 4,
+    "kw:test_patch": 1
+   },
+   "seconds": 18.2
+  },
+  "MINK-AG-009": {
+   "records": 31109,
+   "sampled_records": 1586,
+   "flagged_sampled_records": 6,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 1435,
+    "DB_URL": 93,
+    "BEARER": 70,
+    "STRIPE_KEY": 22,
+    "JWT": 36,
+    "AWS_KEY": 51,
+    "PRIVATE_KEY": 3
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 62,
+    "EMAIL": 3,
+    "PASSWORD_ASSIGN": 3
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 53,
+    "AMBIGUOUS": 5,
+    "PROBABLE_PERSONAL": 1,
+    "FALSE_POSITIVE": 9
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 6
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 2,
+    "kw:test_patch": 2
+   },
+   "seconds": 2.5
+  },
+  "MINK-AG-011": {
+   "records": 59099,
+   "sampled_records": 3125,
+   "flagged_sampled_records": 41,
+   "strong_eval_records": 2,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 1497,
+    "DB_URL": 155,
+    "JWT": 7,
+    "PRIVATE_KEY": 11,
+    "BEARER": 120,
+    "AWS_KEY": 26
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 11,
+    "IPV4": 31,
+    "PASSWORD_ASSIGN": 24,
+    "CARD": 1
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 17,
+    "AMBIGUOUS": 38,
+    "PROBABLE_PERSONAL": 3,
+    "FALSE_POSITIVE": 8,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 40,
+    "RETAIN_PENDING_JUSTIFICATION": 1
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 39,
+    "kw:instance_id": 38,
+    "kw:gsm8k": 1,
+    "STRONG_EVAL_RECORD": 2
+   },
+   "seconds": 9.2
+  },
+  "MINK-AG-013": {
+   "records": 239,
+   "sampled_records": 107,
+   "flagged_sampled_records": 20,
+   "strong_eval_records": 2,
+   "keyword_rule_record_counts": {
+    "PRIVATE_KEY": 1,
+    "PASSWORD_ASSIGN": 90,
+    "DB_URL": 44,
+    "BEARER": 5,
+    "JWT": 7,
+    "AWS_KEY": 2,
+    "GITHUB_TOKEN": 4
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 20,
+    "IPV4": 8,
+    "PASSWORD_ASSIGN": 1,
+    "CARD": 1
+   },
+   "sampled_class_record_counts": {
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 8,
+    "SYNTHETIC_OR_EXAMPLE": 3,
+    "AMBIGUOUS": 2,
+    "FALSE_POSITIVE": 5,
+    "PROBABLE_PERSONAL": 12
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 14,
+    "RETAIN_PENDING_JUSTIFICATION": 6
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 4,
+    "kw:instance_id": 2,
+    "STRONG_EVAL_RECORD": 2,
+    "kw:test_patch": 2
+   },
+   "seconds": 26.0
+  },
+  "MINK-AG-014": {
+   "records": 75498,
+   "sampled_records": 3838,
+   "flagged_sampled_records": 24,
+   "strong_eval_records": 3,
+   "keyword_rule_record_counts": {
+    "AWS_KEY": 991,
+    "PASSWORD_ASSIGN": 2105,
+    "JWT": 20,
+    "GOOGLE_API_KEY": 4,
+    "BEARER": 167,
+    "DB_URL": 197,
+    "STRIPE_KEY": 1,
+    "GOOGLE_OAUTH_SECRET": 1,
+    "SLACK_TOKEN": 1,
+    "PRIVATE_KEY": 1
+   },
+   "sampled_rule_record_counts": {
+    "CARD": 1,
+    "EMAIL": 23,
+    "IPV4": 11,
+    "PASSWORD_ASSIGN": 12,
+    "PHONE": 2
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 5,
+    "PROBABLE_PERSONAL": 11,
+    "AMBIGUOUS": 15,
+    "SYNTHETIC_OR_EXAMPLE": 18
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 24
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 18,
+    "kw:mmlu": 4,
+    "kw:instance_id": 13,
+    "kw:human_eval": 1,
+    "STRONG_EVAL_RECORD": 3
+   },
+   "seconds": 16.8
+  },
+  "MINK-AG-017": {
+   "records": 4578,
+   "sampled_records": 327,
+   "flagged_sampled_records": 16,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 141,
+    "GITHUB_TOKEN": 1,
+    "BEARER": 2,
+    "AWS_KEY": 24
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 11,
+    "CARD": 4,
+    "PASSWORD_ASSIGN": 1,
+    "IPV4": 6,
+    "PHONE": 1
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 9,
+    "FALSE_POSITIVE": 2,
+    "CONFIRMED_PAYMENT_DATA": 3,
+    "SYNTHETIC_OR_EXAMPLE": 5,
+    "AMBIGUOUS": 4
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 16
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 12,
+    "kw:test_patch": 12
+   },
+   "seconds": 8.4
+  },
+  "MINK-AG-019": {
+   "records": 2929,
+   "sampled_records": 240,
+   "flagged_sampled_records": 13,
+   "strong_eval_records": 6,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 195,
+    "AWS_KEY": 4,
+    "DB_URL": 503,
+    "BEARER": 4,
+    "JWT": 1,
+    "PRIVATE_KEY": 1
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 9,
+    "IPV4": 17,
+    "PASSWORD_ASSIGN": 2
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 10,
+    "AMBIGUOUS": 11,
+    "FALSE_POSITIVE": 5,
+    "PROBABLE_PERSONAL": 1,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 12,
+    "RETAIN_PENDING_JUSTIFICATION": 1
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 67,
+    "kw:test_patch": 30,
+    "kw:instance_id": 37,
+    "STRONG_EVAL_RECORD": 6
+   },
+   "seconds": 6.4
+  },
+  "MINK-CODE-003": {
+   "records": 1672283,
+   "sampled_records": 84080,
+   "flagged_sampled_records": 1204,
+   "strong_eval_records": 19,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 91741,
+    "AWS_KEY": 15475,
+    "DB_URL": 5783,
+    "BEARER": 1363,
+    "JWT": 536,
+    "GITHUB_TOKEN": 262,
+    "PRIVATE_KEY": 191,
+    "STRIPE_KEY": 17,
+    "GOOGLE_API_KEY": 313,
+    "SLACK_TOKEN": 6
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 806,
+    "PHONE": 305,
+    "IPV6": 13,
+    "CARD": 75,
+    "PASSWORD_ASSIGN": 140,
+    "IPV4": 20,
+    "SSN": 9,
+    "BEARER": 4
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 841,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 208,
+    "AMBIGUOUS": 162,
+    "FALSE_POSITIVE": 78,
+    "SYNTHETIC_OR_EXAMPLE": 59,
+    "CONFIRMED_PAYMENT_DATA": 20,
+    "CONFIRMED_SECRET": 4
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 1002,
+    "RETAIN_PENDING_JUSTIFICATION": 202
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 240,
+    "kw:instance_id": 188,
+    "STRONG_EVAL_RECORD": 19,
+    "kw:mmlu": 40,
+    "kw:test_patch": 3,
+    "kw:mbpp": 6,
+    "kw:gsm8k": 2,
+    "kw:human_eval": 1
+   },
+   "seconds": 332.6
+  },
+  "MINK-CODE-005": {
+   "records": 655,
+   "sampled_records": 128,
+   "flagged_sampled_records": 2,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 46,
+    "DB_URL": 2,
+    "AWS_KEY": 4
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 1,
+    "EMAIL": 2
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 1,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 2
+   },
+   "action_counts": {
+    "RETAIN_PENDING_JUSTIFICATION": 2
+   },
+   "benchmark_counts": {},
+   "seconds": 1.7
+  },
+  "MINK-CODE-006": {
+   "records": 216152,
+   "sampled_records": 10794,
+   "flagged_sampled_records": 137,
+   "strong_eval_records": 52,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 38257,
+    "DB_URL": 19124,
+    "AWS_KEY": 4530,
+    "JWT": 721,
+    "GOOGLE_API_KEY": 187,
+    "BEARER": 121,
+    "PRIVATE_KEY": 83,
+    "GITHUB_TOKEN": 34,
+    "STRIPE_KEY": 3
+   },
+   "sampled_rule_record_counts": {
+    "CARD": 36,
+    "IPV6": 23,
+    "EMAIL": 103,
+    "PASSWORD_ASSIGN": 23,
+    "IPV4": 12,
+    "PHONE": 3,
+    "SSN": 1
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 44,
+    "AMBIGUOUS": 46,
+    "PROBABLE_PERSONAL": 55,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 35,
+    "CONFIRMED_PAYMENT_DATA": 4,
+    "SYNTHETIC_OR_EXAMPLE": 17
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 104,
+    "RETAIN_PENDING_JUSTIFICATION": 33
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 117,
+    "kw:instance_id": 87,
+    "STRONG_EVAL_RECORD": 52,
+    "kw:mbpp": 7,
+    "kw:mmlu": 9,
+    "kw:test_patch": 14
+   },
+   "seconds": 314.9
+  },
+  "MINK-CODE-015": {
+   "records": 435061,
+   "sampled_records": 21967,
+   "flagged_sampled_records": 198,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 10283,
+    "AWS_KEY": 337,
+    "DB_URL": 792,
+    "BEARER": 338,
+    "JWT": 15,
+    "PRIVATE_KEY": 12,
+    "GOOGLE_API_KEY": 3,
+    "SLACK_TOKEN": 2,
+    "STRIPE_KEY": 2,
+    "GITHUB_TOKEN": 8
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 88,
+    "CARD": 29,
+    "PASSWORD_ASSIGN": 120,
+    "EMAIL": 162,
+    "PHONE": 18,
+    "IPV6": 6,
+    "SSN": 1
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 150,
+    "FALSE_POSITIVE": 69,
+    "AMBIGUOUS": 146,
+    "CONFIRMED_PAYMENT_DATA": 3,
+    "PROBABLE_PERSONAL": 48,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 8
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 190,
+    "RETAIN_PENDING_JUSTIFICATION": 8
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 133,
+    "kw:instance_id": 132,
+    "kw:mbpp": 1
+   },
+   "seconds": 66.5
+  },
+  "MINK-CODE-019": {
+   "records": 624477,
+   "sampled_records": 31366,
+   "flagged_sampled_records": 4049,
+   "strong_eval_records": 4,
+   "keyword_rule_record_counts": {
+    "DB_URL": 7120,
+    "PASSWORD_ASSIGN": 39030,
+    "BEARER": 347,
+    "PRIVATE_KEY": 50,
+    "AWS_KEY": 333,
+    "JWT": 127,
+    "STRIPE_KEY": 23,
+    "GITHUB_TOKEN": 14,
+    "GOOGLE_API_KEY": 39,
+    "SLACK_TOKEN": 4
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 3887,
+    "IPV4": 951,
+    "PASSWORD_ASSIGN": 112,
+    "PHONE": 8,
+    "BEARER": 1,
+    "CARD": 11,
+    "DB_URL": 7,
+    "STRIPE_KEY": 1,
+    "IPV6": 2
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 1758,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 1999,
+    "AMBIGUOUS": 350,
+    "FALSE_POSITIVE": 554,
+    "SYNTHETIC_OR_EXAMPLE": 309,
+    "CONFIRMED_SECRET": 9,
+    "CONFIRMED_PAYMENT_DATA": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 2089,
+    "RETAIN_PENDING_JUSTIFICATION": 1960
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 182,
+    "kw:instance_id": 163,
+    "kw:mmlu": 6,
+    "kw:test_patch": 12,
+    "STRONG_EVAL_RECORD": 4,
+    "kw:mbpp": 1
+   },
+   "seconds": 62.6
+  },
+  "MINK-CODE-023": {
+   "records": 237,
+   "sampled_records": 108,
+   "flagged_sampled_records": 8,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 11
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 8
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 2,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 6
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 2,
+    "RETAIN_PENDING_JUSTIFICATION": 6
+   },
+   "benchmark_counts": {},
+   "seconds": 0.3
+  },
+  "MINK-GEN-002": {
+   "records": 75197,
+   "sampled_records": 3865,
+   "flagged_sampled_records": 29,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 2373,
+    "BEARER": 112,
+    "DB_URL": 80,
+    "AWS_KEY": 27,
+    "GITHUB_TOKEN": 3,
+    "JWT": 6,
+    "PRIVATE_KEY": 2,
+    "GOOGLE_API_KEY": 2
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 29,
+    "EMAIL": 40,
+    "PASSWORD_ASSIGN": 22,
+    "CARD": 1,
+    "PHONE": 1
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 17,
+    "SYNTHETIC_OR_EXAMPLE": 47,
+    "AMBIGUOUS": 26,
+    "PROBABLE_PERSONAL": 2,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 28,
+    "RETAIN_PENDING_JUSTIFICATION": 1
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 36,
+    "kw:instance_id": 31,
+    "kw:test_patch": 5
+   },
+   "seconds": 10.4
+  },
+  "MINK-GEN-003": {
+   "records": 66383,
+   "sampled_records": 3389,
+   "flagged_sampled_records": 61,
+   "strong_eval_records": 3,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 3840,
+    "DB_URL": 574,
+    "BEARER": 136,
+    "JWT": 6,
+    "AWS_KEY": 92,
+    "PRIVATE_KEY": 10,
+    "GITHUB_TOKEN": 1
+   },
+   "sampled_rule_record_counts": {
+    "PASSWORD_ASSIGN": 41,
+    "IPV4": 24,
+    "PHONE": 14,
+    "EMAIL": 35,
+    "CARD": 12,
+    "DB_URL": 1,
+    "IPV6": 1
+   },
+   "sampled_class_record_counts": {
+    "AMBIGUOUS": 47,
+    "FALSE_POSITIVE": 25,
+    "SYNTHETIC_OR_EXAMPLE": 42,
+    "CONFIRMED_PAYMENT_DATA": 2,
+    "PROBABLE_PERSONAL": 12
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 61
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 71,
+    "kw:instance_id": 69,
+    "kw:mbpp": 1,
+    "kw:test_patch": 1,
+    "STRONG_EVAL_RECORD": 3
+   },
+   "seconds": 23.1
+  },
+  "MINK-GEN-004": {
+   "records": 87299,
+   "sampled_records": 4565,
+   "flagged_sampled_records": 29,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "AWS_KEY": 1292,
+    "PASSWORD_ASSIGN": 5212,
+    "DB_URL": 337,
+    "BEARER": 220,
+    "GOOGLE_API_KEY": 20,
+    "JWT": 18,
+    "STRIPE_KEY": 6,
+    "PRIVATE_KEY": 1
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 24,
+    "EMAIL": 13,
+    "PHONE": 3,
+    "PASSWORD_ASSIGN": 19
+   },
+   "sampled_class_record_counts": {
+    "AMBIGUOUS": 26,
+    "SYNTHETIC_OR_EXAMPLE": 16,
+    "FALSE_POSITIVE": 14,
+    "PROBABLE_PERSONAL": 3
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 29
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 32,
+    "kw:instance_id": 17,
+    "kw:mmlu": 15
+   },
+   "seconds": 25.2
+  },
+  "MINK-GEN-005": {
+   "records": 276911,
+   "sampled_records": 13965,
+   "flagged_sampled_records": 13,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "AWS_KEY": 1020,
+    "PASSWORD_ASSIGN": 1350,
+    "BEARER": 36,
+    "GOOGLE_API_KEY": 16,
+    "DB_URL": 23,
+    "JWT": 8,
+    "PRIVATE_KEY": 1
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 15,
+    "PHONE": 3,
+    "PASSWORD_ASSIGN": 6,
+    "EMAIL": 4
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 12,
+    "PROBABLE_PERSONAL": 6,
+    "AMBIGUOUS": 7,
+    "FALSE_POSITIVE": 3
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 13
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 28,
+    "kw:mmlu": 28
+   },
+   "seconds": 8.9
+  },
+  "MINK-GEN-015": {
+   "records": 63952,
+   "sampled_records": 3291,
+   "flagged_sampled_records": 39,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "BEARER": 123,
+    "PASSWORD_ASSIGN": 3902,
+    "AWS_KEY": 1374,
+    "DB_URL": 251,
+    "JWT": 17,
+    "GOOGLE_API_KEY": 14,
+    "PRIVATE_KEY": 3,
+    "STRIPE_KEY": 4
+   },
+   "sampled_rule_record_counts": {
+    "PASSWORD_ASSIGN": 20,
+    "CARD": 2,
+    "EMAIL": 17,
+    "PHONE": 8,
+    "IPV4": 11,
+    "IPV6": 1
+   },
+   "sampled_class_record_counts": {
+    "AMBIGUOUS": 25,
+    "FALSE_POSITIVE": 7,
+    "SYNTHETIC_OR_EXAMPLE": 10,
+    "PROBABLE_PERSONAL": 17
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 39
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 18,
+    "kw:mmlu": 4,
+    "kw:instance_id": 14
+   },
+   "seconds": 21.9
+  },
+  "MINK-GEN-016": {
+   "records": 517977,
+   "sampled_records": 26002,
+   "flagged_sampled_records": 76,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 13605,
+    "AWS_KEY": 11329,
+    "JWT": 64,
+    "GOOGLE_API_KEY": 21,
+    "BEARER": 133
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 3,
+    "PHONE": 27,
+    "EMAIL": 51,
+    "PASSWORD_ASSIGN": 1
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 2,
+    "PROBABLE_PERSONAL": 72,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 6,
+    "AMBIGUOUS": 2
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 70,
+    "RETAIN_PENDING_JUSTIFICATION": 6
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 12,
+    "kw:mmlu": 12
+   },
+   "seconds": 60.6
+  },
+  "MINK-LOCAL-001": {
+   "records": 8,
+   "sampled_records": 8,
+   "flagged_sampled_records": 0,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {},
+   "sampled_rule_record_counts": {
+    "IPV4": 2
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 1,
+    "SYNTHETIC_OR_EXAMPLE": 1
+   },
+   "action_counts": {},
+   "benchmark_counts": {},
+   "seconds": 0.4
+  },
+  "MINK-LOW-002": {
+   "records": 56825,
+   "sampled_records": 3036,
+   "flagged_sampled_records": 0,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 254,
+    "BEARER": 3
+   },
+   "sampled_rule_record_counts": {
+    "CARD": 1,
+    "IPV4": 2
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 2,
+    "SYNTHETIC_OR_EXAMPLE": 1
+   },
+   "action_counts": {},
+   "benchmark_counts": {},
+   "seconds": 3.3
+  },
+  "MINK-LOW-005": {
+   "records": 4316,
+   "sampled_records": 322,
+   "flagged_sampled_records": 7,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "BEARER": 6,
+    "PASSWORD_ASSIGN": 148,
+    "AWS_KEY": 2,
+    "PRIVATE_KEY": 3,
+    "JWT": 1
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 5,
+    "IPV4": 9
+   },
+   "sampled_class_record_counts": {
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 4,
+    "SYNTHETIC_OR_EXAMPLE": 2,
+    "FALSE_POSITIVE": 5,
+    "AMBIGUOUS": 3
+   },
+   "action_counts": {
+    "RETAIN_PENDING_JUSTIFICATION": 4,
+    "QUARANTINE_RECORD": 3
+   },
+   "benchmark_counts": {},
+   "seconds": 2.4
+  },
+  "MINK-LOW-006": {
+   "records": 4517,
+   "sampled_records": 340,
+   "flagged_sampled_records": 39,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 1433,
+    "BEARER": 33,
+    "DB_URL": 10,
+    "AWS_KEY": 9,
+    "JWT": 8,
+    "PRIVATE_KEY": 2
+   },
+   "sampled_rule_record_counts": {
+    "PASSWORD_ASSIGN": 3,
+    "EMAIL": 37,
+    "IPV4": 10,
+    "CARD": 2
+   },
+   "sampled_class_record_counts": {
+    "AMBIGUOUS": 6,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 1,
+    "FALSE_POSITIVE": 8,
+    "SYNTHETIC_OR_EXAMPLE": 3,
+    "PROBABLE_PERSONAL": 33,
+    "CONFIRMED_PAYMENT_DATA": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 39
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 1,
+    "kw:instance_id": 1
+   },
+   "seconds": 2.3
+  },
+  "MINK-LOW-007": {
+   "records": 38447,
+   "sampled_records": 2029,
+   "flagged_sampled_records": 3,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 668,
+    "DB_URL": 2,
+    "AWS_KEY": 2
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 4,
+    "EMAIL": 3
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 2,
+    "SYNTHETIC_OR_EXAMPLE": 2,
+    "PROBABLE_PERSONAL": 2,
+    "AMBIGUOUS": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 3
+   },
+   "benchmark_counts": {},
+   "seconds": 0.5
+  },
+  "MINK-LOW-008": {
+   "records": 28631,
+   "sampled_records": 1476,
+   "flagged_sampled_records": 9,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 1045,
+    "BEARER": 9,
+    "AWS_KEY": 17,
+    "PRIVATE_KEY": 1,
+    "DB_URL": 1
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 10,
+    "IPV4": 25
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 14,
+    "FALSE_POSITIVE": 12,
+    "AMBIGUOUS": 8,
+    "PROBABLE_PERSONAL": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 9
+   },
+   "benchmark_counts": {},
+   "seconds": 3.4
+  },
+  "MINK-LOW-009": {
+   "records": 275,
+   "sampled_records": 108,
+   "flagged_sampled_records": 8,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 131,
+    "DB_URL": 1,
+    "JWT": 1
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 106,
+    "EMAIL": 2
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 98,
+    "AMBIGUOUS": 8,
+    "SYNTHETIC_OR_EXAMPLE": 2
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 8
+   },
+   "benchmark_counts": {},
+   "seconds": 0.4
+  },
+  "MINK-SCI-004": {
+   "records": 121430,
+   "sampled_records": 6170,
+   "flagged_sampled_records": 3,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 538,
+    "DB_URL": 12,
+    "BEARER": 7,
+    "PRIVATE_KEY": 2,
+    "STRIPE_KEY": 2,
+    "GITHUB_TOKEN": 2,
+    "AWS_KEY": 3
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 15,
+    "EMAIL": 4,
+    "PASSWORD_ASSIGN": 1,
+    "CARD": 1
+   },
+   "sampled_class_record_counts": {
+    "SYNTHETIC_OR_EXAMPLE": 8,
+    "FALSE_POSITIVE": 10,
+    "AMBIGUOUS": 1,
+    "PROBABLE_PERSONAL": 2
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 3
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 19,
+    "kw:instance_id": 17,
+    "kw:test_patch": 2
+   },
+   "seconds": 10.4
+  },
+  "MINK-SCI-005": {
+   "records": 313,
+   "sampled_records": 110,
+   "flagged_sampled_records": 0,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {},
+   "sampled_rule_record_counts": {},
+   "sampled_class_record_counts": {},
+   "action_counts": {},
+   "benchmark_counts": {},
+   "seconds": 0.1
+  },
+  "MINK-SCI-007": {
+   "records": 40819,
+   "sampled_records": 2136,
+   "flagged_sampled_records": 0,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 7,
+    "AWS_KEY": 2
+   },
+   "sampled_rule_record_counts": {
+    "CARD": 1
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 1
+   },
+   "action_counts": {},
+   "benchmark_counts": {},
+   "seconds": 18.4
+  },
+  "MINK-SCI-008": {
+   "records": 271,
+   "sampled_records": 108,
+   "flagged_sampled_records": 0,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {},
+   "sampled_rule_record_counts": {},
+   "sampled_class_record_counts": {},
+   "action_counts": {},
+   "benchmark_counts": {},
+   "seconds": 0.1
+  },
+  "MINK-SCI-009": {
+   "records": 105,
+   "sampled_records": 102,
+   "flagged_sampled_records": 4,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {},
+   "sampled_rule_record_counts": {
+    "EMAIL": 4
+   },
+   "sampled_class_record_counts": {
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 4
+   },
+   "action_counts": {
+    "RETAIN_PENDING_JUSTIFICATION": 4
+   },
+   "benchmark_counts": {},
+   "seconds": 0.9
+  },
+  "MINK-SCI-010": {
+   "records": 0,
+   "sampled_records": 0,
+   "flagged_sampled_records": 0,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {},
+   "sampled_rule_record_counts": {},
+   "sampled_class_record_counts": {},
+   "action_counts": {},
+   "benchmark_counts": {},
+   "seconds": 0.0
+  },
+  "MINK-SCI-014": {
+   "records": 1748909,
+   "sampled_records": 87769,
+   "flagged_sampled_records": 219,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "AWS_KEY": 859,
+    "PASSWORD_ASSIGN": 1335,
+    "BEARER": 15,
+    "JWT": 20,
+    "GITHUB_TOKEN": 2,
+    "GOOGLE_API_KEY": 4,
+    "DB_URL": 1
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 211,
+    "IPV4": 2,
+    "CARD": 57,
+    "PHONE": 2
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 212,
+    "AMBIGUOUS": 1,
+    "FALSE_POSITIVE": 52,
+    "CONFIRMED_PAYMENT_DATA": 6,
+    "SYNTHETIC_OR_EXAMPLE": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 219
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 1,
+    "kw:mmlu": 1
+   },
+   "seconds": 157.5
+  },
+  "MINK-SCI-021": {
+   "records": 234,
+   "sampled_records": 105,
+   "flagged_sampled_records": 11,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 3,
+    "AWS_KEY": 1
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 11
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 4,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 7
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 4,
+    "RETAIN_PENDING_JUSTIFICATION": 7
+   },
+   "benchmark_counts": {},
+   "seconds": 0.2
+  },
+  "MINK-SCI-025": {
+   "records": 16,
+   "sampled_records": 16,
+   "flagged_sampled_records": 1,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {},
+   "sampled_rule_record_counts": {
+    "EMAIL": 1,
+    "PHONE": 1
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 1,
+    "AMBIGUOUS": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 1
+   },
+   "benchmark_counts": {},
+   "seconds": 0.1
+  },
+  "MINK-SEC-002": {
+   "records": 53201,
+   "sampled_records": 2762,
+   "flagged_sampled_records": 6,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 3670,
+    "BEARER": 62,
+    "AWS_KEY": 20,
+    "JWT": 2,
+    "DB_URL": 7
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 1,
+    "IPV4": 6,
+    "IPV6": 1,
+    "PASSWORD_ASSIGN": 2
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 1,
+    "SYNTHETIC_OR_EXAMPLE": 1,
+    "AMBIGUOUS": 5,
+    "FALSE_POSITIVE": 3
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 6
+   },
+   "benchmark_counts": {},
+   "seconds": 13.1
+  },
+  "MINK-SEC-003": {
+   "records": 46669,
+   "sampled_records": 2413,
+   "flagged_sampled_records": 24,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 5217,
+    "AWS_KEY": 46,
+    "BEARER": 298,
+    "DB_URL": 33,
+    "PRIVATE_KEY": 3,
+    "JWT": 18,
+    "GOOGLE_API_KEY": 2,
+    "SLACK_TOKEN": 1,
+    "GITHUB_TOKEN": 2,
+    "STRIPE_KEY": 1
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 36,
+    "EMAIL": 4,
+    "PHONE": 1,
+    "PASSWORD_ASSIGN": 2
+   },
+   "sampled_class_record_counts": {
+    "FALSE_POSITIVE": 13,
+    "SYNTHETIC_OR_EXAMPLE": 6,
+    "PROBABLE_PERSONAL": 4,
+    "AMBIGUOUS": 20
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 24
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 1,
+    "kw:mmlu": 1
+   },
+   "seconds": 15.8
+  },
+  "MINK-SEC-004": {
+   "records": 433155,
+   "sampled_records": 21682,
+   "flagged_sampled_records": 20848,
+   "strong_eval_records": 6,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 17367,
+    "AWS_KEY": 50,
+    "GITHUB_TOKEN": 6,
+    "STRIPE_KEY": 2,
+    "DB_URL": 28,
+    "BEARER": 362,
+    "JWT": 17,
+    "PRIVATE_KEY": 1,
+    "GOOGLE_API_KEY": 3
+   },
+   "sampled_rule_record_counts": {
+    "EMAIL": 20841,
+    "IPV4": 1291,
+    "PASSWORD_ASSIGN": 1,
+    "DB_URL": 1
+   },
+   "sampled_class_record_counts": {
+    "PROBABLE_PERSONAL": 16292,
+    "AMBIGUOUS": 981,
+    "FALSE_POSITIVE": 304,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 4549,
+    "SYNTHETIC_OR_EXAMPLE": 7,
+    "CONFIRMED_SECRET": 1
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 16362,
+    "RETAIN_PENDING_JUSTIFICATION": 4486
+   },
+   "benchmark_counts": {
+    "BENCHMARK_MENTION": 7,
+    "kw:instance_id": 6,
+    "STRONG_EVAL_RECORD": 6,
+    "kw:humaneval": 1,
+    "kw:mbpp": 1
+   },
+   "seconds": 47.0
+  },
+  "MINK-SEC-011": {
+   "records": 114,
+   "sampled_records": 100,
+   "flagged_sampled_records": 2,
+   "strong_eval_records": 0,
+   "keyword_rule_record_counts": {
+    "PASSWORD_ASSIGN": 4
+   },
+   "sampled_rule_record_counts": {
+    "IPV4": 2
+   },
+   "sampled_class_record_counts": {
+    "AMBIGUOUS": 2
+   },
+   "action_counts": {
+    "QUARANTINE_RECORD": 2
+   },
+   "benchmark_counts": {},
+   "seconds": 0.3
+  }
+ },
+ "started_utc": "2026-12-06T11:00:03Z",
+ "detector_version": "mink-privacy-scan-3.0.0",
+ "sample_modulus": 20,
+ "always_head": 100
+}

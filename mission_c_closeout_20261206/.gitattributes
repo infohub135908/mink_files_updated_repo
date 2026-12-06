@@ -1,0 +1,3 @@
+# Preserve exact bytes on checkout (no CRLF/EOL conversion) so SHA256_MANIFEST stays valid.
+* -text
+*.gz binary
