@@ -1,11 +1,11 @@
 approval_id,title,decision_type,required_approver,status,approval_evidence,approval_date,approval_authority,approvals_inferred
-A-01,Permissive-source policy for acquired sources,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,
-A-02,LOCAL-001 GPL component filter,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,
-A-03,LOW-006 per-row SPDX allowlist (MIT/Apache-2.0/BSD-3-Clause),PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,
-A-04,SCI-021 mixed-licence filter + notice pack + record-level exclusion,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,
+A-01,Permissive-source policy for acquired sources,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,"False"
+A-02,LOCAL-001 GPL component filter,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,"False"
+A-03,LOW-006 per-row SPDX allowlist (MIT/Apache-2.0/BSD-3-Clause),PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,"False"
+A-04,SCI-021 mixed-licence filter + notice pack + record-level exclusion,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PROJECT_OWNER_WITH_LEGAL_COUNSEL,PENDING,,,,"False"
 A-05,SCI-010 permanent exclusion (unsupported biological sequence),PROJECT_OWNER,PROJECT_OWNER,APPROVED,"Explicit Project Owner approval recorded in AMENDMENT-001_A05.json",2026-12-07,Project Owner,False
-A-06,Privacy policy + borderline categories + v4.1 match-limit census,PRIVACY_OWNER,PRIVACY_OWNER,PENDING,,,,
-A-07,Authoritative MINK evaluation manifest + decontamination policy,BENCHMARK_OWNER,BENCHMARK_OWNER,PENDING,,,,
-A-08,Production tokenizer algorithm + vocabulary selection,TOKENIZER_LEAD_WITH_MODEL_OWNER,TOKENIZER_LEAD_WITH_MODEL_OWNER,PENDING,,,,
-A-09,Residual technical risks acceptance,TECHNICAL_OWNER,TECHNICAL_OWNER,PENDING,,,,
-A-10,Final corpus acceptance,PROJECT_OWNER,PROJECT_OWNER,PENDING,,,,
+A-06,Privacy policy + borderline categories + v4.1 match-limit census,PRIVACY_OWNER,PRIVACY_OWNER,PENDING,,,,"False"
+A-07,Authoritative MINK evaluation manifest + decontamination policy,BENCHMARK_OWNER,BENCHMARK_OWNER,PENDING,,,,"False"
+A-08,Production tokenizer algorithm + vocabulary selection,TOKENIZER_LEAD_WITH_MODEL_OWNER,TOKENIZER_LEAD_WITH_MODEL_OWNER,PENDING,,,,"False"
+A-09,Residual technical risks acceptance,TECHNICAL_OWNER,TECHNICAL_OWNER,PENDING,,,,"False"
+A-10,Final corpus acceptance,PROJECT_OWNER,PROJECT_OWNER,PENDING,,,,"False"
