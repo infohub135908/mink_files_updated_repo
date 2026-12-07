@@ -1,0 +1,30 @@
+{
+  "schema": "mink_approval_amendment/1",
+  "amendment_id": "AMENDMENT-001",
+  "approval_id": "A-05",
+  "title": "SCI-010 permanent exclusion from the current MINK corpus",
+  "decision": "APPROVED",
+  "approval_date": "2026-12-07",
+  "approval_authority": "Project Owner",
+  "approval_evidence": "Explicit instruction in the current ChatGPT conversation on 2026-12-07: “I approve A-05: permanently exclude MINK-SCI-010 from the current MINK corpus. Proceed with the approval workflow, preserving all other gates as pending.”",
+  "approved_scope": {
+    "dataset_id": "MINK-SCI-010",
+    "disposition": "PERMANENTLY_EXCLUDED_FROM_CURRENT_MINK_CORPUS",
+    "reason": "Unsupported biological sequence format for this corpus mission; the dataset contributes zero records and zero bytes to the promoted clean corpus.",
+    "corpus_records_added": 0,
+    "corpus_bytes_added": 0,
+    "scope_limit": "This decision applies only to MINK-SCI-010 in the current MINK corpus. It does not prohibit computational scientific research or future separately reviewed datasets."
+  },
+  "conditions": [],
+  "approvals_inferred": false,
+  "training_authorized": false,
+  "source_release": {
+    "repository": "infohub135908/mink_files_updated_repo",
+    "branch": "mission-c-dataset-inventory",
+    "commit": "1c5dd47",
+    "path": "mission_c_approval_tokenizer_finalization_20261206/CORRECTION_RELEASE_V2/",
+    "original_release_register_blob_sha": "f47bb617ff67de1fc76fe2d1cc0a124fb294e6eb",
+    "original_packet_blob_sha": "265d2dcf51e451f66e88aac6e1a7f5cdb40ab0fd"
+  },
+  "amendment_policy": "Append-only overlay. The original CORRECTION_RELEASE_V2 package and its SHA256 manifest are not modified."
+}
