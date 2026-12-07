@@ -1,0 +1,593 @@
+Ran create phase_ix dirs and run baseline pytest
+
+Started Phase IX inside `phase_ix/`. Created the isolated directory structure, recorded the `D:\code\mink` baseline Git state, and launched the historical 28-test Phase VIII pytest suite (`task-290`) to confirm the baseline before making any Phase IX additions. Waiting for completion.
+
+
+Created phase_ix_research_plan.md
+Created phase9a_diagnose_distractor.py
+Ran run Phase IX-A distractor diagnosis and ladder
+
+Phase VIII baseline re-verification passed (`28/28` in `56.56s`), and `phase_ix/reports/phase_ix_research_plan.md` is written. I have launched `phase9a_diagnose_distractor.py` (`task-298`) to reproduce the `distractor_heavy` failure, inspect internal Anchor attention mass, retrieval margin, key cosine similarity, and KRAM state ratios, and sweep distractor (`0..64`) and record (`1..8`) ladders. Waiting for completion.
+
+
+Analyzed task-298.log:L1-6
+Checked task Run Phase IX-A distractor diagnosis and ladder
+Analyzed task-298.log:L1-7
+Created praxis_v2.py
+Analyzed task-298.log:L1-9
+Created phase9b_long_distance.py
+Created phase9c_associative_reasoning.py
+Analyzed task-298.log:L8-10
+Created phase9a_test_fixes.py
+Created phase9d_language_modeling.py
+Analyzed task-298.log:L8-12
+Created phase9f_deep_audits.py
+Created phase9i_ablations_and_generalization.py
+Analyzed task-298.log:L10-13
+
+Diagnosed the Phase VIII `distractor_heavy` failure in `task-298` (`records=6, distractors=20, distance=20`):
+- Even extended to `2,100` steps, baseline `PRAXIS` stayed frozen at `2.08%–2.60%` (`GQA` climbed slowly to `9.9%–13.0%`).
+- Representation probes revealed the root cause: under 40 distractor tokens, Layer-0 `KRAM` swamped the residual stream (`kram0_delta_ratio = 10.6x–32.3x` vs `0.19x–0.56x` at 0–4 distractors), collapsing stored key cosine separation in Anchor-GQA Layer 1 (`key_abs_cos_sim = 0.79–0.83` vs `0.36–0.48`) and flattening target attention mass (`0.05–0.09` vs `0.98–0.998`).
+
+I have created the isolated Phase IX candidate refinements (`phase_ix/src/praxis_v2.py` with per-head KRAM output `RMSNorm`, bounded output gating, and residual scaling) along with the scripts for Phase IX-A fixes, IX-B, IX-C, IX-D/E, IX-F/G/H/J, and IX-I/M. Waiting for `task-298` to complete the baseline distractor and record ladders before running `phase9a_test_fixes.py`.
+
+Analyzed phase9a_distractor_diagnosis.csv:L1-43
+Ran test Phase IX-A distractor fixes · Exited with code 1
+
+Analyzed phase9a_test_fixes.py:L1-190
+Analyzed praxis_v2.py:L1-298
+Analyzing failure_log.md
+Analyzed phase9f_deep_audits.py:L1-269
+Analyzed phase9b_long_distance.py:L1-220
+Analyzed phase9c_associative_reasoning.py:L1-252
+Analyzed phase9d_language_modeling.py:L1-226
+Analyzed phase9i_ablations_and_generalization.py:L1-161
+Ran list phase_ix workspace files
+Ran list phase_ix directory contents
+Analyzed phase9a_distractor_diagnosis.csv:L1-43
+Analyzed phase_ix_research_plan.md:L1-22
+Analyzed retrieval_tasks.py:L1-114
+Analyzed praxis_blocks.py:L1-298
+Analyzed kram_ops.py:L1-206
+Analyzed failure_log.md:L1-51
+Created failure_log.md
+Created probe_9a.py
+Canceled probe Phase IX-A hypotheses on distractor_heavy
+Edited phase9f_deep_audits.py
+Ran list Phase VIII experiment results
+Analyzed token_budget_overtrain_curriculum.csv:L1-29
+Analyzed token_budget_repetition.csv:L1-9
+Analyzed token_budget_scaling.csv:L1-29
+Analyzed praxis_313m.json:L1-25
+Analyzed praxis_41m_pilot.json:L1-25
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Ran list Phase VIII reports and audits
+Analyzed profiling.py:L1-71
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Analyzed gqa_model.py:L1-118
+Analyzed 30b_training_analysis.md:L1-63
+Analyzed final_verdict.md:L1-34
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Created phase9kl_budget_curriculum.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Created phase9e_scale_and_313m.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Ran inspect D:\code\mink layout for IX-Q
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Analyzed output.txt:L40-160
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Analyzed amd_environment_spec.yaml:L1-28
+Analyzed amd_full_model_smoke_test.py:L1-49
+Analyzed AMD_VALIDATION_READINESS.md:L1-33
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Created praxis_amd_smoke_test.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Ran verify fail-closed AMD smoke test on CPU
+Created test_phase_ix_comprehensive.py
+Analyzed config.py:L1-109
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited phase9e_scale_and_313m.py
+Edited phase9e_scale_and_313m.py
+Edited praxis_amd_smoke_test.py
+Edited praxis_amd_smoke_test.py
+Edited test_phase_ix_comprehensive.py
+Edited test_phase_ix_comprehensive.py
+Ran test fail-closed AMD smoke script on CPU
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Ran run Phase IX comprehensive pytest suite
+Checked task Run Phase IX comprehensive pytest suite
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Checked task Run Phase IX comprehensive pytest suite
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited phase9a_test_fixes.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited test_phase_ix_comprehensive.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Analyzed README.md:L1-23
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Ran verify zero-warning Phase IX pytest suite
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Checked task Verify zero-warning Phase IX pytest suite
+Checked task Verify zero-warning Phase IX pytest suite
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Created csv_utils.py
+Checked task Verify zero-warning Phase IX pytest suite
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Analyzed test_inventory.md:L1-28
+Analyzed implementation_audit.md:L1-20
+Analyzed final_audit.md:L1-23
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited test_phase_ix_comprehensive.py
+Analyzed phase9a_test_fixes.py:L135-209
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Analyzed mathematical_design.md:L1-116
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Analyzed phase9a_diagnose_distractor.py:L1-226
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited phase9b_long_distance.py
+Edited phase9b_long_distance.py
+Edited phase9c_associative_reasoning.py
+Edited phase9c_associative_reasoning.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited phase9d_language_modeling.py
+Edited phase9d_language_modeling.py
+Edited phase9i_ablations_and_generalization.py
+Edited phase9i_ablations_and_generalization.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited phase9kl_budget_curriculum.py
+Edited phase9kl_budget_curriculum.py
+Edited phase9kl_budget_curriculum.py
+Edited phase9kl_budget_curriculum.py
+Edited phase9kl_budget_curriculum.py
+Analyzed phase9kl_budget_curriculum.py:L135-195
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Edited phase9kl_budget_curriculum.py
+Edited phase9kl_budget_curriculum.py
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Ran syntax-check all Phase IX Python files
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Checked task Probe Phase IX-A hypotheses on distractor_heavy
+Killed task Probe Phase IX-A hypotheses on distractor_heavy
+Edited praxis_v2.py
+Edited phase9a_test_fixes.py
+Edited phase9a_test_fixes.py
+Edited phase9i_ablations_and_generalization.py
+Edited phase9i_ablations_and_generalization.py
+Canceled compile-check all Phase IX Python files
+Checked task Compile-check all Phase IX Python files
+Checked task Compile-check all Phase IX Python files
+Checked task Compile-check all Phase IX Python files
+Killed task Compile-check all Phase IX Python files
+Edited phase9a_test_fixes.py
+Ran single-process compile check on phase_ix
+Canceled run Phase IX-A fix comparison benchmark
+Created test_inventory.md
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-A fix comparison benchmark
+Ran check available RAM and CPU headroom
+Checked task Check available RAM and CPU headroom
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Check available RAM and CPU headroom
+Created gen_v2_configs.py
+Ran generate PRAXIS-V2 macro configs and verify exact param counts
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-A fix comparison benchmark
+Edited phase9c_associative_reasoning.py
+Ran run Phase IX-C associative reasoning suite
+Ran compute macro 41M/313M analytical scaling CSV
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Checked task Compute macro 41M/313M analytical scaling CSV
+Analyzed architecture_audit.md:L1-25
+Analyzed amd_fla_environment.lock:L1-9
+Analyzed amd_smoke_test.py:L1-75
+
+
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Analyzed phase9a_fix_comparison.csv:L1-10
+Analyzed phase9c_associative_reasoning.csv:L1-15
+Checked task Run Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Killed task Run Phase IX-A fix comparison benchmark
+Analyzed phase9a_fix_comparison.csv:L1-10
+Edited phase9a_fix_comparison.csv
+Edited phase9a_test_fixes.py
+Edited phase9a_test_fixes.py
+Edited phase9a_test_fixes.py
+Edited phase9a_test_fixes.py
+Ran resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Analyzed phase9r_macro_313m_analytical.csv:L1-33
+Created amd_gpu_readiness_report.md
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Analyzed praxis_v2_313m.json:L1-28
+Checked task Resume Phase IX-A fix comparison benchmark
+Edited phase9b_long_distance.py
+Edited phase9b_long_distance.py
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Timed 1m 30s
+
+Phase IX-A fix validation (`phase9a_test_fixes.py`) and Phase IX-C associative reasoning benchmarks (`phase9c_associative_reasoning.py`) are currently running in the background while preserving `D:\code\mink` and frozen Phase VIII baselines untouched.
+
+Key findings observed so far:
+- On `distractor_heavy_20_20` (`records=6, distractors=20, distance=20`), moving `Anchor(KV)` to layer 0 (`Anchor(KV) -> Anchor(SharedKV) -> KRAM -> KRAM`) in [praxis_v2.py](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/src/praxis_v2.py) achieved **`1.0000`** across all 3 seeds (`0, 1, 2`), compared against **`0.0764`** mean for `GQA` (`0.0781, 0.0625, 0.0885`) and **`0.3455`** mean for Phase VIII `PRAXIS-V1` (`0.0260, 0.0104, 1.0000`).
+- Verified `PRAXIS-V2` macro configs in [praxis_v2_313m.json](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/configs/praxis_v2_313m.json) (`313,458,516` vs `313,467,904` GQA, `-0.003%`) and [praxis_v2_41m_pilot.json](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/configs/praxis_v2_41m_pilot.json) (`41,102,626` vs `41,103,872` GQA, `-0.003%`), plus `16/16` Phase IX checks passing in [test_phase_ix_comprehensive.py](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/tests/test_phase_ix_comprehensive.py).
+
+Waiting for the active IX-A and IX-C runs to deliver the next batch of results.
+
+Analyzed phase9a_fix_comparison.csv:L1-10
+Analyzed phase9c_associative_reasoning.csv:L1-18
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Timed 4m
+
+Phase IX-A (`task-608`) and Phase IX-C (`task-575`) are continuing in parallel on separate cores:
+- [phase9c_associative_reasoning.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9c_associative_reasoning.csv) currently has `17` completed rows covering `two_hop` (all 3 models/seeds) and `three_hop` (progressing through `praxis_v2`).
+- [phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv) has the 9 completed `distractor_heavy_20_20` rows (`gqa`, `praxis_v1`, `v2_anchor0`) and is actively running `v2_kram0_onorm_gate`, `v2_anchor0_interleaved`, `distractor_32/64`, `assoc_base`, `collision_base`, and `mink_tech_lm`.
+
+Waiting for the scheduled check in ~4 minutes.
+
+Analyzed phase9a_fix_comparison.csv:L1-14
+Analyzed phase9c_associative_reasoning.csv:L1-24
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Timed 5m
+
+Both Phase IX-A (`task-608`) and Phase IX-C (`task-575`) are continuing cleanly:
+- In [phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv) (`13` completed runs), `v2_kram0_onorm_gate` (`KRAM` at layer 0 with per-head `o_norm` and `out_gate`) still suffered early residual blowup on seeds 0–1 (`0.0521`, `0.0260`, `blk0_delta_ratio = 5.66 / 4.81`; `0.8490` on seed 2, mean `0.3090`), confirming that normalization+gating alone does not cure placing `KRAM` ahead of the first `Anchor(KV)` layer. Meanwhile, `v2_anchor0` achieved `1.0000` across all 3 seeds and `v2_anchor0_interleaved` scored `1.0000` on seed 0 (`blk0_delta_ratio = 0.9796`).
+- In [phase9c_associative_reasoning.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9c_associative_reasoning.csv) (`23` completed runs), 4-layer `gqa`, `praxis`, and `praxis_v2` all hit the multi-hop candidate-pool ceiling on `two_hop` (`~0.26–0.34`) and `three_hop` (`~0.45–0.48`) under 1-token terminal supervision; runs are now advancing through `distractor_two_hop`, `conditional`, `temporal_override`, and `variable_order`.
+
+Waiting for the 5-minute check.
+
+Analyzed phase9a_fix_comparison.csv:L1-19
+Analyzed phase9c_associative_reasoning.csv:L1-31
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Timed 6m
+
+Continuing Phase IX-A (`task-608`) and Phase IX-C (`task-575`):
+- **Completed 3-seed `distractor_heavy_20_20` comparison in [phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv):**
+  - `gqa`: `0.0781, 0.0625, 0.0885` (**mean `0.0764`**)
+  - `praxis_v1`: `0.0260, 0.0104, 1.0000` (**mean `0.3455`**, bimodal collapse on 2/3 seeds)
+  - `v2_kram0_onorm_gate`: `0.0521, 0.0260, 0.8490` (**mean `0.3090`**, still collapses on 2/3 seeds)
+  - **`v2_anchor0` (`Anchor-KV -> Anchor-SharedKV -> KRAM -> KRAM`)**: **`1.0000, 1.0000, 1.0000`** (**mean `1.0000`**)
+  - **`v2_anchor0_interleaved` (`Anchor-KV -> KRAM -> Anchor-SharedKV -> KRAM`)**: **`1.0000, 1.0000, 1.0000`** (**mean `1.0000`**)
+- Runs are now progressing through `distractor_32`/`distractor_64` (IX-A) and `conditional`/`temporal_override` ([phase9c_associative_reasoning.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9c_associative_reasoning.csv)). Checking back in 6 minutes or on completion.
+
+Analyzed phase9a_fix_comparison.csv:L1-26
+Analyzed phase9c_associative_reasoning.csv:L1-43
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-C associative reasoning suite
+Timed 6m
+
+Both Phase IX-A (`task-608`) and Phase IX-C (`task-575`) are continuing cleanly:
+- **New verified IX-A results (`distractor_32`, [phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv)):** `gqa` `0.1250 / 0.1354`, `praxis_v1` `0.4635 / 0.0156`, **`v2_anchor0` `1.0000 / 1.0000`**, **`v2_anchor0_interleaved` `1.0000 / 1.0000`**. Now advancing through `distractor_64`.
+- **New verified IX-C results ([phase9c_associative_reasoning.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9c_associative_reasoning.csv)):** On `conditional`, `gqa` scored `0.0712` mean and `praxis_v1` `0.0504` mean, while `praxis_v2` reached `0.2969` mean (`0.4271, 0.1510, 0.3125`); on `temporal_override`, both `gqa` and `praxis_v1` hit `1.0000` across all 3 seeds, with `praxis_v2` and `variable_order` finishing next.
+
+Waiting for Phase IX-C completion to launch the next benchmark suite.
+
+
+Checked task Resume Phase IX-A fix comparison benchmark
+Analyzed phase9a_fix_comparison.csv:L1-30
+Ran run Phase IX-B long-distance & streaming suite
+Analyzed phase9c_associative_reasoning.csv:L40-55
+Created associative_reasoning_report.md
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-B long-distance & streaming suite
+Timed 6m
+
+Phase IX-C (`task-575`) completed (`54` rows saved to [phase9c_associative_reasoning.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9c_associative_reasoning.csv)), and I wrote [associative_reasoning_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/associative_reasoning_report.md).
+
+Active runs:
+- **Phase IX-A (`task-608`, [phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv)):** `v2_anchor0` just hit **`1.0000`** on `distractor_64` seed 0 (`85.2s`, `mean_kram_delta_ratio = 0.4037`), compared against `0.0417/0.0469` for `v2_kram0_onorm_gate` and `0.1302/0.0521` for `gqa`; advancing through remaining `distractor_64`, `assoc_base`, `collision_base`, and `mink_tech_lm` runs.
+- **Phase IX-B (`task-669`, [phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv)):** All `12/12` chunked streaming parity checks (`equal_32`, `irregular`, `single_token_64`, `large_then_small`, `small_then_large`, `long_256`) passed (`max_abs_diff <= 1.91e-6`), and `long_copy` runs at `T=128..512` are underway.
+
+Checking back on completion or in 6 minutes.
+
+Analyzed phase9a_fix_comparison.csv:L1-38
+Analyzed phase9b_long_distance.csv:L1-23
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-B long-distance & streaming suite
+Timed 5m
+
+Both Phase IX-A (`task-608`) and Phase IX-B (`task-669`) have reached pivotal stress tests:
+- **Phase IX-A (`distractor_64`, [phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv)):** At `64` distractors (`seq_len=87`), `v2_anchor0` achieved `1.0000` on seed 0 (`blk0_delta_ratio=3.63`) and dropped to `0.0625` on seed 1 (`blk0_delta_ratio=14.00`), while `v2_anchor0_interleaved` scored `0.0260 / 0.9792`, `praxis_v1` `0.0417 / 1.0000`, `v2_kram0_onorm_gate` `0.0417 / 0.0469`, and `gqa` `0.1302 / 0.0521` — establishing that `v2_anchor0` solves `distractor_heavy_20_20` (`3/3 = 1.0000`) and `distractor_32` (`2/2 = 1.0000`), while `64` distractors still triggers bimodal seed-1 blowup at `d=32, lr=3e-3`. Runs are finishing `assoc_base`, `collision_base`, and `mink_tech_lm`.
+- **Phase IX-B (`long_copy`, [phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv)):** At `T=128`, `praxis_v1` (`0.9978` mean) and `praxis_v2` (`0.9950` mean) clearly beat `gqa` (`0.3517` mean). At `T=256`, `praxis_v1` collapsed on both seeds (`0.0259, 0.0171`), and `gqa` was bimodal (`0.0154, 0.9906`); `praxis_v2` at `T=256` and `T=512` is running now.
+
+Waiting for Phase IX-A completion.
+
+
+Analyzed phase9a_fix_comparison.csv:L1-46
+Analyzed phase9b_long_distance.csv:L1-26
+Checked task Resume Phase IX-A fix comparison benchmark
+Checked task Run Phase IX-B long-distance & streaming suite
+Timed 5m
+
+Phase IX-A (`task-608`) has reached the final `collision_base` and `mink_tech_lm` non-regression checks (~4–5 minutes left), while Phase IX-B (`task-669`) is executing `long_copy` at `T=512`.
+
+Notable new observations:
+- On `assoc_base` ([phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv)): `v2_anchor0` (`Anchor-KV -> Anchor-SharedKV -> KRAM -> KRAM`) achieved **`1.0000` / `1.0000`** across both seeds, ahead of `v2_anchor0_interleaved` (`1.0000` / `0.5208`), `praxis_v1` (`1.0000` / `0.0573`), and `gqa` (`0.0781` / `0.0990`).
+- On `long_copy` `T=256` ([phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv)): `praxis_v1` collapsed on both seeds (`0.0259` / `0.0171`), while `praxis_v2` achieved `0.9948` on seed 0 and `0.0718` on seed 1 (`gqa`: `0.0154` / `0.9906`).
+
+Waiting for `task-608` to finish.
+
+
+Checked task Run Phase IX-B long-distance & streaming suite
+Edited phase9i_ablations_and_generalization.py
+Edited phase9i_ablations_and_generalization.py
+Analyzed phase9i_ablations_and_generalization.py:L54-98
+Edited phase9i_ablations_and_generalization.py
+Edited phase9i_ablations_and_generalization.py
+Checked task Run Phase IX-B long-distance & streaming suite
+Ran run Phase IX-I ablations and IX-M OOD suite
+Created distractor_resistance_report.md
+Checked task Run Phase IX-B long-distance & streaming suite
+Analyzed phase9b_long_distance.csv:L1-29
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+Timed 6m
+
+Completed Phase IX-A documentation in [distractor_resistance_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/distractor_resistance_report.md) covering all `42` diagnostic runs and `57` controlled fix comparison runs (`v2_anchor0`: `1.0000` on `distractor_heavy_20_20` across 3 seeds and `1.0000` on `distractor_32`; `0.5313` mean on `distractor_64`).
+
+Now running:
+- **Phase IX-B (`task-669`, [phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv)):** Evaluating `praxis_v2` on `long_copy` `T=512` (where both `gqa` and `praxis_v1` failed near chance `~0.015–0.018` in 450 steps) before moving into `long_assoc` (`distance=16..256`).
+- **Phase IX-I & IX-M (`task-710`):** Running 11-variant hard ablations (`distractor_16`, `long_assoc_64`, `collision_base`, `mink_lm`) and OOD generalization tests.
+
+Checking back in 6 minutes or on completion.
+
+
+Analyzed phase9b_long_distance.csv:L1-36
+Analyzed phase9i_hard_ablations.csv:L1-9
+Checked task Run Phase IX-B long-distance & streaming suite
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+Timed 6m
+
+Major Phase IX-B long-distance finding observed in [phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv):
+- **Long Delayed Copy at `T=512` (`distance=256`, `450` steps):** Both `gqa` (`0.0146 / 0.0161`) and Phase VIII `praxis_v1` (`0.0179 / 0.0165`) collapsed to chance, whereas **`praxis_v2` achieved `0.9963` (seed 0) and `0.9959` (seed 1) (`0.9961` mean)**.
+- `task-669` is now running `long_assoc` across `distance=16, 64, 128, 256`, while `task-710` ([phase9i_hard_ablations.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9i_hard_ablations.csv)) progresses through the 11-ablation suite.
+
+Checking back in 6 minutes or on completion.
+
+
+Analyzed phase9b_long_distance.csv:L1-42
+Analyzed phase9i_hard_ablations.csv:L1-14
+Checked task Run Phase IX-B long-distance & streaming suite
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+Timed 6m
+
+Continuing Phase IX-B (`task-669`) and Phase IX-I (`task-710`):
+- In [phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv), under `batch=8, 900 steps` at `distance=64`, all three tiny `d=32` architectures (`gqa`, `praxis_v1`, `praxis_v2`) stalled near chance (`0.0312–0.0938`); `distance=128` and `distance=256` runs are finishing next.
+- In [phase9i_hard_ablations.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9i_hard_ablations.csv) (`distractor_16`), ablating `KeyCtx` (`no_key_ctx`) dropped accuracy from `1.0000` to `0.1597 / 0.2708`, and ablating `QK-RMSNorm` (`no_qk_norm`) collapsed it to `0.0278 / 0.0417`.
+
+Waiting for `task-669` completion / 6-minute check.
+
+
+
+Analyzed phase9b_long_distance.csv:L1-50
+Analyzed phase9i_hard_ablations.csv:L1-21
+Checked task Run Phase IX-B long-distance & streaming suite
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+
+
+Timed 7m
+
+Phase IX-B (`task-669`) is down to the final `distance=256` runs in [phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv) (`distance=128` also stayed near chance `0.0139–0.0278` across all three models under `batch=8, 900 steps` 1-token terminal supervision, contrasting with `praxis_v2`'s `0.9961` on `T=512` multi-token `long_copy`), while Phase IX-I (`task-710`) completed `chunk_4`/`chunk_32` on `distractor_16` and is advancing into `long_assoc_64`.
+
+Waiting for `task-669` to finish.
+
+
+Checked task Run Phase IX-B long-distance & streaming suite
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+Analyzed phase9b_long_distance.csv:L1-54
+Analyzed phase9i_hard_ablations.csv:L1-30
+Checked task Run Phase IX-B long-distance & streaming suite
+Ran run Phase IX-F KRAM WY parity and state dynamics audits · Exited with code 1
+Created run_wy_state.py
+Created long_distance_dependency_report.md
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+Ran run WY parity and KRAM state dynamics audits
+Checked task Run WY parity and KRAM state dynamics audits
+Edited phase9f_deep_audits.py
+Edited phase9f_deep_audits.py
+Edited phase9f_deep_audits.py
+Analyzed phase9f_kram_wy_equivalence.csv:L1-11
+Analyzed phase9f_kram_state_dynamics.csv:L1-19
+Analyzed phase9f_deep_audits.py:L165-195
+Created kram_deep_audit.md
+Edited phase9f_deep_audits.py
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+Created run_gh.py
+Ran run Phase IX-G/H KeyCtx rank and Anchor schedule audit
+Timed 6m
+
+Completed Phase IX-B and Phase IX-F documentation:
+- Wrote [long_distance_dependency_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/long_distance_dependency_report.md) covering all `54` runs in [phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv) (`12/12` streaming parity checks passed `<= 1.91e-6`; `praxis_v2 = 0.9961` at `T=512` copy vs `0.0154` GQA / `0.0172` V1; sparse 1-token `long_assoc` collapsed beyond `distance >= 64` at `batch=6..8`).
+- Wrote [kram_deep_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/kram_deep_audit.md) backed by `10/10` WY equivalence checks in [phase9f_kram_wy_equivalence.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9f_kram_wy_equivalence.csv) (`max_fwd_diff = 2.09e-6`, `max_grad_diff = 9.41e-5`) and bounded 256-step state norms in [phase9f_kram_state_dynamics.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9f_kram_state_dynamics.csv).
+
+Now running Phase IX-I/M (`task-710`) and Phase IX-G/H KeyCtx rank & Anchor schedule sweep (`task-781`), checking back in 6 minutes or on completion.
+
+
+
+Analyzed phase9i_hard_ablations.csv:L1-40
+Analyzed phase9gh_rank_and_anchor_audit.csv:L1-10
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+Checked task Run Phase IX-G/H KeyCtx rank and Anchor schedule audit
+Timed 4m 20s
+
+Phase IX-I (`task-710`) and Phase IX-G/H (`task-781`) are progressing cleanly:
+- **Hard ablations on `long_assoc_64` ([phase9i_hard_ablations.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9i_hard_ablations.csv)):** Removing `Anchor0` (`kram0_v1_schedule`: `0.0278 / 0.0278`), `KRAM` `o_norm` (`no_kram_onorm`: `0.0139 / 0.0556`), `KeyCtx` (`no_key_ctx`: `0.0139 / 0.0278`), `QK-RMSNorm` (`no_qk_norm`: `0.0208 / 0.0417`), `KRAM` (`no_kram_all_shared`: `0.0417 / 0.0347`), or `SharedKV` pairing (`no_shared_kv_1_anchor`: `0.0139 / 0.0417`) all caused complete collapse, whereas `no_kram_out_gate` achieved `1.0000 / 1.0000`.
+- **KeyCtx rank sweep ([phase9gh_rank_and_anchor_audit.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9gh_rank_and_anchor_audit.csv)):** LM `val_loss` improves monotonically from `rank_4` (`2.9662 / 3.0893`) -> `rank_8` (`2.9590 / 3.0662`) -> `rank_16` (`2.9585 / 3.0479`) -> `rank_24` (`2.9151 / 2.9601`, with `assoc_acc = 1.0000 / 1.0000`).
+
+Waiting for `task-781` (`sched_*` rows) to finish.
+
+
+
+Analyzed phase9gh_rank_and_anchor_audit.csv:L1-15
+Analyzed phase9i_hard_ablations.csv:L1-44
+Checked task Run Phase IX-G/H KeyCtx rank and Anchor schedule audit
+Checked task Run Phase IX-I ablations and IX-M OOD suite
+
+Analyzed phase9m_ood_generalization.csv:L1-21
+Analyzed phase9i_hard_ablations.csv:L40-89
+Analyzed phase9f_deep_audits.py:L1-276
+Ran check system memory availability
+Analyzed phase9e_scale_and_313m.py:L1-179
+Analyzed phase9d_language_modeling.py:L1-233
+Analyzed phase9kl_budget_curriculum.py:L1-207
+Ran check top RAM-consuming processes
+Edited phase9f_deep_audits.py
+Edited phase9f_deep_audits.py
+Edited phase9f_deep_audits.py
+Edited phase9e_scale_and_313m.py
+Edited phase9e_scale_and_313m.py
+Edited phase9e_scale_and_313m.py
+Ran run Phase IX-J bottleneck profiler · Exited with code 1
+
+Error: API error (attempt 1): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-831-2010)
+
+Error: API error (attempt 2): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-832-2010)
+
+Error: API error (attempt 3): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-833-2010)
+
+Analyzed praxis_v2.py:L1-160
+Analyzed praxis_v2.py:L161-298
+Edited phase9f_deep_audits.py
+Ran run Phase IX-J bottleneck profiler
+
+Running the solo Phase IX-J module bottleneck profiler (`d=128`, `T=256` and `T=1024`) in [phase9f_deep_audits.py](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/scripts/phase9f_deep_audits.py) to measure uncontended forward/backward latency across `Anchor-KV`, `Anchor-SharedKV`, `KRAM`, `LowRankKeyContext`, `SwiGLU`, `LM Head`, and the `GQA` control. Waiting for `task-840` to finish.
+
+Analyzed phase9j_module_bottlenecks.csv:L1-25
+Ran run 5M and T=4096 scaling checks
+
+Error: API error (attempt 1): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-848-2010)
+
+Error: API error (attempt 2): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-849-2010)
+
+Analyzed phase9gh_rank_and_anchor_audit.csv:L1-17
+Analyzed phase9i_hard_ablations.csv:L1-45
+Analyzed phase9e_5m_benchmark.csv:L1-4
+Analyzed phase9e_long_context_rss.csv:L1-13
+Ran run Phase IX-D MINK LM suite
+Analyzed kram_ops.py:L1-140
+Analyzed kram_deep_audit.md:L1-51
+Analyzed phase9a_fix_comparison.csv:L1-58
+Created lowrank_context_audit.md
+Created anchor_sharedkv_audit.md
+Analyzing phase9i_hard_ablations.py:L1-90
+Ran list Phase IX scripts
+Analyzed phase9i_ablations_and_generalization.py:L1-90
+Analyzed phase9i_ablations_and_generalization.py:L91-163
+Edited anchor_sharedkv_audit.md
+Created ablation_report.md
+Analyzed phase9r_macro_313m_analytical.csv:L1-33
+Analyzed praxis_v2_41m_pilot.json:L1-28
+Analyzed praxis_v2_313m.json:L1-28
+Analyzed test_phase_ix_comprehensive.py:L1-198
+Analyzed profiling.py:L1-71
+Created computational_efficiency_report.md
+Created 313m_30b_scaling_report.md
+
+Error: API error (attempt 1): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-886-2010)
+
+Completed the Phase IX-J bottleneck timing audit ([phase9j_module_bottlenecks.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9j_module_bottlenecks.csv)) and Phase IX-E/R 5M, `T=4096`, and analytical scaling runs ([phase9e_5m_benchmark.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9e_5m_benchmark.csv), [phase9e_long_context_rss.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9e_long_context_rss.csv), [phase9r_macro_313m_analytical.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9r_macro_313m_analytical.csv)). Also wrote the first batch of grounded reports while [phase9d_language_modeling.py](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/scripts/phase9d_language_modeling.py) (`task-859`) runs uncontended:
+
+- [lowrank_context_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/lowrank_context_audit.md)
+- [anchor_sharedkv_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/anchor_sharedkv_audit.md)
+- [ablation_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/ablation_report.md)
+- [computational_efficiency_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/computational_efficiency_report.md)
+- [313m_30b_scaling_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/313m_30b_scaling_report.md)
+
+Waiting for `task-859` to finish before launching the Phase IX-K/L token-budget and curriculum suite.
+
+Analyzed phase9d_corpus_provenance.json:L1-71
+Analyzed phase9d_lm_scaling.csv:L1-77
+Ran run Phase IX-K/L budget and curriculum suite
+Created language_model_scaling_report.md
+Created architecture_scaling_report.md
+Created generalization_report.md
+
+Error: API error (attempt 1): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-899-2010)
+
+Error: API error (attempt 2): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-900-2010)
+
+Ran list phase_ix workspace structure
+Ran list frozen Phase VIII results and reports
+Analyzed token_budget_scaling.csv:L1-29
+Analyzed token_budget_repetition.csv:L1-9
+Analyzed token_budget_overtrain_curriculum.csv:L1-29
+Analyzed benchmark_report.md:L1-45
+Created README.md
+
+Completed [phase9d_language_modeling.py](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/scripts/phase9d_language_modeling.py) (`task-859`, `76` rows across `180K`, `627K`, and `2.69M`) and wrote [language_model_scaling_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/language_model_scaling_report.md), [architecture_scaling_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/architecture_scaling_report.md), [generalization_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/generalization_report.md), and [README.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/README.md).
+
+Waiting for [phase9kl_budget_curriculum.py](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/scripts/phase9kl_budget_curriculum.py) (`task-894`) to finish so we can complete the budget/curriculum reports and run the full 44-test regression suite.
+
+Analyzed phase9k_budget_repetition.csv:L1-41
+Analyzed phase9l_curriculum_quality.csv:L1-17
+Ran run full 44-test regression suite
+
+Error: API error (attempt 1): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-920-2010)
+
+Error: API error (attempt 2): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-921-2010)
+
+Error: API error (attempt 3): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-922-2010)
+
+Created token_budget_scaling_report.md
+Created data_curriculum_report.md
+Analyzed test_inventory.md:L1-48
+Analyzed failure_log.md:L1-30
+Ran verify D:\code\mink baseline integrity
+Analyzed phase_ix_research_plan.md:L1-22
+Edited failure_log.md
+Created test_results.md
+Created regression_audit.md
+Created phase_ix_final_verdict.md
+Created final_audit.md
+Ran verify final integrity and param counts
+
+Running final verification of `meta`-device parameter counts across the Phase IX `PRAXIS-V2` configs, `D:\code\mink` repository cleanliness, and deliverable counts (`task-944`).
+
+Error: API error (attempt 1): transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server (Error ID: 8e4f87a6-6cf0-4265-8a8a-37af3a91db6d-950-2010)
+
+**MINK-PRAXIS Phase IX (Intelligence Preservation & Scaling Challenge)** is complete, verified at **`44 / 44` automated tests passing**, with `D:\code\mink` (`08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc`, `119` porcelain lines, `0` `__pycache__` dirs) and frozen Phase VIII artifacts completely untouched.
+
+---
+
+### Final Verdict: **Verdict B — Refined `PRAXIS-V2` Resolves Critical Failures While Leaving `41M/313M` Explicitly Gated on AMD MI300X**
+
+1. **Architecture Refinement (`PRAXIS-V2`, [praxis_v2.py](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/src/praxis_v2.py)):**
+   - Moved exact sparse attention to the front of the 4-layer macro-block: **`Anchor-KV -> Anchor-SharedKV -> KRAM -> KRAM`** (`res_scale_init=0.25`, per-head KRAM `o_norm`, `out_gate`).
+   - Verified `meta`-device parameter counts match `GQA+RoPE` within `-0.003%`:
+     - [`praxis_v2_tiny_cpu.json`](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/configs/praxis_v2_tiny_cpu.json): **`37,712`** params
+     - [`praxis_v2_41m_pilot.json`](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/configs/praxis_v2_41m_pilot.json): **`41,102,626`** params (vs `GQA` `41,103,872`)
+     - [`praxis_v2_313m.json`](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/configs/praxis_v2_313m.json): **`313,458,516`** params (vs `GQA` `313,467,904`)
+
+2. **Decisive Capability Breakthroughs vs Phase VIII & `GQA+RoPE`:**
+   - **`distractor_heavy_20_20` (3 seeds):** Solved at **`1.0000`** (`1.0, 1.0, 1.0`) vs `praxis_v1` (`0.3455`) and `gqa` (`0.0764`), plus **`1.0000`** on `distractor_32`, `assoc_base`, and `collision_base` ([phase9a_fix_comparison.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9a_fix_comparison.csv)).
+   - **`long_copy` at `T=512` (`dist=256`):** Solved at **`0.9961`** (`0.9963, 0.9959`) where `gqa` (`0.0154`) and `praxis_v1` (`0.0172`) collapsed ([phase9b_long_distance.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9b_long_distance.csv)).
+   - **OOD Associative Generalization (`phase9m`):** Trained only on `records=4, distractors=4, dist=8`, `PRAXIS-V2` generalized zero-shot to **4× distractors (`0.9844`)**, **1.5× concurrent records (`1.0000`)**, and **corrupted prefix noise (`0.9922`)** vs `GQA` (`0.0495 / 0.1016 / 0.1302`) ([phase9m_ood_generalization.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9m_ood_generalization.csv)).
+   - **MINK-Tokenized Multi-Domain LM (`byte_bpe_synthetic_v512`, `Go + JS + Py + CLI -> unseen Rust`):** Consistent superiority across `180K`, `627K`, `2.69M`, and `4.64M` scales (`~3×` fewer tokens/FLOPs than `GQA` for equal quality, reaching best unseen-Rust OOD loss **`3.7770`** vs `GQA` `4.1677` at `307.2K` tokens in [phase9k_budget_repetition.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9k_budget_repetition.csv)).
+   - **Empirical CPU Long-Context Crossover:** Overtakes `GQA` training throughput cleanly from **`T=2048` (`4,176.5` vs `3,717.2 tok/s`, `+12.4%`)** to **`T=4096` (`2,074.1` vs `1,454.4 tok/s`, `+42.6%`)** ([phase9e_long_context_rss.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9e_long_context_rss.csv)).
+
+3. **Honest Weaknesses, Tradeoffs & Boundaries:**
+   - **Dense-LM `V1 -> V2` Tradeoff:** `PRAXIS-V2` trails `PRAXIS-V1` by `+0.11 to +0.14` nats on short-context in-domain LM (`2.9088` vs `2.8004` at `180K`, `2.7898` vs `2.6461` at `627K/T=256`, while beating `V1` on unseen Rust at `180K/307K` and still beating `GQA` by `-0.57` to `-0.77` nats).
+   - **`out_gate` Gating Tradeoff (`IX-I`):** Omitting `kram_out_gate` (`no_kram_out_gate`) solves `long_assoc_64` at **`1.0000 / 1.0000`** (`v2_complete`: `1.0 / 0.0903`) while worsening `mink_lm` (`3.0216` vs `2.9395`).
+   - **Unresolved Reasoning Ceilings:** 4-layer cold `two_hop` (`33.9%`) and `three_hop` (`50.9%`), `distractor_64` seed-1 blowup (`0.0625`), `conditional` (`29.69%`, up `5.9×` vs `V1` `5.04%`), and OOD `dist=32` seed variance (`0.4687 / 0.9740`).
+   - **Short-Context & Vocab Latency (`IX-J`):** At `T <= 1024`, un-fused PyTorch KRAM chunk loops are slower per token than `GQA`, and at `d=128, V=48,000` the LM head alone (`389.5 ms`) exceeds the 4-layer body (`352.5 ms`) ([phase9j_module_bottlenecks.csv](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/results/phase9j_module_bottlenecks.csv)).
+   - **Hardware Boundary:** `41M` / `313M × 30B` MI300X training and Triton/HIP kernels remain unexecuted locally (`praxis_amd_smoke_test.py` fails closed with `BLOCKED:`).
+
+---
+
+### Verification & Complete Deliverable Index (`17` Reports, `5` Audits, `17` Data Files, `44/44` Tests)
+
+- **Workspace Guide:** [phase_ix/README.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/README.md)
+- **Executive Verdict & Plan:** [phase_ix_final_verdict.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/phase_ix_final_verdict.md), [phase_ix_research_plan.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/phase_ix_research_plan.md)
+- **Diagnostic & Scaling Reports:** [distractor_resistance_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/distractor_resistance_report.md), [long_distance_dependency_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/long_distance_dependency_report.md), [associative_reasoning_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/associative_reasoning_report.md), [language_model_scaling_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/language_model_scaling_report.md), [architecture_scaling_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/architecture_scaling_report.md), [generalization_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/generalization_report.md)
+- **Component & Efficiency Audits:** [kram_deep_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/kram_deep_audit.md), [lowrank_context_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/lowrank_context_audit.md), [anchor_sharedkv_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/anchor_sharedkv_audit.md), [ablation_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/ablation_report.md), [computational_efficiency_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/computational_efficiency_report.md), [token_budget_scaling_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/token_budget_scaling_report.md), [data_curriculum_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/data_curriculum_report.md), [amd_gpu_readiness_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/amd_gpu_readiness_report.md), [313m_30b_scaling_report.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/reports/313m_30b_scaling_report.md)
+- **Audits & Pytest Proof (`44/44 PASSED` in `80.74s`):** [final_phase9_pytest.log](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/experiments/logs/final_phase9_pytest.log), [test_inventory.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/audits/test_inventory.md), [test_results.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/audits/test_results.md), [failure_log.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/audits/failure_log.md), [regression_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/audits/regression_audit.md), [final_audit.md](file:///D:/mink_research/mink_prism_total_redesign_20261207/phase_ix/audits/final_audit.md)
