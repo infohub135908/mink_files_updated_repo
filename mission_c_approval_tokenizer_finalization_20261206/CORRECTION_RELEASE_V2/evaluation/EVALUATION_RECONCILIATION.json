@@ -1,0 +1,161 @@
+{
+  "schema": "mink_evaluation_reconciliation/1",
+  "generated_utc": "2026-12-07T11:50:54Z",
+  "v3_rows": 7257,
+  "v4_rows": 6903,
+  "intersection_rows": 6903,
+  "v3_only_rows": 354,
+  "v4_only_rows": 0,
+  "union_rows": 7257,
+  "v4_subset_of_v3": true,
+  "per_dataset": {
+    "MINK-AG-002": {
+      "v3": 449,
+      "v4": 177,
+      "union": 449
+    },
+    "MINK-AG-003": {
+      "v3": 55,
+      "v4": 35,
+      "union": 55
+    },
+    "MINK-AG-004": {
+      "v3": 6652,
+      "v4": 6652,
+      "union": 6652
+    },
+    "MINK-AG-005": {
+      "v3": 4,
+      "v4": 1,
+      "union": 4
+    },
+    "MINK-AG-011": {
+      "v3": 2,
+      "v4": 0,
+      "union": 2
+    },
+    "MINK-AG-013": {
+      "v3": 2,
+      "v4": 1,
+      "union": 2
+    },
+    "MINK-AG-014": {
+      "v3": 3,
+      "v4": 2,
+      "union": 3
+    },
+    "MINK-AG-019": {
+      "v3": 6,
+      "v4": 0,
+      "union": 6
+    },
+    "MINK-CODE-003": {
+      "v3": 19,
+      "v4": 5,
+      "union": 19
+    },
+    "MINK-CODE-006": {
+      "v3": 52,
+      "v4": 27,
+      "union": 52
+    },
+    "MINK-CODE-019": {
+      "v3": 4,
+      "v4": 1,
+      "union": 4
+    },
+    "MINK-GEN-003": {
+      "v3": 3,
+      "v4": 2,
+      "union": 3
+    },
+    "MINK-SEC-004": {
+      "v3": 6,
+      "v4": 0,
+      "union": 6
+    }
+  },
+  "source_manifests": {
+    "v3": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\evaluation\\CORPUS_CONTAMINATION_MANIFEST.csv",
+      "sha256": "510e4079bd10400e8e242ae80bb6b979acc1109182a55ae8336c57aeb0eb3b41",
+      "rows": 7257,
+      "detector_version": "mink-privacy-scan-3.0.0"
+    },
+    "v4": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\evaluation\\BENCHMARK_EXCLUSION_MANIFEST.csv",
+      "sha256": "c48a7f3436b021afa5066f61d8f5cdd11a9ca21f84eef949626d0101f8479e23",
+      "rows": 6903,
+      "detector_version": "mink-privacy-scan-4.0.0"
+    }
+  },
+  "reservation_union": {
+    "path": "CORRECTION_RELEASE_V2/evaluation/EVALUATION_RESERVATION_UNION.csv",
+    "sha256": "adaf99a08e8fa52c3fb5619d522638bb05859e54989394a984d4b1eb97906d59",
+    "rows": 7257,
+    "v3_only": 354,
+    "v4_only": 0,
+    "policy": "CONSERVATIVE_UNION_NO_AUTOMATIC_RELEASE"
+  },
+  "manifest_v2": {
+    "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\CORRECTION_RELEASE_V2\\evaluation\\MINK_EVALUATION_MANIFEST_V2.json",
+    "sha256": "e01b69984c90ae6978f3401f08699a7d8c53dddc9455d98589e7ea1ab316e3fb"
+  },
+  "suites": {
+    "EVAL-001": {
+      "status": "RESERVE_PENDING_HUMAN_APPROVAL",
+      "task_count": 32079,
+      "reservation_policy": "DATASET_LEVEL_UNTIL_SPLIT_BOUNDARY_ESTABLISHED",
+      "human_confirmation_required": true
+    },
+    "EVAL-002": {
+      "status": "RESERVE_PENDING_HUMAN_APPROVAL",
+      "task_count": 100,
+      "reservation_policy": "SPLIT_LEVEL",
+      "human_confirmation_required": true
+    },
+    "EVAL-003": {
+      "status": "TOKENIZER_EVAL_ONLY",
+      "task_count": null,
+      "reservation_policy": null,
+      "human_confirmation_required": false
+    },
+    "EVAL-004": {
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "task_count": 6652,
+      "reservation_policy": "RECORD_LEVEL_CONSERVATIVE_UNION",
+      "human_confirmation_required": true
+    },
+    "EVAL-005": {
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "task_count": 449,
+      "reservation_policy": "RECORD_LEVEL_CONSERVATIVE_UNION",
+      "human_confirmation_required": true
+    },
+    "EVAL-006": {
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "task_count": 55,
+      "reservation_policy": "RECORD_LEVEL_CONSERVATIVE_UNION",
+      "human_confirmation_required": true
+    },
+    "EVAL-007": {
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "task_count": 7257,
+      "reservation_policy": "RECORD_LEVEL_CONSERVATIVE_UNION",
+      "human_confirmation_required": true
+    }
+  },
+  "decontamination_status": {
+    "exact_sha256": "VERIFIED",
+    "record_hash_hold_list": "VERIFIED_UNION_7257",
+    "benchmark_marker_substring": "HEURISTIC_ONLY",
+    "normalized_text": "NOT_IMPLEMENTED",
+    "task_id_join": "NOT_IMPLEMENTED",
+    "reference_solution": "NOT_IMPLEMENTED",
+    "near_duplicate": "NOT_IMPLEMENTED",
+    "semantic": "NOT_IMPLEMENTED",
+    "complete_decontamination_certified": false
+  },
+  "status": "RECONCILED_PENDING_A07",
+  "elapsed_seconds": 0.3
+}

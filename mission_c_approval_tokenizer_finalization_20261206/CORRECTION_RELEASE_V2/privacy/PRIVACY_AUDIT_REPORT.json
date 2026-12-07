@@ -1,0 +1,438 @@
+{
+  "schema": "mink_privacy_audit/2",
+  "generated_utc": "2026-12-07T12:01:43Z",
+  "detector_version": "mink-privacy-scan-4.0.0",
+  "scan_status": "COMPLETE_FULL_CORPUS_CONTEXTUAL",
+  "policy_approval_status": "PENDING_A06",
+  "privacy_clearance_status": "BLOCKED",
+  "corpus": {
+    "datasets": 42,
+    "records_scanned": 6973883,
+    "utf8_bytes": 44592208994
+  },
+  "unique_records": {
+    "flagged": 615224,
+    "quarantined": 450781,
+    "retain_pending_justification": 164443,
+    "retained_no_privacy_class": 6358659,
+    "reconciliation": "450781 + 164443 = 615224; 615224 + 6358659 = 6973883",
+    "reconciles": true
+  },
+  "unique_dominant_class_records": {
+    "AMBIGUOUS": 15696,
+    "CONFIRMED_PAYMENT_DATA": 1610,
+    "CONFIRMED_SECRET": 12968,
+    "PROBABLE_PERSONAL": 420507,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 164443
+  },
+  "unique_dominant_class_total": 615224,
+  "per_rule_class_hits": {
+    "PROBABLE_PERSONAL": 423119,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 171736,
+    "AMBIGUOUS": 36643,
+    "FALSE_POSITIVE": 35990,
+    "SYNTHETIC_OR_EXAMPLE": 26813,
+    "CONFIRMED_SECRET": 13065,
+    "CONFIRMED_PAYMENT_DATA": 1626
+  },
+  "per_rule_class_hit_total": 708992,
+  "per_rule_record_hits": {
+    "EMAIL": 597188,
+    "IPV4": 74751,
+    "PASSWORD_ASSIGN": 15245,
+    "CARD": 9032,
+    "PHONE": 8876,
+    "SESSION_COOKIE": 1483,
+    "IPV6": 1374,
+    "SSN": 352,
+    "DB_URL": 229,
+    "AUTH_HEADER": 156,
+    "BEARER": 116,
+    "AWS_SECRET": 86,
+    "JWT": 53,
+    "STRIPE_KEY": 33,
+    "AWS_KEY": 15,
+    "GITHUB_TOKEN": 2,
+    "GOOGLE_OAUTH_SECRET": 1
+  },
+  "per_rule_record_hit_total": 708992,
+  "multi_rule_records": 53452,
+  "multi_class_records": "NOT_MEASURED_IN_V4_OUTPUT",
+  "match_limit": {
+    "v4_limit": 200,
+    "v4_truncated_silently": true,
+    "v4_measured": false,
+    "full_census": "SAMPLED_NOT_FULL_CENSUS",
+    "sample": {
+      "datasets": 42,
+      "records_measured": 910,
+      "max_matches_observed": 170,
+      "datasets_with_limit_reached_in_sample": []
+    },
+    "v4_1_correction": "classification continues to 10,000 matches; fields added"
+  },
+  "benchmark_terminology": {
+    "non_strong_records_with_benchmark_indicators": 113091,
+    "strong_evaluation_records": 6903,
+    "total_unique_records_with_any_benchmark_indicator": 119994,
+    "per_indicator_record_counts": "NOT_MEASURED_IN_V4_OUTPUT",
+    "actual_mention_counts": "NOT_MEASURED",
+    "note": "V4 counted non-strong records with benchmark indicators, not individual mentions. The v4.0 benchmark parts contain strong records only."
+  },
+  "quarantine_vs_redaction": {
+    "quarantined_records": 450781,
+    "pending_justification_records": 164443,
+    "redacted_training_artifacts_produced": false,
+    "redacted_output_sha256_populated_records": 0,
+    "statement": "Classification and quarantine actions are recorded; no verified redacted corpus exists."
+  },
+  "high_flag_rate_review": [
+    {
+      "dataset_id": "MINK-AG-002",
+      "records": 67075,
+      "flagged_records": 67075,
+      "flag_rate": 1.0,
+      "strong_eval_records": 177,
+      "top_rules_among_flagged": [
+        {
+          "rule": "EMAIL",
+          "records": 67074
+        },
+        {
+          "rule": "IPV4",
+          "records": 10942
+        },
+        {
+          "rule": "PASSWORD_ASSIGN",
+          "records": 2727
+        },
+        {
+          "rule": "CARD",
+          "records": 2322
+        },
+        {
+          "rule": "IPV6",
+          "records": 283
+        }
+      ],
+      "dominant_classes": {
+        "PROBABLE_PERSONAL": 31873,
+        "PUBLIC_ORGANIZATIONAL_CONTACT": 29453,
+        "CONFIRMED_SECRET": 2668,
+        "AMBIGUOUS": 2611,
+        "CONFIRMED_PAYMENT_DATA": 470
+      },
+      "action_counts": {
+        "QUARANTINE_RECORD": 37622,
+        "RETAIN_PENDING_JUSTIFICATION": 29453
+      },
+      "multi_rule_records": 15433,
+      "triage_note": "Aggregate metadata triage only. High detection density is consistent with source code, security documentation, or agent trajectories containing many emails/IPs; it is not proof of personal data. Conservative quarantine is retained pending privacy-owner review."
+    },
+    {
+      "dataset_id": "MINK-SEC-004",
+      "records": 433155,
+      "flagged_records": 416792,
+      "flag_rate": 0.9622,
+      "strong_eval_records": 0,
+      "top_rules_among_flagged": [
+        {
+          "rule": "EMAIL",
+          "records": 416600
+        },
+        {
+          "rule": "IPV4",
+          "records": 27082
+        },
+        {
+          "rule": "PASSWORD_ASSIGN",
+          "records": 10
+        },
+        {
+          "rule": "PHONE",
+          "records": 5
+        },
+        {
+          "rule": "IPV6",
+          "records": 5
+        }
+      ],
+      "dominant_classes": {
+        "PROBABLE_PERSONAL": 325453,
+        "PUBLIC_ORGANIZATIONAL_CONTACT": 89560,
+        "AMBIGUOUS": 1764,
+        "CONFIRMED_SECRET": 15
+      },
+      "action_counts": {
+        "QUARANTINE_RECORD": 327232,
+        "RETAIN_PENDING_JUSTIFICATION": 89560
+      },
+      "multi_rule_records": 26916,
+      "triage_note": "Aggregate metadata triage only. High detection density is consistent with source code, security documentation, or agent trajectories containing many emails/IPs; it is not proof of personal data. Conservative quarantine is retained pending privacy-owner review."
+    },
+    {
+      "dataset_id": "MINK-AG-004",
+      "records": 6653,
+      "flagged_records": 2612,
+      "flag_rate": 0.3926,
+      "strong_eval_records": 6652,
+      "top_rules_among_flagged": [
+        {
+          "rule": "IPV4",
+          "records": 2032
+        },
+        {
+          "rule": "SESSION_COOKIE",
+          "records": 474
+        },
+        {
+          "rule": "CARD",
+          "records": 345
+        },
+        {
+          "rule": "EMAIL",
+          "records": 103
+        },
+        {
+          "rule": "PASSWORD_ASSIGN",
+          "records": 46
+        }
+      ],
+      "dominant_classes": {
+        "AMBIGUOUS": 1752,
+        "CONFIRMED_SECRET": 548,
+        "CONFIRMED_PAYMENT_DATA": 199,
+        "PROBABLE_PERSONAL": 57,
+        "PUBLIC_ORGANIZATIONAL_CONTACT": 56
+      },
+      "action_counts": {
+        "QUARANTINE_RECORD": 2556,
+        "RETAIN_PENDING_JUSTIFICATION": 56
+      },
+      "multi_rule_records": 421,
+      "triage_note": "Aggregate metadata triage only. High detection density is consistent with source code, security documentation, or agent trajectories containing many emails/IPs; it is not proof of personal data. Conservative quarantine is retained pending privacy-owner review."
+    },
+    {
+      "dataset_id": "MINK-AG-013",
+      "records": 239,
+      "flagged_records": 88,
+      "flag_rate": 0.3682,
+      "strong_eval_records": 1,
+      "top_rules_among_flagged": [
+        {
+          "rule": "EMAIL",
+          "records": 84
+        },
+        {
+          "rule": "IPV4",
+          "records": 15
+        },
+        {
+          "rule": "CARD",
+          "records": 8
+        },
+        {
+          "rule": "PASSWORD_ASSIGN",
+          "records": 3
+        },
+        {
+          "rule": "IPV6",
+          "records": 3
+        }
+      ],
+      "dominant_classes": {
+        "PROBABLE_PERSONAL": 45,
+        "PUBLIC_ORGANIZATIONAL_CONTACT": 32,
+        "AMBIGUOUS": 5,
+        "CONFIRMED_SECRET": 3,
+        "CONFIRMED_PAYMENT_DATA": 3
+      },
+      "action_counts": {
+        "QUARANTINE_RECORD": 56,
+        "RETAIN_PENDING_JUSTIFICATION": 32
+      },
+      "multi_rule_records": 22,
+      "triage_note": "Aggregate metadata triage only. High detection density is consistent with source code, security documentation, or agent trajectories containing many emails/IPs; it is not proof of personal data. Conservative quarantine is retained pending privacy-owner review."
+    }
+  ],
+  "representative_sanitized_samples": [
+    {
+      "dataset_id": "MINK-AG-002",
+      "samples": [
+        {
+          "sha256": "d77ab00872c0929474c71ae989fe7cf4046706a7fccf19392e4ddb6953322191",
+          "rule_ids": "PASSWORD_ASSIGN",
+          "privacy_class": "CONFIRMED_SECRET",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "08a4d430055ae303bf77050ab66208be4fdd0695a9500d2236ec7ee35ec24459",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PUBLIC_ORGANIZATIONAL_CONTACT",
+          "action": "RETAIN_PENDING_JUSTIFICATION"
+        },
+        {
+          "sha256": "af40f562bc3a94a536732a296ce0013e6f110199ff9e85854d57938e5a5ad493",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PUBLIC_ORGANIZATIONAL_CONTACT",
+          "action": "RETAIN_PENDING_JUSTIFICATION"
+        },
+        {
+          "sha256": "761b1711fe6c99fead2c5542b84a1309c75b2d0bebb55bd02185dd5be6c8f491",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PROBABLE_PERSONAL",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "d6c8418c6cb7a71aa80c53d1cbc8a0a5cb326b3b98bcc5d73d8031bf9ac5f545",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PUBLIC_ORGANIZATIONAL_CONTACT",
+          "action": "RETAIN_PENDING_JUSTIFICATION"
+        }
+      ]
+    },
+    {
+      "dataset_id": "MINK-SEC-004",
+      "samples": [
+        {
+          "sha256": "743bf25696704520ba7594058a72c99543dbaae806dc41fe5b6a948aec0d389f",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PROBABLE_PERSONAL",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "e7a56c28c7db3e698b7c488ca986ddbf0678a1905e17394e5d1998adc27fafe7",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PROBABLE_PERSONAL",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "52a61b82f67c6bfa6751369de8b8e9be5dd443d1b433c41d430d0b20fb4156c2",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PROBABLE_PERSONAL",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "84a07921df5ee39d03c6bee3759fc7bf2ea66164bc29d465929062ce12230eb8",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PROBABLE_PERSONAL",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "c82d86761b74b9834801519f7733b2d0b6be6a4005a6424a007684e49dafd65c",
+          "rule_ids": "EMAIL",
+          "privacy_class": "PROBABLE_PERSONAL",
+          "action": "QUARANTINE_RECORD"
+        }
+      ]
+    },
+    {
+      "dataset_id": "MINK-AG-004",
+      "samples": [
+        {
+          "sha256": "47911e3163b7858f0c07db61ac170bd5b14eafa6b0d91b89e1f821ec6eba6b1c",
+          "rule_ids": "IPV4",
+          "privacy_class": "AMBIGUOUS",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "978d9d03bd64546cc01845b6efbb5b9557f60c57871807cd0a7f577ba078d296",
+          "rule_ids": "IPV4",
+          "privacy_class": "AMBIGUOUS",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "4a7a0fcd695bd29534394676244b1902cf6a60afcdc1b9e6fda077ea1dcadc16",
+          "rule_ids": "IPV4",
+          "privacy_class": "AMBIGUOUS",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "dc274127f9f6669e41cf862ad5ae81693fd986e2664daa888fe85f3013a755ed",
+          "rule_ids": "IPV4",
+          "privacy_class": "AMBIGUOUS",
+          "action": "QUARANTINE_RECORD"
+        },
+        {
+          "sha256": "4333e2570696a8426bc87beb86e7324dbd8ce32c9fa266688120e6fb1575334d",
+          "rule_ids": "IPV4",
+          "privacy_class": "AMBIGUOUS",
+          "action": "QUARANTINE_RECORD"
+        }
+      ]
+    }
+  ],
+  "regression": {
+    "fixtures": 23,
+    "passed": 23,
+    "failed": [],
+    "detector_version": "mink-privacy-scan-4.0.0"
+  },
+  "integrity_report": {
+    "schema": "mink_privacy_integrity_report/2",
+    "generated_utc": "2026-12-07T12:01:43Z",
+    "detector_version_scanned": "mink-privacy-scan-4.0.0",
+    "expected_datasets": 42,
+    "completed_datasets": 42,
+    "privacy_part_files": 42,
+    "benchmark_part_files": 42,
+    "detector_versions_in_output": {
+      "mink-privacy-scan-4.0.0": 615224
+    },
+    "privacy_rows": 615224,
+    "benchmark_rows": 6903,
+    "unique_flagged_hashes": 615224,
+    "duplicate_flagged_hashes": 0,
+    "state_reconciles_to_expected_totals": true,
+    "summary_reconciles_to_state": true,
+    "per_dataset_flagged_rows_match_state": true,
+    "actions_reconcile": true,
+    "benchmark_set_matches_v4_manifest": true,
+    "v4_subset_of_v3": true,
+    "abandoned_tmp_files": [],
+    "redaction_outputs_present": 0,
+    "corpus_integrity_audit": {
+      "status": "PASS",
+      "totals": {
+        "datasets_audited": 42,
+        "physical_lines": 6973883,
+        "parsed_records": 6973883,
+        "utf8_bytes": 44592208994,
+        "records_sha_verified": 6973883,
+        "flagged_hashes_expected": 615224,
+        "flagged_hashes_found": 615224,
+        "bench4_hashes_expected": 6903,
+        "bench4_hashes_found": 6903,
+        "bench3_hashes_expected": 7257,
+        "bench3_hashes_found": 7257,
+        "malformed_json": 0,
+        "missing_sha256": 0,
+        "sha256_mismatch": 0,
+        "duplicate_hashes_within": 0,
+        "failed_datasets": []
+      },
+      "note": "Independent stream of every clean record: record counts, UTF-8 bytes, recomputed SHA-256, flagged/benchmark hash membership. This is not a detector rerun."
+    },
+    "match_limit": {
+      "full_corpus_census": "SAMPLED_NOT_FULL_CENSUS",
+      "sample_totals": {
+        "datasets": 42,
+        "records_measured": 910,
+        "max_matches_observed": 170,
+        "datasets_with_limit_reached_in_sample": []
+      },
+      "datasets_with_limit_reached_in_sample": [],
+      "v4_measured_field": false,
+      "v4_1_measured_field": true,
+      "note": "Measured detector throughput is ~0.8-1.0 MB/s on long records; a full 44.6 GB regex census would require ~14 hours. The corrected v4.1 scanner adds match_limit_reached and checkpointing for a future full run."
+    },
+    "regression_tests": {
+      "fixtures": 23,
+      "passed": 23,
+      "failed": [],
+      "detector_version": "mink-privacy-scan-4.0.0"
+    },
+    "status": "RECONCILED_WITH_DOCUMENTED_LIMITATIONS"
+  },
+  "status": "SCAN_VALIDATED_WITH_DOCUMENTED_LIMITATIONS"
+}

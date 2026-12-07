@@ -1,0 +1,77 @@
+{
+  "schema": "mink_test_results/2",
+  "generated_utc": "2026-12-07T12:18:40Z",
+  "results": [
+    {
+      "id": "T-PRIV-V4",
+      "name": "23 privacy regression fixtures (v4.0)",
+      "status": "PASS",
+      "passed": 23,
+      "total": 23,
+      "evidence": "privacy/privacy_regression_results_v4.json"
+    },
+    {
+      "id": "T-PRIV-V41",
+      "name": "v4.1 detector/scanner integrity tests",
+      "status": "PASS",
+      "passed": 7,
+      "total": 7,
+      "evidence": "tests/test_privacy_integrity_v41.py"
+    },
+    {
+      "id": "T-INTEGRITY",
+      "name": "Full 42-dataset corpus integrity audit",
+      "status": "PASS",
+      "records": 6973883,
+      "utf8_bytes": 44592208994,
+      "sha_mismatches": 0,
+      "evidence": "privacy/corpus_integrity_audit.json"
+    },
+    {
+      "id": "T-MATCH-SAMPLE",
+      "name": "Bounded match-limit sample",
+      "status": "PASS",
+      "records_measured": 910,
+      "max_matches": 170,
+      "full_census": "NOT_RUN",
+      "evidence": "privacy/match_limit_sample.json"
+    },
+    {
+      "id": "T-FINALIZER",
+      "name": "Finalizer V2 invariants",
+      "status": "PASS",
+      "datasets": 42,
+      "eligible_records": 0,
+      "evidence": "finalizer/FINALIZER_RUN_REPORT_V2.json"
+    },
+    {
+      "id": "T-VALIDATOR",
+      "name": "Independent validator V2",
+      "status": "PASS",
+      "checks_passed": 31,
+      "checks_failed": 0,
+      "checks_not_run": 4,
+      "evidence": "finalizer/INDEPENDENT_VALIDATION_REPORT_V2.json"
+    },
+    {
+      "id": "T-TOKENIZER",
+      "name": "Production tokenizer training",
+      "status": "NOT_RUN",
+      "reason": "No approved eligible corpus; A-08 pending."
+    },
+    {
+      "id": "T-V41-FULL",
+      "name": "v4.1 full-corpus privacy scan",
+      "status": "NOT_RUN",
+      "reason": "v4.0 is historical full scan; v4.1 full run not executed."
+    },
+    {
+      "id": "T-EVAL-TASK",
+      "name": "Task-level evaluation carving",
+      "status": "NOT_RUN",
+      "reason": "Required split/task boundaries not approved."
+    }
+  ],
+  "verdict": "PASS_WITH_DOCUMENTED_NOT_RUN",
+  "training_authorized": false
+}

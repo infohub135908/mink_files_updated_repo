@@ -1,0 +1,133 @@
+{
+  "schema": "mink_release_integrity/1",
+  "release": "CORRECTION_RELEASE_V2",
+  "generated_utc": "2026-12-07T12:18:40Z",
+  "status": "COMPLETE_FAIL_CLOSED",
+  "release_disposition": "BLOCKED_PENDING_APPROVALS",
+  "training_authorized": false,
+  "approvals": {
+    "completed": 0,
+    "total": 10,
+    "status": "ALL_PENDING"
+  },
+  "release_manifest": {
+    "path": "CORRECTION_RELEASE_V2/SHA256_MANIFEST.txt",
+    "note": "Generated after this report; covers every release file except the manifest itself and the final independent-validator reports, which are self-referential verification artifacts."
+  },
+  "protected_assets": {
+    "mission_c_closeout_manifest": {
+      "path": "D:\\mink_research\\mission_c_final_closeout_20261206\\SHA256_MANIFEST.txt",
+      "sha256": "38ca7ae0ea7746695bdfbdb3664044127ed981d94831a1614b1686fdfa20b333",
+      "entries_verified": 51
+    },
+    "pre_correction_workspace_manifest": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\SHA256_MANIFEST.txt",
+      "sha256": "c865b97b30ce2281bed7925abdbe3667b9e45471c85256e5dafbb096f901a105",
+      "entries_verified": 165
+    },
+    "clean_promotion_verification": {
+      "path": "D:\\mink_mission_staging\\audit\\promotion_verification.json",
+      "sha256": "478604c35f03d2b6f3a5187d6521e308d31739d97ebb7e1cf4b562a030999a6e",
+      "files_verified": 42
+    },
+    "mission_baseline": {
+      "path": "D:\\mink_mission_staging\\audit\\mission_baseline.json",
+      "sha256": "31059a1a199de04b18a5dded8a21e3311a98d6fb94330dd6b94079aa28650583",
+      "raw_datasets": 42,
+      "raw_files": 8100,
+      "raw_bytes": 21801459256
+    },
+    "immutability_audit": {
+      "path": "D:\\mink_mission_staging\\audit\\immutability.json",
+      "sha256": "e8de09a52d5e60faf2784cf2b9353d56d9c5b68131845684dbc72aaab009afcb"
+    },
+    "privacy_scan_state": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\privacy\\privacy_scan4_state.json",
+      "sha256": "38f26320295e6548c0a429601660709e6da866459db53a78966052631f10af47"
+    },
+    "evaluation_v3_manifest": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\evaluation\\CORPUS_CONTAMINATION_MANIFEST.csv",
+      "sha256": "510e4079bd10400e8e242ae80bb6b979acc1109182a55ae8336c57aeb0eb3b41",
+      "rows": 7257
+    },
+    "evaluation_v4_manifest": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\evaluation\\BENCHMARK_EXCLUSION_MANIFEST.csv",
+      "sha256": "c48a7f3436b021afa5066f61d8f5cdd11a9ca21f84eef949626d0101f8479e23",
+      "rows": 6903
+    },
+    "mink_git": {
+      "path": "D:\\code\\mink",
+      "head": "08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc",
+      "working_tree_matches_pre_mission_baseline": true
+    }
+  },
+  "corpus": {
+    "promoted_records": 6973883,
+    "promoted_utf8_bytes": 44592208994,
+    "logical_filtered_records": 6973861,
+    "logical_filtered_utf8_bytes": 44591876066,
+    "sci021_record_exclusions_required": 22,
+    "sci021_exclusion_bytes": 332928,
+    "privacy_flagged_records": 615224,
+    "privacy_quarantine_records": 450781,
+    "privacy_retain_pending_records": 164443,
+    "strong_eval_reserved_union": 7257,
+    "strong_eval_v4": 6903,
+    "v3_only_historical": 354,
+    "training_eligible_records": 0,
+    "final_training_allowlist_rows": 0,
+    "mink_tokens": null,
+    "token_status": "NOT_MEASURED"
+  },
+  "validation": {
+    "validator_report": "CORRECTION_RELEASE_V2/finalizer/INDEPENDENT_VALIDATION_REPORT_V2.json",
+    "verdict": "PASS",
+    "checks": 35,
+    "passed": 31,
+    "failed": 0,
+    "not_run": 4,
+    "release_integrity_manifest_check": "RUN_AFTER_MANIFEST",
+    "finalizer_status": "BLOCKED_GATES_OPEN",
+    "finalizer_invariants_passed": true,
+    "finalizer_dataset_decisions": 42
+  },
+  "limitations": [
+    {
+      "id": "R08",
+      "status": "NOT_RUN",
+      "item": "v4.1 full-corpus match-limit census",
+      "detail": "Bounded 910-record sample only (max 170 matches, no 200-limit hit); full 44.6 GB regex census estimated ~14 hours."
+    },
+    {
+      "id": "R09",
+      "status": "NOT_RUN",
+      "item": "v4.1 full-corpus privacy scan",
+      "detail": "v4.1 has 7 passing integrity tests but the full corpus was scanned with v4.0 only."
+    },
+    {
+      "id": "R10",
+      "status": "NOT_RUN",
+      "item": "Redacted training corpus",
+      "detail": "No redacted corpus exists; quarantine actions are recorded, not applied."
+    },
+    {
+      "id": "E04",
+      "status": "NOT_RUN",
+      "item": "Task-level eval carving / complete decontamination",
+      "detail": "EVAL-001 task carving not performed; normalized-text, task-ID, reference-solution, near-duplicate, and semantic matching are not implemented."
+    },
+    {
+      "id": "A-01..A-10",
+      "status": "PENDING",
+      "item": "Human approvals",
+      "detail": "All ten approvals remain pending; no approval is inferred."
+    }
+  ],
+  "warnings": [
+    "The promoted SCI-021 clean file still contains all 234 rows; 22 excluded hashes must be removed before training.",
+    "Privacy scan completion is not privacy clearance.",
+    "A licence evidence file is not a licence approval.",
+    "The evaluation reservation union is not an authoritative benchmark.",
+    "No production tokenizer exists and token counts are NOT_MEASURED."
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema": "mink_tokenizer_experiment_plan/2",
+  "generated_utc": "2026-12-07T11:55:50Z",
+  "approval_gate": "A-08",
+  "status": "PLAN_READY_NOT_EXECUTED",
+  "prerequisites": [
+    "A-01..A-07 approved by the responsible humans",
+    "non-empty final eligible corpus with verified licence/privacy/benchmark clearance",
+    "frozen training/holdout split manifest with source and record hashes",
+    "no unapproved data used for training or holdout"
+  ],
+  "algorithms": [
+    "mink_byte_bpe",
+    "mink_byte_unigram"
+  ],
+  "vocab_sizes": [
+    8192,
+    16384,
+    24576,
+    32768,
+    48000
+  ],
+  "candidates": [
+    {
+      "candidate_id": "mink_byte_bpe_v8192",
+      "algorithm": "mink_byte_bpe",
+      "vocab_size": 8192,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_bpe_v16384",
+      "algorithm": "mink_byte_bpe",
+      "vocab_size": 16384,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_bpe_v24576",
+      "algorithm": "mink_byte_bpe",
+      "vocab_size": 24576,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_bpe_v32768",
+      "algorithm": "mink_byte_bpe",
+      "vocab_size": 32768,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_bpe_v48000",
+      "algorithm": "mink_byte_bpe",
+      "vocab_size": 48000,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_unigram_v8192",
+      "algorithm": "mink_byte_unigram",
+      "vocab_size": 8192,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_unigram_v16384",
+      "algorithm": "mink_byte_unigram",
+      "vocab_size": 16384,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_unigram_v24576",
+      "algorithm": "mink_byte_unigram",
+      "vocab_size": 24576,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_unigram_v32768",
+      "algorithm": "mink_byte_unigram",
+      "vocab_size": 32768,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    },
+    {
+      "candidate_id": "mink_byte_unigram_v48000",
+      "algorithm": "mink_byte_unigram",
+      "vocab_size": 48000,
+      "status": "NOT_RUN_ELIGIBLE_CORPUS_ABSENT",
+      "eligible_for_production": false
+    }
+  ],
+  "identical_experiment_data": {
+    "training_corpus": "SAME_APPROVED_CORPUS_FOR_EVERY_CANDIDATE",
+    "holdout_corpus": "SAME_APPROVED_HOLDOUT_FOR_EVERY_CANDIDATE",
+    "split_policy": "PROJECT_LEVEL_LEAVE_ONE_OUT_WITH_HASH_MANIFEST",
+    "record_level_overlap_forbidden": true,
+    "evaluation_reservation_union_excluded_from_training": true
+  },
+  "evaluation_dimensions": [
+    "bytes_per_token",
+    "tokens_per_byte",
+    "vocabulary_utilization",
+    "heldout_compression_gap",
+    "code_domain_coverage",
+    "terminal_and_os_command_coverage",
+    "cybersecurity_coverage",
+    "software_engineering_coverage",
+    "computational_science_coverage",
+    "mathematical_notation_coverage",
+    "technical_english_coverage",
+    "encoder_throughput_bytes_per_second",
+    "peak_memory",
+    "training_time",
+    "model_embedding_parameter_cost"
+  ],
+  "embedding_parameter_cost": [
+    {
+      "vocab_size": 8192,
+      "d_model_313m": 1024,
+      "tied_embedding_params_313m": 8388608,
+      "delta_vs_48000_313m": -40763392,
+      "d_model_41m": 512,
+      "tied_embedding_params_41m": 4194304
+    },
+    {
+      "vocab_size": 16384,
+      "d_model_313m": 1024,
+      "tied_embedding_params_313m": 16777216,
+      "delta_vs_48000_313m": -32374784,
+      "d_model_41m": 512,
+      "tied_embedding_params_41m": 8388608
+    },
+    {
+      "vocab_size": 24576,
+      "d_model_313m": 1024,
+      "tied_embedding_params_313m": 25165824,
+      "delta_vs_48000_313m": -23986176,
+      "d_model_41m": 512,
+      "tied_embedding_params_41m": 12582912
+    },
+    {
+      "vocab_size": 32768,
+      "d_model_313m": 1024,
+      "tied_embedding_params_313m": 33554432,
+      "delta_vs_48000_313m": -15597568,
+      "d_model_41m": 512,
+      "tied_embedding_params_41m": 16777216
+    },
+    {
+      "vocab_size": 48000,
+      "d_model_313m": 1024,
+      "tied_embedding_params_313m": 49152000,
+      "delta_vs_48000_313m": 0,
+      "d_model_41m": 512,
+      "tied_embedding_params_41m": 24576000
+    }
+  ],
+  "decision_policy": {
+    "must_not_preselect_48k": true,
+    "requires_tokenizer_lead_and_model_owner": true,
+    "production_tokenizer_must_match_model_vocab": true,
+    "no_external_tokenizer_artifacts": true,
+    "note": "48,000 is the current model configuration, not a justified tokenizer choice."
+  },
+  "reproducibility": {
+    "record_every_artifact_sha256": true,
+    "record_source_manifest_sha256": true,
+    "record_split_manifest_sha256": true,
+    "record_runtime_and_hardware": true
+  },
+  "prohibited_until_approval": [
+    "training any candidate on unapproved data",
+    "freezing or publishing a production vocabulary",
+    "claiming synthetic v512 results are production validation",
+    "using GPT-Nano or unrelated pretrained tokenizer artifacts"
+  ]
+}

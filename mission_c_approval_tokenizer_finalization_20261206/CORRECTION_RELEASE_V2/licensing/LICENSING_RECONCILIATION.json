@@ -1,0 +1,259 @@
+{
+  "schema": "mink_licensing_reconciliation/2",
+  "generated_utc": "2026-12-07T11:52:19Z",
+  "candidate_accounting": {
+    "rows": 130,
+    "unique_ids": 130,
+    "accepted": 0,
+    "excluded": 46,
+    "held": 84,
+    "arithmetic": "0 + 46 + 84 = 130",
+    "arithmetic_ok": true,
+    "status_counts": {
+      "ACCEPT_AFTER_FILTERING_PENDING_APPROVAL": 3,
+      "EXCLUDED": 26,
+      "INSUFFICIENT_LICENSE_EVIDENCE": 42,
+      "LEGAL_REVIEW_REQUIRED": 38,
+      "NOT_ACQUIRED": 20,
+      "UNSUPPORTED_FORMAT": 1
+    },
+    "group_counts": {
+      "EXCLUDED": 26,
+      "HELD_PENDING_APPROVAL": 83,
+      "HELD_UNSUPPORTED": 1,
+      "NOT_ACQUIRED": 20
+    }
+  },
+  "source_accounting": {
+    "acquired_datasets": 42,
+    "non_empty_datasets": 41,
+    "unsupported_datasets": 1,
+    "candidates_not_acquired": 88,
+    "prov_rows": 130,
+    "source_license_rows": 130,
+    "cross_ledger_ids_match": true
+  },
+  "evidence": {
+    "rows": 109,
+    "sources_with_evidence": 37,
+    "verified_size_and_hash": 109,
+    "failed": [],
+    "local_primary_sources": 37,
+    "no_local_license_file_acquired": [
+      {
+        "record_id": "MINK-CODE-003",
+        "dataset_name": "Common Pile: Stack v2 HTML Filtered",
+        "claimed_license": "Blue Oak Council Permissive Licenses (per-row metadata.license)",
+        "license_expression": "Permissive-BlueOak-Multi",
+        "evidence_status": "NO_LOCAL_LICENSE_FILE_FOUND",
+        "legal_status": "LEGAL_REVIEW_REQUIRED",
+        "required_action": "Obtain authorized human legal sign-off before training acceptance."
+      },
+      {
+        "record_id": "MINK-CODE-023",
+        "dataset_name": "IBM/Project_CodeNet Tooling Repo",
+        "claimed_license": "Apache License 2.0",
+        "license_expression": "Apache-2.0",
+        "evidence_status": "NO_LOCAL_LICENSE_FILE_FOUND",
+        "legal_status": "LEGAL_REVIEW_REQUIRED",
+        "required_action": "Obtain authorized human legal sign-off before training acceptance."
+      },
+      {
+        "record_id": "MINK-LOW-009",
+        "dataset_name": "Muni.cz Shell Commands Dataset",
+        "claimed_license": "CC BY 4.0",
+        "license_expression": "CC-BY-4.0",
+        "evidence_status": "NO_LOCAL_LICENSE_FILE_FOUND",
+        "legal_status": "LEGAL_REVIEW_REQUIRED",
+        "required_action": "Obtain authorized human legal sign-off before training acceptance."
+      },
+      {
+        "record_id": "MINK-SCI-025",
+        "dataset_name": "fastai/numerical-linear-algebra",
+        "claimed_license": "CC BY 4.0",
+        "license_expression": "CC-BY-4.0",
+        "evidence_status": "NO_LOCAL_LICENSE_FILE_FOUND",
+        "legal_status": "LEGAL_REVIEW_REQUIRED",
+        "required_action": "Obtain authorized human legal sign-off before training acceptance."
+      },
+      {
+        "record_id": "MINK-SEC-011",
+        "dataset_name": "AuditLogsBench (aanand300/auditlogsbench)",
+        "claimed_license": "MIT License",
+        "license_expression": "MIT",
+        "evidence_status": "NO_LOCAL_LICENSE_FILE_FOUND",
+        "legal_status": "LEGAL_REVIEW_REQUIRED",
+        "required_action": "Obtain authorized human legal sign-off before training acceptance."
+      }
+    ],
+    "zip_member_evidence": [
+      {
+        "record_id": "MINK-SCI-021",
+        "evidence_path": "D:\\mink_mission_staging\\raw\\MINK-SCI-021\\pdebench__PDEBench.zip::PDEBench-main/LICENSE.txt",
+        "evidence_kind": "ZIP_MEMBER",
+        "size_ok": true,
+        "recorded_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+        "recomputed_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+        "hash_match": true
+      }
+    ],
+    "note": "109 verified evidence files across 37 acquired sources are not 109 independently verified licences."
+  },
+  "filters": {
+    "expected_artifacts": 8,
+    "all_hashes_match_expected": true,
+    "all_byte_identical_to_mission_c": true,
+    "files": [
+      {
+        "source": "LOCAL-001",
+        "file": "LOCAL-001.filtered.clean.jsonl.gz",
+        "bytes": 153927,
+        "sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+        "expected_sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+        "mission_c_sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      },
+      {
+        "source": "LOCAL-001",
+        "file": "LOCAL-001.component_manifest.csv",
+        "bytes": 3197,
+        "sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+        "expected_sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+        "mission_c_sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      },
+      {
+        "source": "LOW-006",
+        "file": "LOW-006.filtered.clean.jsonl.gz",
+        "bytes": 4801944,
+        "sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+        "expected_sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+        "mission_c_sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      },
+      {
+        "source": "LOW-006",
+        "file": "LOW-006.per_row_license_manifest.csv",
+        "bytes": 959032,
+        "sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+        "expected_sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+        "mission_c_sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      },
+      {
+        "source": "SCI-021",
+        "file": "SCI-021.filtered.clean.jsonl.gz",
+        "bytes": 78328,
+        "sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+        "expected_sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+        "mission_c_sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      },
+      {
+        "source": "SCI-021",
+        "file": "SCI-021.component_manifest.csv",
+        "bytes": 60980,
+        "sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+        "expected_sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+        "mission_c_sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      },
+      {
+        "source": "SCI-021",
+        "file": "SCI-021_notice_pack/PDEBench-LICENSE.txt",
+        "bytes": 1207,
+        "sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+        "expected_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+        "mission_c_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      },
+      {
+        "source": "SCI-021",
+        "file": "SCI-021_notice_pack/ATTRIBUTION.md",
+        "bytes": 485,
+        "sha256": "d5e2dd0feafcd3d108f0f936778571161fad55fce8ca780ff211fb83591f0400",
+        "expected_sha256": "d5e2dd0feafcd3d108f0f936778571161fad55fce8ca780ff211fb83591f0400",
+        "mission_c_sha256": "d5e2dd0feafcd3d108f0f936778571161fad55fce8ca780ff211fb83591f0400",
+        "matches_expected": true,
+        "byte_identical_to_mission_c": true
+      }
+    ],
+    "leak_tests": {
+      "LOCAL-001": {
+        "excluded_gpl_components": 1,
+        "retained_components": 8,
+        "retained_records": 8,
+        "retained_record_hashes_match_manifest": false,
+        "excluded_component_hashes_present_in_output": [],
+        "gpl_component_markers_checked": 40,
+        "gpl_component_markers_present_in_output": 0,
+        "pass": true
+      },
+      "LOW-006": {
+        "raw_rows": 4632,
+        "retained_rows": 4517,
+        "excluded_license_rows": 55,
+        "quality_or_dedup_rows": 60,
+        "retained_record_hashes_match_manifest": true,
+        "excluded_record_hashes_present_in_output": [],
+        "pass": true
+      },
+      "SCI-021": {
+        "manifest_rows": 234,
+        "retained_rows": 212,
+        "excluded_rows": 22,
+        "retained_record_hashes_match_manifest": true,
+        "excluded_record_hashes_present_in_output": [],
+        "pass": true
+      }
+    },
+    "all_leak_tests_pass": true,
+    "retained_sizes": {
+      "MINK-LOCAL-001": {
+        "records": 8,
+        "utf8_bytes": 670471
+      },
+      "MINK-LOW-006": {
+        "records": 4517,
+        "utf8_bytes": 36116924
+      },
+      "MINK-SCI-021": {
+        "records": 212,
+        "utf8_bytes": 379911,
+        "repo_mit_default": 210,
+        "explicit_mit": 2
+      }
+    },
+    "expected_sizes": {
+      "MINK-LOCAL-001": {
+        "records": 8,
+        "utf8_bytes": 670471
+      },
+      "MINK-LOW-006": {
+        "records": 4517,
+        "utf8_bytes": 36116924
+      },
+      "MINK-SCI-021": {
+        "records": 212,
+        "utf8_bytes": 379911
+      }
+    },
+    "size_reconciliation_ok": true,
+    "sci_021_retained_composition": {
+      "repo_mit_default_records": 210,
+      "explicit_mit_records": 2,
+      "total": 212,
+      "legal_caveat": "Repository-level MIT is not proven to cover every retained file; legal review remains required."
+    }
+  },
+  "status": "RECONCILED_PENDING_A01_A05",
+  "approvals_inferred": false,
+  "elapsed_seconds": 0.4
+}

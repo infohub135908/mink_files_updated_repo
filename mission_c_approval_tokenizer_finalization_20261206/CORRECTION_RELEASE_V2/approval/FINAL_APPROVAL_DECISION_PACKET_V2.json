@@ -1,0 +1,359 @@
+{
+  "schema": "mink_approval_packet/2",
+  "generated_utc": "2026-12-07T12:00:42Z",
+  "mission": "MINK CORPUS APPROVAL AND TOKENIZER FINALIZATION \u2014 CORRECTION RELEASE V2",
+  "status": "ALL_APPROVALS_PENDING",
+  "approvals_completed": 0,
+  "approvals_total": 10,
+  "note": "This packet supersedes the provisional v1 packet for planning purposes. No approval is inferred. Every gate remains PENDING until an authorized human records an explicit decision, date, and authority.",
+  "evidence_artifacts": {
+    "licensing_reconciliation": {
+      "path": "CORRECTION_RELEASE_V2/licensing/LICENSING_RECONCILIATION.json",
+      "sha256": "d99eb9086f779d05ef84f88dfb5966ee357b0473720d4054190aaacccf7420e0",
+      "present": true
+    },
+    "privacy_audit": {
+      "path": "CORRECTION_RELEASE_V2/privacy/PRIVACY_AUDIT_REPORT.json",
+      "sha256": "df37b6e69d49eeae812e18dc17d3a84d195c5b64753d69534a026f16febeb808",
+      "present": true
+    },
+    "corpus_integrity_audit": {
+      "path": "CORRECTION_RELEASE_V2/privacy/corpus_integrity_audit.json",
+      "sha256": "dfa0451cf265ec7842f4d0db2acfb0a45730138a76bc6268faa595492f076239",
+      "present": true
+    },
+    "privacy_scan_state": {
+      "path": "privacy/privacy_scan4_state.json",
+      "sha256": "38f26320295e6548c0a429601660709e6da866459db53a78966052631f10af47"
+    },
+    "evaluation_manifest_v2": {
+      "path": "CORRECTION_RELEASE_V2/evaluation/MINK_EVALUATION_MANIFEST_V2.json",
+      "sha256": "e01b69984c90ae6978f3401f08699a7d8c53dddc9455d98589e7ea1ab316e3fb",
+      "present": true
+    },
+    "evaluation_union": {
+      "path": "CORRECTION_RELEASE_V2/evaluation/EVALUATION_RESERVATION_UNION.csv",
+      "sha256": "adaf99a08e8fa52c3fb5619d522638bb05859e54989394a984d4b1eb97906d59",
+      "present": true
+    },
+    "eligible_corpus_v2": {
+      "path": "CORRECTION_RELEASE_V2/eligible_corpus/FINAL_ELIGIBLE_CORPUS_MANIFEST_V2.json",
+      "sha256": "563b227ebe76304a3617548d6d4bf4a1204f342d3497d26e7dc6bf490e68380e",
+      "present": true
+    },
+    "tokenizer_contract": {
+      "path": "CORRECTION_RELEASE_V2/tokenizer/TOKENIZER_MODEL_CONTRACT_REPORT.json",
+      "sha256": "5f4fed3f34e14eee657c6f52d0ade8988948a7e5021beaf7b3ae6287c8e6d2cf",
+      "present": true
+    },
+    "tokenizer_plan": {
+      "path": "CORRECTION_RELEASE_V2/tokenizer/TOKENIZER_EXPERIMENT_PLAN.json",
+      "sha256": "530d34c646f3f342f4b7c86834beb9851c63accce3684c5d612358280d6fe1f6",
+      "present": true
+    }
+  },
+  "A-01": {
+    "id": "A-01",
+    "title": "Permissive-source policy for acquired sources",
+    "decision_type": "PROJECT_OWNER_WITH_LEGAL_COUNSEL",
+    "evidence": [
+      "130 candidates: 0 accepted, 46 excluded/not acquired, 84 held.",
+      "42 datasets acquired: 41 non-empty, 1 unsupported-format (MINK-SCI-010).",
+      "109 licence evidence rows across 37 acquired sources; all 109 size/hash verified.",
+      "5 acquired sources have no local licence file: MINK-CODE-003, MINK-CODE-023, MINK-LOW-009, MINK-SCI-025, MINK-SEC-011.",
+      "88 candidate rows remain REMOTE_CLAIM_ONLY_NOT_REVERIFIED; a remote claim is not a local grant.",
+      "37 acquired sources have primary local evidence hashed; 5 have none.",
+      "Licence statuses remain LEGAL_REVIEW_REQUIRED or ACCEPT_AFTER_FILTERING_PENDING_APPROVAL.",
+      "LICENSING_RECONCILIATION.json SHA-256: d99eb9086f779d05ef84f88dfb5966ee357b0473720d4054190aaacccf7420e0"
+    ],
+    "recommendation": "Approve a permissive-source policy only for sources whose file/dataset-level coverage is verified by counsel. Do not treat repository-level or remote dataset-card claims as grants. Hold GPL/copyleft, non-commercial, share-alike, and unclear sources. The five no-local-licence sources require separate counsel review and must not be auto-approved.",
+    "alternatives": [
+      "More restrictive: approve only CC0 / public-domain sources (excludes most of the corpus).",
+      "More permissive: accept remote claims without local evidence (rejected as unsafe)."
+    ],
+    "impact_if_approved": "38 non-filtered sources could proceed to privacy/benchmark gates; 0 records become training-eligible until all other gates close.",
+    "impact_if_rejected": "All 41 non-empty acquired sources remain blocked; corpus stays at 0 training-eligible records.",
+    "blocked_if_pending": "A-02, A-03, A-04, A-06, A-07, A-08, A-10",
+    "requires_external_review": true,
+    "project_owner_can_decide": true,
+    "legal_review_required": true,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-02": {
+    "id": "A-02",
+    "title": "LOCAL-001 GPL component filter",
+    "decision_type": "PROJECT_OWNER_WITH_LEGAL_COUNSEL",
+    "evidence": [
+      "8 permissive components retained: 8 records / 670,471 UTF-8 bytes.",
+      "1 GPL-2.0-only component (git/commit.c) excluded; it is not a retained corpus record.",
+      "Filtered file and component manifest are byte-identical to Mission C.",
+      "Leak test: 40 distinctive GPL source markers checked, 0 present in filtered output; excluded component present_in_promoted_clean=False.",
+      "Filter SHA-256: b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+      "Manifest SHA-256: 75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e"
+    ],
+    "recommendation": "Approve the component filter: exclude the GPL-2.0 component, retain the 8 permissive components, and preserve the filter manifest as evidence.",
+    "alternatives": [
+      "Reject the filter: exclude LOCAL-001 entirely (loses 8 records).",
+      "Include the GPL component: introduces copyleft obligations without counsel approval (not recommended)."
+    ],
+    "impact_if_approved": "LOCAL-001 contributes 8 records / 670,471 bytes to the logical eligible corpus.",
+    "impact_if_rejected": "LOCAL-001 contributes 0 records.",
+    "blocked_if_pending": "A-10",
+    "requires_external_review": true,
+    "project_owner_can_decide": true,
+    "legal_review_required": true,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-03": {
+    "id": "A-03",
+    "title": "LOW-006 per-row SPDX allowlist (MIT/Apache-2.0/BSD-3-Clause)",
+    "decision_type": "PROJECT_OWNER_WITH_LEGAL_COUNSEL",
+    "evidence": [
+      "Raw rows: 4,632 (MIT 4,249; Apache-2.0 208; BSD-3-Clause 120; GPL-3.0 55).",
+      "Retained: 4,517 rows / 36,116,924 UTF-8 bytes.",
+      "55 GPL-3.0 rows excluded; 60 allowed rows dropped by quality/dedup.",
+      "Filtered file and per-row manifest are byte-identical to Mission C.",
+      "Leak test: 0 excluded GPL row hashes present in filtered output.",
+      "Filter SHA-256: e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+      "Manifest SHA-256: 2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4"
+    ],
+    "recommendation": "Approve the per-row SPDX allowlist and the 55-row GPL exclusion. The filter is deterministic and leak-tested.",
+    "alternatives": [
+      "Expand the allowlist to GPL-3.0 (requires separate copyleft opinion).",
+      "Reject LOW-006 entirely (loses 4,517 rows)."
+    ],
+    "impact_if_approved": "LOW-006 contributes 4,517 records / 36,116,924 bytes to the logical eligible corpus.",
+    "impact_if_rejected": "LOW-006 contributes 0 records.",
+    "blocked_if_pending": "A-10",
+    "requires_external_review": true,
+    "project_owner_can_decide": true,
+    "legal_review_required": true,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-04": {
+    "id": "A-04",
+    "title": "SCI-021 mixed-licence filter + notice pack + record-level exclusion",
+    "decision_type": "PROJECT_OWNER_WITH_LEGAL_COUNSEL",
+    "evidence": [
+      "Filtered logical corpus: 212 records / 379,911 UTF-8 bytes retained.",
+      "22 rows excluded: 20 NEC non-commercial rows + 1 licence text + 1 unmapped; 332,928 UTF-8 bytes.",
+      "The promoted clean file still contains all 234 rows; it is NOT filtered in place.",
+      "Record-level exclusion hashes are listed in eligible_corpus/SCI_021_EXCLUDED_RECORD_HASHES.csv.",
+      "Filtered staging file and component manifest are byte-identical to Mission C.",
+      "Retained composition: 210 repository-MIT-default + 2 explicit-MIT records; repository-level MIT does not prove file-level coverage.",
+      "Notice pack preserved: PDEBench-LICENSE.txt and ATTRIBUTION.md.",
+      "Leak test: 0 excluded row hashes present in filtered output.",
+      "Filter SHA-256: 9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+      "Manifest SHA-256: 000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1"
+    ],
+    "recommendation": "Approve the SCI-021 filter and require record-level removal of the 22 excluded hashes from the promoted clean corpus before training. Confirm that repository MIT genuinely covers the 212 retained files. Preserve the notice pack.",
+    "alternatives": [
+      "Exclude SCI-021 entirely (loses 212 records / 379,911 bytes).",
+      "Accept non-commercial rows (introduces use restrictions; rejected).",
+      "Train on the promoted clean without record removal (rejected: would include 22 excluded rows)."
+    ],
+    "impact_if_approved": "SCI-021 contributes at most 212 records / 379,911 bytes after hash-level exclusion; 0 records are training-eligible until every other gate closes.",
+    "impact_if_rejected": "SCI-021 contributes 0 records.",
+    "blocked_if_pending": "A-10",
+    "requires_external_review": true,
+    "project_owner_can_decide": true,
+    "legal_review_required": true,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-05": {
+    "id": "A-05",
+    "title": "SCI-010 permanent exclusion (unsupported biological sequence)",
+    "decision_type": "PROJECT_OWNER",
+    "evidence": [
+      "MINK-SCI-010 is acquired but unsupported; it contributes 0 records / 0 bytes.",
+      "No FASTA parser or genomic tokenizer exists.",
+      "No SCI-010 record appears in the promoted clean corpus or privacy scan."
+    ],
+    "recommendation": "Approve permanent exclusion of SCI-010. Do not build a genomic parser for this mission.",
+    "alternatives": [
+      "Defer: keeps the one unsupported dataset in the held pool indefinitely."
+    ],
+    "impact_if_approved": "The unsupported-format hold is closed; corpus accounting stays at 42 acquired / 41 non-empty.",
+    "impact_if_rejected": "SCI-010 remains HELD_UNSUPPORTED and does not affect the corpus totals.",
+    "blocked_if_pending": "A-10",
+    "requires_external_review": false,
+    "project_owner_can_decide": true,
+    "legal_review_required": false,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-06": {
+    "id": "A-06",
+    "title": "Privacy policy + borderline categories + v4.1 match-limit census",
+    "decision_type": "PRIVACY_OWNER",
+    "evidence": [
+      "v4.0 full-corpus contextual scan complete: 42/42 datasets, 6,973,883 records, 44,592,208,994 UTF-8 bytes.",
+      "Unique flagged records: 615,224 = 450,781 QUARANTINE_RECORD + 164,443 RETAIN_PENDING_JUSTIFICATION.",
+      "Dominant classes: PROBABLE_PERSONAL 420,507; PUBLIC_ORGANIZATIONAL_CONTACT 164,443; AMBIGUOUS 15,696; CONFIRMED_SECRET 12,968; CONFIRMED_PAYMENT_DATA 1,610.",
+      "53,452 flagged records matched multiple rules; unique multi-class counts were NOT_MEASURED in v4 output.",
+      "23/23 v4 regression fixtures pass.",
+      "No redacted corpus exists; redacted_output_sha256 is empty for all privacy rows.",
+      "V4 stopped at 200 matches per record without recording truncation. The full match-limit census is NOT_RUN.",
+      "V4.1 removes silent truncation (10,000 hard cap) and adds match_count / match_limit_200_reached / classification_complete; v4.1 has 7 passing integrity tests but has NOT been run on the full corpus.",
+      "PRIVACY_AUDIT_REPORT.json SHA-256: df37b6e69d49eeae812e18dc17d3a84d195c5b64753d69534a026f16febeb808",
+      "Corpus integrity audit: 42/42 PASS, 0 SHA mismatches, all 615,224 flagged hashes found."
+    ],
+    "recommendation": "Approve the policy only after reviewing the documented limitations: quarantine CONFIRMED_SECRET, CONFIRMED_PAYMENT_DATA, PROBABLE_PERSONAL and AMBIGUOUS; retain PUBLIC_ORGANIZATIONAL_CONTACT only with justification; retain SYNTHETIC_OR_EXAMPLE and FALSE_POSITIVE. Require a v4.1 full-corpus rerun and a redaction/withdrawal decision before any privacy clearance. Scan completion alone is not clearance.",
+    "alternatives": [
+      "More restrictive: quarantine every flagged record (including organizational contacts).",
+      "More permissive: clear low-risk classes without review (rejected)."
+    ],
+    "impact_if_approved": "Unlocks privacy review of 615,224 flagged records; no training-eligible records until redaction/withdrawal and all other gates are approved.",
+    "impact_if_rejected": "Privacy gate stays blocked; 0 training-eligible records.",
+    "blocked_if_pending": "A-08, A-10",
+    "requires_external_review": true,
+    "project_owner_can_decide": true,
+    "legal_review_required": true,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-07": {
+    "id": "A-07",
+    "title": "Authoritative MINK evaluation manifest + decontamination policy",
+    "decision_type": "BENCHMARK_OWNER",
+    "evidence": [
+      "V3 strong-eval reservations: 7,257; V4 strong-eval detections: 6,903; V4 \u2286 V3.",
+      "V3-only historical reservations: 354; V4-only: 0; conservative union held: 7,257.",
+      "Union CSV contains hashes and rule IDs only; no prompts, answers, or reference solutions.",
+      "EVAL-001 (SWE-rebench-V2, AG-005): 32,079 parquet rows verified; task-level carving NOT PERFORMED.",
+      "EVAL-002 (NuminaMath-CoT test): 100 rows verified; split-level reservation only; exact overlap probe found 1 problem match in a 200,000-record window, not a full certification.",
+      "EVAL-003 is tokenizer-eval-only; EVAL-004/005/006 are record-level conservative reservations; EVAL-007 is a hash hold-list, not a task benchmark.",
+      "Implemented matching: exact SHA-256, record-hash hold-list, benchmark-marker substring (heuristic).",
+      "NOT implemented: normalized-text, task-ID join, reference-solution, near-duplicate, semantic matching.",
+      "MINK_EVALUATION_MANIFEST_V2.json SHA-256: e01b69984c90ae6978f3401f08699a7d8c53dddc9455d98589e7ea1ab316e3fb"
+    ],
+    "recommendation": "Confirm which suites are intended as held-out MINK evaluations and approve the exclusion scope for each (dataset / split / record). The 7,257-record union is a conservative reservation, not an authoritative benchmark. Approve additional decontamination methods before certifying complete decontamination.",
+    "alternatives": [
+      "Hold the entire 7,257-record union at record level (conservative; current default).",
+      "Release V3-only records (rejected: they are historical reservations)."
+    ],
+    "impact_if_approved": "Benchmark exclusion policy becomes authoritative for the named suites; 0 records become training-eligible until licence/privacy/tokenizer gates close.",
+    "impact_if_rejected": "All 7,257 reserved records remain held; benchmark gate stays blocked.",
+    "blocked_if_pending": "A-08, A-10",
+    "requires_external_review": false,
+    "project_owner_can_decide": true,
+    "legal_review_required": false,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-08": {
+    "id": "A-08",
+    "title": "Production tokenizer algorithm + vocabulary selection",
+    "decision_type": "TOKENIZER_LEAD_WITH_MODEL_OWNER",
+    "evidence": [
+      "Production tokenizer: NONE. Production vocabulary: NONE. MINK tokens: NOT_MEASURED.",
+      "Model vocabulary is 48,000; 313M params = 313,467,904 (actual match); 41M pilot = 41,103,872.",
+      "Tied embeddings; special IDs PAD=0, BOS=1, EOS=2, bytes 3..258.",
+      "34/34 contract checks and loss/gradient equivalence passed on a synthetic vocab-512 artifact only.",
+      "Byte-BPE historical B.3 sample: 403,607 bytes, 2.5020 bytes/token at 32k and 2.5281 at 48k; not a production measurement.",
+      "Byte-Unigram was not adequately tested on the same approved real corpus.",
+      "Experiment plan: byte-BPE and byte-Unigram at 8,192 / 16,384 / 24,576 / 32,768 / 48,000 on identical approved training and holdout data.",
+      "TOKENIZER_EXPERIMENT_PLAN.json SHA-256: 530d34c646f3f342f4b7c86834beb9851c63accce3684c5d612358280d6fe1f6"
+    ],
+    "recommendation": "Do not preselect 48,000. After A-01..A-07 produce a non-empty approved corpus, train both algorithms at all five vocabulary sizes on identical data, evaluate compression, utilization, held-out gap, domain coverage, throughput, memory, training time, and embedding-parameter cost, then select jointly with the model owner.",
+    "alternatives": [
+      "Preselect 48,000 (rejected: model configuration is not tokenizer evidence).",
+      "Use an external/pretrained tokenizer (prohibited for this mission)."
+    ],
+    "impact_if_approved": "Authorizes the tokenizer experiment, not a production tokenizer; token counts remain NOT_MEASURED until a frozen tokenizer exists.",
+    "impact_if_rejected": "No tokenizer experiment; model cannot be trained on MINK.",
+    "blocked_if_pending": "A-10",
+    "requires_external_review": false,
+    "project_owner_can_decide": false,
+    "legal_review_required": false,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-09": {
+    "id": "A-09",
+    "title": "Residual technical risks acceptance",
+    "decision_type": "TECHNICAL_OWNER",
+    "evidence": [
+      "Full match-limit regex census is NOT_RUN; sample results are bounded and not a census.",
+      "V4 full scan is historical evidence; v4.1 has NOT been run on the full corpus.",
+      "No redacted corpus artifact exists; quarantine actions are recorded but not applied to a training artifact.",
+      "Decontamination lacks normalized-text, task-ID, reference-solution, near-duplicate, and semantic matching.",
+      "SCI-021 promoted clean still contains 22 rows that must be excluded by hash.",
+      "5 acquired sources have no local licence file; 88 candidate rows are remote-claim-only.",
+      "20 candidates were not acquired; 84 candidates remain held; 0 accepted.",
+      "Token counts and production tokenizer remain NOT_MEASURED / NONE."
+    ],
+    "recommendation": "Do not accept residual risks as cleared. Record them as open risks and require the v4.1 full-corpus match-limit census, a redaction/withdrawal plan, complete decontamination scoping, SCI-021 record removal, and licence closure before A-10.",
+    "alternatives": [
+      "Accept risks with explicit waivers (requires named technical owner and documented rationale).",
+      "Reject: keep all gates closed (current default)."
+    ],
+    "impact_if_approved": "Residual risks become documented debt; they do not make any record training-eligible.",
+    "impact_if_rejected": "Risks remain blocking; 0 training-eligible records.",
+    "blocked_if_pending": "A-10",
+    "requires_external_review": false,
+    "project_owner_can_decide": true,
+    "legal_review_required": false,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  },
+  "A-10": {
+    "id": "A-10",
+    "title": "Final corpus acceptance",
+    "decision_type": "PROJECT_OWNER",
+    "evidence": [
+      "Final training allowlist is header-only: 0 datasets, 0 records, 0 bytes.",
+      "All ten approval gates: 0/10 approved.",
+      "Eligible corpus V2 status: BLOCKED_NO_ELIGIBLE_CORPUS.",
+      "Token counts: NOT_MEASURED; production tokenizer: NONE.",
+      "The corrected release is internally reconciled but not approved.",
+      "FINAL_ELIGIBLE_CORPUS_MANIFEST_V2.json SHA-256: 563b227ebe76304a3617548d6d4bf4a1204f342d3497d26e7dc6bf490e68380e"
+    ],
+    "recommendation": "Do NOT approve the final corpus until A-01..A-09 are explicitly resolved. A-10 authorizes an exact corpus hash manifest, not a prose description.",
+    "alternatives": [
+      "Approve a partial corpus (requires a new explicit allowlist and all upstream gates for those records)."
+    ],
+    "impact_if_approved": "Would authorize training on the exact approved allowlist; currently impossible because the allowlist is empty.",
+    "impact_if_rejected": "Training stays blocked; corpus remains a recovery artifact only.",
+    "blocked_if_pending": "None (terminal gate)",
+    "requires_external_review": false,
+    "project_owner_can_decide": true,
+    "legal_review_required": false,
+    "status": "PENDING",
+    "approval_evidence": "",
+    "approval_date": "",
+    "approval_authority": "",
+    "approvals_inferred": false
+  }
+}

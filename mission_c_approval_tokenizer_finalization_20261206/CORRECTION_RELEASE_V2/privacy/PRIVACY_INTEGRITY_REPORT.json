@@ -1,0 +1,66 @@
+{
+  "schema": "mink_privacy_integrity_report/2",
+  "generated_utc": "2026-12-07T12:01:43Z",
+  "detector_version_scanned": "mink-privacy-scan-4.0.0",
+  "expected_datasets": 42,
+  "completed_datasets": 42,
+  "privacy_part_files": 42,
+  "benchmark_part_files": 42,
+  "detector_versions_in_output": {
+    "mink-privacy-scan-4.0.0": 615224
+  },
+  "privacy_rows": 615224,
+  "benchmark_rows": 6903,
+  "unique_flagged_hashes": 615224,
+  "duplicate_flagged_hashes": 0,
+  "state_reconciles_to_expected_totals": true,
+  "summary_reconciles_to_state": true,
+  "per_dataset_flagged_rows_match_state": true,
+  "actions_reconcile": true,
+  "benchmark_set_matches_v4_manifest": true,
+  "v4_subset_of_v3": true,
+  "abandoned_tmp_files": [],
+  "redaction_outputs_present": 0,
+  "corpus_integrity_audit": {
+    "status": "PASS",
+    "totals": {
+      "datasets_audited": 42,
+      "physical_lines": 6973883,
+      "parsed_records": 6973883,
+      "utf8_bytes": 44592208994,
+      "records_sha_verified": 6973883,
+      "flagged_hashes_expected": 615224,
+      "flagged_hashes_found": 615224,
+      "bench4_hashes_expected": 6903,
+      "bench4_hashes_found": 6903,
+      "bench3_hashes_expected": 7257,
+      "bench3_hashes_found": 7257,
+      "malformed_json": 0,
+      "missing_sha256": 0,
+      "sha256_mismatch": 0,
+      "duplicate_hashes_within": 0,
+      "failed_datasets": []
+    },
+    "note": "Independent stream of every clean record: record counts, UTF-8 bytes, recomputed SHA-256, flagged/benchmark hash membership. This is not a detector rerun."
+  },
+  "match_limit": {
+    "full_corpus_census": "SAMPLED_NOT_FULL_CENSUS",
+    "sample_totals": {
+      "datasets": 42,
+      "records_measured": 910,
+      "max_matches_observed": 170,
+      "datasets_with_limit_reached_in_sample": []
+    },
+    "datasets_with_limit_reached_in_sample": [],
+    "v4_measured_field": false,
+    "v4_1_measured_field": true,
+    "note": "Measured detector throughput is ~0.8-1.0 MB/s on long records; a full 44.6 GB regex census would require ~14 hours. The corrected v4.1 scanner adds match_limit_reached and checkpointing for a future full run."
+  },
+  "regression_tests": {
+    "fixtures": 23,
+    "passed": 23,
+    "failed": [],
+    "detector_version": "mink-privacy-scan-4.0.0"
+  },
+  "status": "RECONCILED_WITH_DOCUMENTED_LIMITATIONS"
+}

@@ -1,0 +1,298 @@
+{
+  "schema": "mink_independent_validation/2",
+  "generated_utc": "2026-12-07T12:23:52Z",
+  "verdict": "PASS",
+  "release_disposition": "BLOCKED_PENDING_APPROVALS",
+  "training_authorized": false,
+  "checks_total": 35,
+  "checks_passed": 31,
+  "checks_failed": 0,
+  "checks_not_run": 4,
+  "required_not_run": 0,
+  "failures": [],
+  "limitations": [
+    {
+      "id": "R08",
+      "limitation": "v4.1 full-corpus match-limit census",
+      "details": "Bounded sample only; full 44.6 GB regex census estimated ~14 hours and is NOT_RUN."
+    },
+    {
+      "id": "R09",
+      "limitation": "v4.1 full-corpus privacy scan",
+      "details": "v4.1 has 7 passing integrity tests but has not been run on the full corpus; v4.0 remains historical evidence."
+    },
+    {
+      "id": "R10",
+      "limitation": "Redacted training corpus production",
+      "details": "No redacted corpus artifact exists; privacy actions are recorded but not applied."
+    },
+    {
+      "id": "E04",
+      "limitation": "Task-level evaluation carving and full decontamination",
+      "details": "EVAL-001 task carving NOT_PERFORMED; normalized-text/task-ID/reference-solution/near-duplicate/semantic matching NOT_IMPLEMENTED; complete decontamination not certified."
+    }
+  ],
+  "checks": [
+    {
+      "id": "P01",
+      "check": "Mission C closeout manifest unchanged",
+      "status": "PASS",
+      "required": true,
+      "details": "51/51 entries verified; bad=0 missing=0; problems=[]"
+    },
+    {
+      "id": "P02",
+      "check": "Pre-correction workspace manifest unchanged",
+      "status": "PASS",
+      "required": true,
+      "details": "165/165 entries verified; bad=0 missing=0; problems=[]"
+    },
+    {
+      "id": "P03",
+      "check": "42 promoted clean compressed files unchanged",
+      "status": "PASS",
+      "required": [],
+      "details": "42/42 compressed SHA-256 match promotion verification"
+    },
+    {
+      "id": "P04",
+      "check": "Raw corpus inventory unchanged",
+      "status": "PASS",
+      "required": true,
+      "details": "datasets=42/42 files=8100/8100 bytes=21801459256/21801459256"
+    },
+    {
+      "id": "P05",
+      "check": "MINK git HEAD and working-tree status match baseline",
+      "status": "PASS",
+      "required": true,
+      "details": "HEAD=08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc; status_lines=119 baseline_lines=119; added=0 removed=0"
+    },
+    {
+      "id": "L01",
+      "check": "Candidate accounting 130 = 0 accepted + 46 excluded + 84 held",
+      "status": "PASS",
+      "required": true,
+      "details": "rows=130 accepted=0 excluded=46 held=84"
+    },
+    {
+      "id": "L02",
+      "check": "109 licence evidence rows / 37 sources are size+SHA verified",
+      "status": "PASS",
+      "required": true,
+      "details": "rows=109 sources=37 zip_members=1 no_local=5 bad=[]"
+    },
+    {
+      "id": "L03",
+      "check": "8 mixed-licence filter artifacts match Mission C hashes",
+      "status": "PASS",
+      "required": true,
+      "details": "mismatches=[]"
+    },
+    {
+      "id": "L04",
+      "check": "LOCAL-001 filter leak test and exact retained size",
+      "status": "PASS",
+      "required": true,
+      "details": "records=8 components=8 included_components=8 excluded=1 markers=40 marker_hits=0 bytes=670471"
+    },
+    {
+      "id": "L05",
+      "check": "LOW-006 filter leak test and exact retained size",
+      "status": "PASS",
+      "required": true,
+      "details": "manifest=4632 retained=4517 gpl_excluded=55 bytes=36116924"
+    },
+    {
+      "id": "L06",
+      "check": "SCI-021 filter leak test, 212 retained, 22 excluded, exact size",
+      "status": "PASS",
+      "required": true,
+      "details": "manifest=234 retained=212 excluded=22 bytes=379911 composition={'REPO_MIT_DEFAULT': 210, 'MIT_EXPLICIT': 2}"
+    },
+    {
+      "id": "C01",
+      "check": "Full-corpus integrity audit is PASS with exact totals",
+      "status": "PASS",
+      "required": true,
+      "details": "{\"bench3_hashes_expected\": 7257, \"bench3_hashes_found\": 7257, \"bench4_hashes_expected\": 6903, \"bench4_hashes_found\": 6903, \"datasets_audited\": 42, \"duplicate_hashes_within\": 0, \"failed_datasets\": [], \"flagged_hashes_expected\": 615224, \"flagged_hashes_found\": 615224, \"malformed_json\": 0, \"missing_sha256\": 0, \"parsed_records\": 6973883, \"physical_lines\": 6973883, \"records_sha_verified\": 6973883, \"sha256_mismatch\": 0, \"utf8_bytes\": 44592208994}"
+    },
+    {
+      "id": "C02",
+      "check": "All 615,224 flagged and 6,903/7,257 benchmark hashes found in corpus",
+      "status": "PASS",
+      "required": true,
+      "details": "flagged 615224/615224; v4 6903/6903; v3 7257/7257"
+    },
+    {
+      "id": "C03",
+      "check": "Fresh 3-dataset re-audit matches the full integrity audit",
+      "status": "PASS",
+      "required": true,
+      "details": "mismatches=[]"
+    },
+    {
+      "id": "R01",
+      "check": "42 privacy parts reconcile to state and expected actions",
+      "status": "PASS",
+      "required": true,
+      "details": "rows=615224 unique=615224 dup=0 actions={'QUARANTINE_RECORD': 450781, 'RETAIN_PENDING_JUSTIFICATION': 164443} tmp=[]"
+    },
+    {
+      "id": "R02",
+      "check": "All privacy rows use detector 4.0.0",
+      "status": "PASS",
+      "required": true,
+      "details": "versions={'mink-privacy-scan-4.0.0': 615224}"
+    },
+    {
+      "id": "R03",
+      "check": "Benchmark parts equal the 6,903-record v4 manifest and are a V3 subset",
+      "status": "PASS",
+      "required": true,
+      "details": "bench=6903 v4=6903 v3=7257 v4_subset=True"
+    },
+    {
+      "id": "R04",
+      "check": "Per-rule class hits total 708,992 and are not unique-record counts",
+      "status": "PASS",
+      "required": true,
+      "details": "class_hit_total=708992 unique_flagged=615224 multi_rule_records=53452"
+    },
+    {
+      "id": "R05",
+      "check": "23/23 v4 privacy regression fixtures",
+      "status": "PASS",
+      "required": true,
+      "details": "passed=23/23"
+    },
+    {
+      "id": "R06",
+      "check": "7/7 v4.1 integrity tests pass",
+      "status": "PASS",
+      "required": true,
+      "details": "OK"
+    },
+    {
+      "id": "R07",
+      "check": "Bounded match-limit sample recorded; full census NOT_RUN",
+      "status": "PASS",
+      "required": true,
+      "details": "{\"datasets\": 42, \"datasets_with_limit_reached_in_sample\": [], \"max_matches_observed\": 170, \"records_measured\": 910}"
+    },
+    {
+      "id": "R08",
+      "check": "v4.1 full-corpus match-limit census",
+      "status": "NOT_RUN",
+      "required": false,
+      "details": "Bounded sample only; full 44.6 GB regex census estimated ~14 hours and is NOT_RUN."
+    },
+    {
+      "id": "R09",
+      "check": "v4.1 full-corpus privacy scan",
+      "status": "NOT_RUN",
+      "required": false,
+      "details": "v4.1 has 7 passing integrity tests but has not been run on the full corpus; v4.0 remains historical evidence."
+    },
+    {
+      "id": "R10",
+      "check": "Redacted training corpus production",
+      "status": "NOT_RUN",
+      "required": false,
+      "details": "No redacted corpus artifact exists; privacy actions are recorded but not applied."
+    },
+    {
+      "id": "E01",
+      "check": "Evaluation V3/V4/union set reconciliation",
+      "status": "PASS",
+      "required": true,
+      "details": "v3=7257 v4=6903 union=7257 presence={'V3_AND_V4': 6903, 'V3_ONLY': 354}"
+    },
+    {
+      "id": "E02",
+      "check": "Evaluation manifest V2 counts and suite scopes are internally consistent",
+      "status": "PASS",
+      "required": true,
+      "details": "suites={'EVAL-001': 32079, 'EVAL-002': 100, 'EVAL-003': None, 'EVAL-004': 6652, 'EVAL-005': 449, 'EVAL-006': 55, 'EVAL-007': 7257}"
+    },
+    {
+      "id": "E03",
+      "check": "All evaluation referenced files exist with matching size+SHA-256",
+      "status": "PASS",
+      "required": true,
+      "details": "files=28 mismatches=[]"
+    },
+    {
+      "id": "E04",
+      "check": "Task-level evaluation carving and full decontamination",
+      "status": "NOT_RUN",
+      "required": false,
+      "details": "EVAL-001 task carving NOT_PERFORMED; normalized-text/task-ID/reference-solution/near-duplicate/semantic matching NOT_IMPLEMENTED; complete decontamination not certified."
+    },
+    {
+      "id": "F01",
+      "check": "Eligible corpus V2: 42 datasets, reconciled totals, empty allowlist",
+      "status": "PASS",
+      "required": true,
+      "details": "rows=42 promoted=6973883 filtered=6973861 excluded=22 flagged=615224 strong=7257 allowlist_rows=0"
+    },
+    {
+      "id": "F02",
+      "check": "SCI-021 22-row exclusion: all present in promoted clean, none retained",
+      "status": "PASS",
+      "required": true,
+      "details": "excluded=22 in_promoted=22 in_filtered_retained=0 promoted=234"
+    },
+    {
+      "id": "F03",
+      "check": "Finalizer V2: blocked, 42 complete decisions, zero eligible records",
+      "status": "PASS",
+      "required": true,
+      "details": "decisions=42 status=BLOCKED_GATES_OPEN eligible=0"
+    },
+    {
+      "id": "A01",
+      "check": "All 10 approvals PENDING, register complete, no approval data",
+      "status": "PASS",
+      "required": true,
+      "details": "packet=0/10 register_rows=10"
+    },
+    {
+      "id": "T01",
+      "check": "Tokenizer contract: 48k model, params exact, production tokenizer absent",
+      "status": "PASS",
+      "required": true,
+      "details": "vocab=48000 params=313467904 prod=False"
+    },
+    {
+      "id": "T02",
+      "check": "Tokenizer plan ready-not-executed with 10 candidates",
+      "status": "PASS",
+      "required": true,
+      "details": "candidates=10 status=PLAN_READY_NOT_EXECUTED"
+    },
+    {
+      "id": "M01",
+      "check": "Release SHA-256 manifest covers every release file and verifies",
+      "status": "PASS",
+      "required": true,
+      "details": "53/53 verified; unlisted=[] extra=[] bad=0 missing=0"
+    }
+  ],
+  "protected_assets": {
+    "mission_c_closeout": "51/51 manifest entries verified",
+    "pre_correction_workspace": "165/165 manifest entries verified",
+    "promoted_clean": "42/42 compressed files match promotion verification",
+    "raw_inventory": "42 datasets / 8100 files / 21801459256 bytes",
+    "mink_git_head": "08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc",
+    "mink_git_status": "matches pre-mission baseline"
+  },
+  "notes": [
+    "Release integrity is validated separately from human approval.",
+    "All ten approvals remain PENDING; training is not authorized.",
+    "The final training allowlist is empty.",
+    "Token counts remain NOT_MEASURED.",
+    "Documented NOT_RUN items are limitations, not passes."
+  ],
+  "elapsed_seconds": 75.2
+}

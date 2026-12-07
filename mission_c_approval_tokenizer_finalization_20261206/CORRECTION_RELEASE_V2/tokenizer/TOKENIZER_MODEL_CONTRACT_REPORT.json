@@ -1,0 +1,85 @@
+{
+  "schema": "mink_tokenizer_model_contract/2",
+  "generated_utc": "2026-12-07T11:55:50Z",
+  "status": "TECHNICALLY_VERIFIED_TOKENIZER_ABSENT",
+  "model": {
+    "vocab_size": 48000,
+    "params_313m": 313467904,
+    "actual_params_313m": 313467904,
+    "params_match_313m": true,
+    "params_41m": 41103872,
+    "actual_params_41m": 41103872,
+    "params_match_41m": true,
+    "tied_embeddings": true,
+    "special_tokens": {
+      "PAD": 0,
+      "BOS": 1,
+      "EOS": 2,
+      "byte_range": [
+        3,
+        258
+      ]
+    },
+    "architecture_modified": false
+  },
+  "synthetic_validation": {
+    "artifact": "byte_bpe_synthetic_v512.json",
+    "artifact_sha256": "12ac4febc9c17ab04f0b24b06757fc594cb656641c145139c0c0376956d18fd0",
+    "vocab_size": 512,
+    "contract_checks_passed": 34,
+    "contract_checks_total": 34,
+    "loss_equivalence": true,
+    "gradient_equivalence": true,
+    "tied_embedding_preserved": true,
+    "scope": "SYNTHETIC_V512_INTEGRATION_TEST_ONLY"
+  },
+  "production_tokenizer": {
+    "exists": false,
+    "algorithm": null,
+    "vocab_size": null,
+    "sha256": null,
+    "vocab_matches_model": false,
+    "blocker": "No production tokenizer trained on an approved eligible corpus."
+  },
+  "historical_research": {
+    "results": [
+      {
+        "algorithm": "byte_bpe",
+        "vocab_size": 8192,
+        "corpus_bytes": 403607,
+        "bytes_per_token": 3.3592,
+        "tokens_per_byte": 0.14662,
+        "heldout_gap_pct": 1.03,
+        "status": "HISTORICAL_SAMPLE_RESULT_NOT_PRODUCTION"
+      },
+      {
+        "algorithm": "byte_bpe",
+        "vocab_size": 16384,
+        "corpus_bytes": 403607,
+        "bytes_per_token": 3.6362,
+        "tokens_per_byte": 0.13052,
+        "heldout_gap_pct": 0.87,
+        "status": "HISTORICAL_SAMPLE_RESULT_NOT_PRODUCTION"
+      }
+    ],
+    "scope": "HISTORICAL_B3_SAMPLE_NOT_CURRENT_PRODUCTION_MEASUREMENT",
+    "byte_unigram_status": "NOT_ADEQUATELY_TESTED_ON_THE_SAME_APPROVED_CORPUS",
+    "comparison_caveat": "Byte-Unigram synthetic throughput is not comparable to real-corpus BPE compression."
+  },
+  "candidate_framework": {
+    "path": "CORRECTION_RELEASE_V2/tokenizer/TOKENIZER_EXPERIMENT_PLAN.json",
+    "status": "PLAN_READY_NOT_EXECUTED",
+    "eligible_corpus_records": 0,
+    "eligible_corpus_bytes": 0
+  },
+  "token_accounting": {
+    "mink_tokens": null,
+    "status": "NOT_MEASURED",
+    "reason": "No final eligible corpus and no production tokenizer."
+  },
+  "approval_gate": "A-08",
+  "responsible": [
+    "TOKENIZER_LEAD",
+    "MODEL_OWNER"
+  ]
+}

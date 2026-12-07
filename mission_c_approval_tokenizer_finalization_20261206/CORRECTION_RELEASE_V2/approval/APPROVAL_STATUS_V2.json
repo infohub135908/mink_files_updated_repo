@@ -1,0 +1,23 @@
+{
+  "schema": "mink_approval_status/2",
+  "generated_utc": "2026-12-07T12:00:42Z",
+  "status": "ALL_APPROVALS_PENDING",
+  "approvals_completed": 0,
+  "approvals_total": 10,
+  "gates": {
+    "A-01": "PENDING",
+    "A-02": "PENDING",
+    "A-03": "PENDING",
+    "A-04": "PENDING",
+    "A-05": "PENDING",
+    "A-06": "PENDING",
+    "A-07": "PENDING",
+    "A-08": "PENDING",
+    "A-09": "PENDING",
+    "A-10": "PENDING"
+  },
+  "training_authorized": false,
+  "approvals_inferred": false,
+  "packet_sha256": "53bdb4564001b6948ef236b626ba57436369d0c9fc9fc0feebdcb7fb7b26d140",
+  "register_sha256": "63fb60dc170ae125a88c9482fe641d1e17beac6cb8b961dfff6e4c0cd9f28a3d"
+}

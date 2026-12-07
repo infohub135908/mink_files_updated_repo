@@ -1,0 +1,39 @@
+{
+  "schema": "mink_mission_verdict/2",
+  "generated_utc": "2026-12-07T12:18:40Z",
+  "mission": "MINK CORPUS APPROVAL, PRIVACY, EVALUATION AND FINALIZER CORRECTION",
+  "release": "CORRECTION_RELEASE_V2",
+  "verdict": "COMPLETE_FAIL_CLOSED",
+  "release_disposition": "BLOCKED_PENDING_APPROVALS",
+  "training_authorized": false,
+  "approvals_completed": 0,
+  "approvals_total": 10,
+  "training_eligible_records": 0,
+  "training_allowlist_rows": 0,
+  "mink_tokens": null,
+  "token_status": "NOT_MEASURED",
+  "production_tokenizer_exists": false,
+  "validator_verdict": "PASS",
+  "validator_checks": 35,
+  "not_run": [
+    "v4.1 full match-limit census",
+    "v4.1 full-corpus scan",
+    "redacted training corpus",
+    "task-level eval carving/full decontamination"
+  ],
+  "pending_approvals": [
+    "A-01",
+    "A-02",
+    "A-03",
+    "A-04",
+    "A-05",
+    "A-06",
+    "A-07",
+    "A-08",
+    "A-09",
+    "A-10"
+  ],
+  "approvals_status": "ALL_PENDING",
+  "immutable_assets_verified": true,
+  "push_performed": false
+}
