@@ -1,0 +1,401 @@
+{
+  "schema": "mink_evaluation_manifest/1",
+  "generated_utc": "2026-12-06T00:00:00Z",
+  "status": "PROVISIONAL_PENDING_HUMAN_APPROVAL",
+  "authoritative": false,
+  "canonical_manifest_exists": false,
+  "approval_id": "A-07",
+  "note": "No canonical MINK evaluation manifest exists. This provisional manifest reserves the strongest evidence-backed eval-shaped assets and the full strong-eval record hold-list. It is not authoritative until the project owner confirms intended held-out scope.",
+  "corpus": {
+    "datasets": 42,
+    "records": 6973883,
+    "strong_eval_records": 7257,
+    "benchmark_marker_records": 9719,
+    "strong_eval_by_dataset": {
+      "MINK-AG-002": 449,
+      "MINK-AG-003": 55,
+      "MINK-AG-004": 6652,
+      "MINK-AG-005": 4,
+      "MINK-AG-011": 2,
+      "MINK-AG-013": 2,
+      "MINK-AG-014": 3,
+      "MINK-AG-019": 6,
+      "MINK-CODE-003": 19,
+      "MINK-CODE-006": 52,
+      "MINK-CODE-019": 4,
+      "MINK-GEN-003": 3,
+      "MINK-SEC-004": 6
+    }
+  },
+  "suites": [
+    {
+      "evaluation_id": "EVAL-001",
+      "name": "SWE-rebench-V2 (AG-005) tasks",
+      "type": "SWE-bench-style held-out candidate",
+      "confidence": "CONFIRMED_EVAL_SHAPED",
+      "status": "RESERVE_PENDING_HUMAN_APPROVAL",
+      "source_dataset": "MINK-AG-005",
+      "task_count": 32079,
+      "fields": [
+        "instance_id",
+        "gold_patch",
+        "FAIL_TO_PASS",
+        "PASS_TO_PASS",
+        "docker/pytest spec"
+      ],
+      "files": [
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-005\\nebius__SWE-rebench-V2\\data\\train-00000-of-00001.parquet",
+          "bytes": 428839266,
+          "sha256": "0e0bf9355f892ad74ae98d4e1c404f39fd6654a8e351ee3e6ab162e4a64cd3ad",
+          "hash_note": null
+        }
+      ],
+      "intended_use": "Reserve as canonical held-out SWE task suite; exclude from tokenizer and LM training.",
+      "expected_exclusion_scope": "DATASET_LEVEL",
+      "authorization": "HUMAN_REQUIRED (A-07)",
+      "confidence_note": "Eval-shaped SWE task file, but shipped inside the training parquet; requires carving.",
+      "required_human_confirmation": true
+    },
+    {
+      "evaluation_id": "EVAL-002",
+      "name": "NuminaMath-CoT official test split",
+      "type": "True upstream held-out split (math reasoning)",
+      "confidence": "CONFIRMED_HELD_OUT_SPLIT",
+      "status": "RESERVE_PENDING_HUMAN_APPROVAL",
+      "source_dataset": "MINK-SCI-014",
+      "task_count": 100,
+      "fields": [
+        "source",
+        "problem",
+        "solution",
+        "messages"
+      ],
+      "files": [
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-SCI-014\\project-numina__NuminaMath-CoT\\data\\test-00000-of-00001.parquet",
+          "bytes": 165933,
+          "sha256": "62f94a9529fadf5fa08711ac932205eb4ee9fe57320052c8bb6a61ba0759d731",
+          "hash_note": null
+        }
+      ],
+      "intended_use": "Reserve as held-out math evaluation; exclude matching records from training.",
+      "expected_exclusion_scope": "SPLIT_LEVEL",
+      "authorization": "HUMAN_REQUIRED (A-07)",
+      "confidence_note": "README declares train/test split; test parquet present.",
+      "required_human_confirmation": true
+    },
+    {
+      "evaluation_id": "EVAL-003",
+      "name": "Tokenizer B.3 held-out / leave-one-project-out split",
+      "type": "Tokenizer-quality held-out split (NOT language-model eval)",
+      "confidence": "CONFIRMED_TOKENIZER_HOLDOUT",
+      "status": "SEPARATE_TOKENIZER_EVAL_ONLY",
+      "source_dataset": "MINK-LOCAL-001 (9 licensed files)",
+      "task_count": null,
+      "fields": [
+        "historical_file_level",
+        "leave_one_project_out"
+      ],
+      "files": [
+        {
+          "path": "D:\\code\\mink\\tokenizer\\reports\\mission_b_finalization\\b3_split_manifest.csv",
+          "bytes": 4331,
+          "sha256": "779a83650976c87aed3233b60d8f5dc9890340c2d3e3a5671c14c7232437de97",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\code\\mink\\tokenizer\\reports\\mission_b_finalization\\b3_clean_corpus_manifest.csv",
+          "bytes": 1081,
+          "sha256": "d189f692a29cae367463342b9db95e98009beaad1e66c6a962b72360cad88d50",
+          "hash_note": null
+        }
+      ],
+      "intended_use": "Tokenizer compression/quality evaluation only; do not treat as LM benchmark.",
+      "expected_exclusion_scope": "TOKENIZER_EVAL_ONLY",
+      "authorization": "INTERNAL",
+      "confidence_note": "Confirmed split metadata; explicitly tokenizer-scoped.",
+      "required_human_confirmation": false
+    },
+    {
+      "evaluation_id": "EVAL-004",
+      "name": "Longtail-SWE trajectories (AG-004) eval-shaped records",
+      "type": "Agent-trajectory eval candidate",
+      "confidence": "PROBABLE",
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "source_dataset": "MINK-AG-004",
+      "task_count": 6652,
+      "fields": [
+        "instance_id",
+        "patch",
+        "test_patch",
+        "fail_to_pass",
+        "pass_to_pass"
+      ],
+      "files": [
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__claude-opus-5.5-high.parquet",
+          "bytes": 36213846,
+          "sha256": "45b9323ae1b33c7301e60a266594202e6f6684de4386c9d50356783b113bea91",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__deepseek-v4-flash-max.parquet",
+          "bytes": 95517954,
+          "sha256": "25f291389a4afb3c65ed4a6a3f06c6dcac19c177891a085e51630331e027a703",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__deepseek-v4.1-flash-max.parquet",
+          "bytes": 128638805,
+          "sha256": "bfdee0faa1bd3d5d91010d8e229c595c0519bc2210d0294a034b0610f9efefa0",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__glm-5.3-flash-max.parquet",
+          "bytes": 104093005,
+          "sha256": "e4561cb6fba17cfb90d8c7da76c50334c541557c098aa4e0ec0a25058a3d1c0b",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__gpt-5.6-luna-xhigh.parquet",
+          "bytes": 94695456,
+          "sha256": "144ac5b635135d0df37eae6edf2d40148e58f8832d8d59b492a865a98dd99093",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__gpt-5.6-sol-high.parquet",
+          "bytes": 56147793,
+          "sha256": "af2e3bcaf8625d131d467cb4a55164fd63f561d7ee6125db6217cfe603511b57",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__gpt-6.1-sol-high.parquet",
+          "bytes": 49548306,
+          "sha256": "52441cc627aa6688150be052044549b0fe6b2e1215f676a254602919f4bc2fff",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__kimi-k3-max.parquet",
+          "bytes": 72324912,
+          "sha256": "3a8e0fd992f008009f278f6763f2457e574423222b46671dda1f355ae43d6687",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__kimi-k3.1-pro-max.parquet",
+          "bytes": 73139661,
+          "sha256": "0b72fb476aeba3e2c8e890d93172f33cdd60da34d09ffe0e023d2c08d7e07dfd",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__qwen3.6-27b-thinking.parquet",
+          "bytes": 42542761,
+          "sha256": "c412e932656b0eb9b6b0df19eda21e489004cd51b02b1019c024796645f16df8",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-004\\nebius__Longtail-SWE-trajectories\\data\\swelike__qwen3.8-27b-xhigh.parquet",
+          "bytes": 84747991,
+          "sha256": "3605de55ec2518cdf8400f328e81bb3d6e24726205df95ffe4594288ea760fa6",
+          "hash_note": null
+        }
+      ],
+      "intended_use": "Hold strong-eval records; decide whether the dataset is eval or training.",
+      "expected_exclusion_scope": "RECORD_LEVEL (STRONG_EVAL_RECORD)",
+      "authorization": "HUMAN_REQUIRED (A-07)",
+      "confidence_note": "6,652 strong markers; SWE-bench smoke residue reported upstream.",
+      "required_human_confirmation": true
+    },
+    {
+      "evaluation_id": "EVAL-005",
+      "name": "SWE-rebench-openhands trajectories (AG-002) eval-shaped records",
+      "type": "Agent trajectory eval candidate",
+      "confidence": "PROBABLE",
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "source_dataset": "MINK-AG-002",
+      "task_count": 449,
+      "fields": [
+        "instance_id",
+        "patch",
+        "test_patch"
+      ],
+      "files": [],
+      "intended_use": "Hold 449 strong-eval records pending eval-intent confirmation.",
+      "expected_exclusion_scope": "RECORD_LEVEL (STRONG_EVAL_RECORD)",
+      "authorization": "HUMAN_REQUIRED (A-07)",
+      "confidence_note": "Trajectories may overlap SWE-rebench tasks.",
+      "required_human_confirmation": true
+    },
+    {
+      "evaluation_id": "EVAL-006",
+      "name": "SWE-agent trajectories (AG-003) eval-shaped records",
+      "type": "Agent trajectory eval candidate",
+      "confidence": "PROBABLE",
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "source_dataset": "MINK-AG-003",
+      "task_count": 55,
+      "fields": [
+        "instance_id",
+        "target patch",
+        "eval_logs"
+      ],
+      "files": [
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00000-of-00012.parquet",
+          "bytes": 89182938,
+          "sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00001-of-00012.parquet",
+          "bytes": 94796688,
+          "sha256": "fca106cce0f09891c2fadc032fb304da9ae5a7c31d2a39eb7ec70a7bdd4a9882",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00002-of-00012.parquet",
+          "bytes": 91137587,
+          "sha256": "fc28c2ab014c6c90d72026dda9cf8753e37b4b7b128c05c4232980cdcc99f3f7",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00003-of-00012.parquet",
+          "bytes": 96591990,
+          "sha256": "b6a4e13118de1792b383c077bf6023881a9ff5d4c171a75e767ffb5ad7c037c5",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00004-of-00012.parquet",
+          "bytes": 92560283,
+          "sha256": "d1a8d8d3bafbfd589d32a42d4b0a321f107d9aab170e3dc2f749b0f252a958c5",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00005-of-00012.parquet",
+          "bytes": 99091960,
+          "sha256": "c507212cd721512240a1bb87a8554bb7b429a9c03649c1473eb3d9e4673e6aca",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00006-of-00012.parquet",
+          "bytes": 85410328,
+          "sha256": "fcad81ec5704cb2dc8502a70a1a6cd86a7032227d8de7a613d904636ee53337c",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00007-of-00012.parquet",
+          "bytes": 94992382,
+          "sha256": "65547ce464ae1bbff550eacfcfec251ee1cb9b439744389a66bb97a8d5aa1cdb",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00008-of-00012.parquet",
+          "bytes": 93467561,
+          "sha256": "bfbd9a58fc9494b49ebd73d5f5e6836a72ae557cbc7ee59d2b2e3f91e3d44027",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00009-of-00012.parquet",
+          "bytes": 93395224,
+          "sha256": "8b4c45d8811f0fbbbc5fc46157312ddccb010c439d9e18289ae3ca3e5387ff09",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00010-of-00012.parquet",
+          "bytes": 88668958,
+          "sha256": "419e02daa099343e73d45d298b64e574ee012398ebbe19e5798526e5f1336b12",
+          "hash_note": null
+        },
+        {
+          "path": "D:\\mink_mission_staging\\raw\\MINK-AG-003\\nebius__SWE-agent-trajectories\\data\\train-00011-of-00012.parquet",
+          "bytes": 95071802,
+          "sha256": "7c3ccb843bab5457e29a82d9a36a3d59b8e1778c1d97324643c5f85a0d3f9492",
+          "hash_note": null
+        }
+      ],
+      "intended_use": "Hold 55 strong-eval records pending eval-intent confirmation.",
+      "expected_exclusion_scope": "RECORD_LEVEL (STRONG_EVAL_RECORD)",
+      "authorization": "HUMAN_REQUIRED (A-07)",
+      "confidence_note": "Reference patches and eval logs present.",
+      "required_human_confirmation": true
+    },
+    {
+      "evaluation_id": "EVAL-007",
+      "name": "Reserved strong-eval SHA hold-list (all datasets)",
+      "type": "Hash-only contamination reservation",
+      "confidence": "CONFIRMED_RECORD_SET",
+      "status": "HOLD_FOR_EVAL_REVIEW",
+      "source_dataset": "ALL",
+      "task_count": 7257,
+      "fields": [
+        "record_id",
+        "original_sha256",
+        "indicators"
+      ],
+      "files": [
+        {
+          "path": "D:\\mink_research\\mission_c_final_closeout_20261206\\BENCHMARK_EXCLUSION_MANIFEST.csv",
+          "bytes": 1124754,
+          "sha256": "510e4079bd10400e8e242ae80bb6b979acc1109182a55ae8336c57aeb0eb3b41",
+          "hash_note": null
+        }
+      ],
+      "intended_use": "Never train on these records; seed decontamination reservation set.",
+      "expected_exclusion_scope": "RECORD_LEVEL (STRONG_EVAL_RECORD)",
+      "authorization": "HUMAN_REQUIRED (A-07)",
+      "confidence_note": "Hash-only; contains no prompts/answers, so it is a reservation set, not a suite.",
+      "required_human_confirmation": true
+    }
+  ],
+  "internal_engineering_benchmarks": [
+    {
+      "path": "D:\\code\\mink\\mink_architecture_redesign\\benchmarks",
+      "status": "INTERNAL_ENGINEERING_NOT_HELDOUT"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_cpr_audit\\benchmark.py",
+      "status": "INTERNAL_ENGINEERING_NOT_HELDOUT"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_final_validation\\benchmarks",
+      "status": "INTERNAL_ENGINEERING_NOT_HELDOUT"
+    },
+    {
+      "path": "D:\\code\\mink\\mink_hybrid_validation\\benchmarks",
+      "status": "INTERNAL_ENGINEERING_NOT_HELDOUT"
+    },
+    {
+      "path": "D:\\code\\mink\\tokenizer\\benchmarks",
+      "status": "SYNTHETIC_TOKENIZER_BENCHMARK"
+    },
+    {
+      "path": "D:\\code\\mink\\tokenizer\\d\\tests",
+      "status": "INTERNAL_UNIT_TEST"
+    },
+    {
+      "path": "D:\\mink_research\\tokenizer_finalization_20261205\\benchmark_harness.py",
+      "status": "SYNTHETIC_FIXTURE_BENCHMARK"
+    },
+    {
+      "path": "D:\\mink_research\\tokenizer_finalization_20261205\\correctness_harness.py",
+      "status": "SYNTHETIC_FIXTURE_CORRECTNESS"
+    },
+    {
+      "path": "D:\\mink_mission_staging\\scripts",
+      "status": "PIPELINE_ENGINEERING_TEST"
+    }
+  ],
+  "matching_methods_available": [
+    "exact_sha256",
+    "record_hash_hold_list",
+    "benchmark_marker_substring"
+  ],
+  "matching_methods_blocked": [
+    "normalized_text",
+    "task_id_join",
+    "reference_solution",
+    "near_duplicate",
+    "semantic"
+  ],
+  "blocked_reason": "No canonical tasks/answers/splits were supplied, so exact task-level decontamination cannot be certified."
+}

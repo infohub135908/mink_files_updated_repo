@@ -1,0 +1,46 @@
+{
+  "schema": "mink_final_corpus_manifest/1",
+  "status": "BLOCKED_PENDING_APPROVALS",
+  "training_ready": false,
+  "accepted_datasets": 0,
+  "acquired_datasets": 42,
+  "non_empty_datasets": 41,
+  "unsupported_datasets": 1,
+  "records": 6973883,
+  "utf8_bytes": 44592208994,
+  "mink_tokens": null,
+  "token_status": "NOT_MEASURED",
+  "notice_pack": {
+    "SCI-021": {
+      "license_file": "licensing/staging/SCI-021_notice_pack/PDEBench-LICENSE.txt",
+      "license_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+      "attribution_file": "licensing/staging/SCI-021_notice_pack/ATTRIBUTION.md",
+      "attribution_sha256": "d5e2dd0feafcd3d108f0f936778571161fad55fce8ca780ff211fb83591f0400"
+    }
+  },
+  "tokenizer": {
+    "status": "NOT_FINALIZED",
+    "algorithm": null,
+    "vocab_size": null,
+    "hash": null,
+    "contract_checks_passed": 34,
+    "contract_checks_total": 34
+  },
+  "datasets": [
+    {
+      "dataset_id": "MINK-AG-002",
+      "promoted_clean_file": "MINK-AG-002.clean.jsonl.gz",
+      "records": 67075,
+      "utf8_bytes": 16180457603,
+      "license_verdict": "LICENSE_VERIFIED_ACCEPTABLE",
+      "license_preliminary": "PRELIMINARY_ACCEPTABLE",
+      "source_filter": "NO_SOURCE_LEVEL_FILTER_REQUIRED",
+      "privacy_status": "SCAN_IN_PROGRESS",
+      "benchmark_status": "PENDING_EVAL_MANIFEST",
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "included_in_training_corpus": false,
+      "inclusion_reason": "All gates (legal, privacy, benchmark, tokenizer) remain open."
+    }
+  ]
+}

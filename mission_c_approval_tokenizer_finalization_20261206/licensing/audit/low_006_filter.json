@@ -1,0 +1,43 @@
+{
+  "source": "MINK-LOW-006",
+  "raw_rows": 4632,
+  "promoted_clean_records": 4517,
+  "staged_retained_records": 4517,
+  "excluded_license_rows": 55,
+  "quality_or_dedup_dropped_allowed_rows": 60,
+  "per_license": {
+    "mit": {
+      "rows": 4249,
+      "bytes": 33986209,
+      "retained_clean": 4190
+    },
+    "apache-2.0": {
+      "rows": 208,
+      "bytes": 1128861,
+      "retained_clean": 207
+    },
+    "gpl-3.0": {
+      "rows": 55,
+      "bytes": 245800,
+      "retained_clean": 0
+    },
+    "bsd-3-clause": {
+      "rows": 120,
+      "bytes": 1931066,
+      "retained_clean": 120
+    }
+  },
+  "allowlist": [
+    "apache-2.0",
+    "bsd-3-clause",
+    "mit"
+  ],
+  "denylist_present": [
+    "gpl-3.0"
+  ],
+  "leak_test_matches": [],
+  "leak_test_pass": true,
+  "filtered_sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+  "manifest_sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+  "note": "SPDX allowlist is a proposed policy, not a human-approved license policy."
+}

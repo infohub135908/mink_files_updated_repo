@@ -1,0 +1,14 @@
+{
+  "source": "MINK-LOCAL-001",
+  "raw_manifest_entries": 15,
+  "raw_files_including_manifest": 16,
+  "promoted_clean_records": 8,
+  "staged_retained_records": 8,
+  "excluded_gpl_components": 1,
+  "excluded_clean_records": 0,
+  "leak_test_matches": [],
+  "leak_test_pass": true,
+  "filtered_sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+  "component_manifest_sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+  "note": "The promoted clean file already contained only the 8 permissive components. This staged copy proves the GPL component is absent."
+}

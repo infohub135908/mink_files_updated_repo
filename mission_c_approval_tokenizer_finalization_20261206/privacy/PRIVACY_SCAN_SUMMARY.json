@@ -1,0 +1,411 @@
+{
+  "schema": "mink_pii_scan_summary/1",
+  "generated_utc": "2026-12-06T00:00:00Z",
+  "detector_version": "mink-privacy-scan-4.0.0",
+  "status": "COMPLETE_FULL_CORPUS_CONTEXTUAL",
+  "coverage": {
+    "full_corpus_secret_credential_census": true,
+    "full_corpus_benchmark_marker_census": true,
+    "contextual_pii_classification": "FULL_CORPUS_CONTEXTUAL",
+    "note": "Secret/credential keyword census and benchmark-marker census cover every record. Layered contextual PII classification (email, IPv4, phone, SSN, card, secrets, sessions, auth headers, cloud secrets) runs on EVERY record in this version."
+  },
+  "corpus": {
+    "datasets": 42,
+    "records": 6973883,
+    "utf8_bytes": 44592208994
+  },
+  "totals": {
+    "records_scanned_full_census": 6973883,
+    "records_contextually_classified": 6973883,
+    "contextual_sample_rate": 1.0,
+    "flagged_records": 615224,
+    "strong_eval_records": 6903
+  },
+  "full_corpus_heuristic_hint_counts": {
+    "email_records": 597956,
+    "ipv4_records": 74754,
+    "phone_like_records": 181313,
+    "ssn_like_records": 352
+  },
+  "full_corpus_secret_keyword_record_counts": {},
+  "contextual_rule_record_counts": {
+    "EMAIL": 597188,
+    "IPV4": 74751,
+    "PASSWORD_ASSIGN": 15245,
+    "CARD": 9032,
+    "PHONE": 8876,
+    "SESSION_COOKIE": 1483,
+    "IPV6": 1374,
+    "SSN": 352,
+    "DB_URL": 229,
+    "AUTH_HEADER": 156,
+    "BEARER": 116,
+    "AWS_SECRET": 86,
+    "JWT": 53,
+    "STRIPE_KEY": 33,
+    "AWS_KEY": 15,
+    "GITHUB_TOKEN": 2,
+    "GOOGLE_OAUTH_SECRET": 1
+  },
+  "contextual_class_record_counts": {
+    "PROBABLE_PERSONAL": 423119,
+    "PUBLIC_ORGANIZATIONAL_CONTACT": 171736,
+    "AMBIGUOUS": 36643,
+    "FALSE_POSITIVE": 35990,
+    "SYNTHETIC_OR_EXAMPLE": 26813,
+    "CONFIRMED_SECRET": 13065,
+    "CONFIRMED_PAYMENT_DATA": 1626
+  },
+  "contextual_action_counts": {
+    "QUARANTINE_RECORD": 450781,
+    "RETAIN_PENDING_JUSTIFICATION": 164443
+  },
+  "benchmark_indicator_counts": {
+    "BENCHMARK_MENTION": 113091,
+    "STRONG_EVAL_RECORD": 6903
+  },
+  "per_dataset": [
+    {
+      "dataset_id": "MINK-AG-002",
+      "records": 67075,
+      "flagged_records": 67075,
+      "strong_eval_records": 177,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 15765.4
+    },
+    {
+      "dataset_id": "MINK-AG-003",
+      "records": 79979,
+      "flagged_records": 6694,
+      "strong_eval_records": 35,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 3257.2
+    },
+    {
+      "dataset_id": "MINK-AG-004",
+      "records": 6653,
+      "flagged_records": 2612,
+      "strong_eval_records": 6652,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 4055.5
+    },
+    {
+      "dataset_id": "MINK-AG-005",
+      "records": 31885,
+      "flagged_records": 1391,
+      "strong_eval_records": 1,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 183.4
+    },
+    {
+      "dataset_id": "MINK-AG-009",
+      "records": 31109,
+      "flagged_records": 129,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 25.0
+    },
+    {
+      "dataset_id": "MINK-AG-011",
+      "records": 59099,
+      "flagged_records": 641,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 104.3
+    },
+    {
+      "dataset_id": "MINK-AG-013",
+      "records": 239,
+      "flagged_records": 88,
+      "strong_eval_records": 1,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 75.4
+    },
+    {
+      "dataset_id": "MINK-AG-014",
+      "records": 75498,
+      "flagged_records": 459,
+      "strong_eval_records": 2,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 190.9
+    },
+    {
+      "dataset_id": "MINK-AG-017",
+      "records": 4578,
+      "flagged_records": 315,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 87.4
+    },
+    {
+      "dataset_id": "MINK-AG-019",
+      "records": 2929,
+      "flagged_records": 143,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 35.6
+    },
+    {
+      "dataset_id": "MINK-CODE-003",
+      "records": 1672283,
+      "flagged_records": 24898,
+      "strong_eval_records": 5,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 3482.6
+    },
+    {
+      "dataset_id": "MINK-CODE-005",
+      "records": 655,
+      "flagged_records": 6,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 8.2
+    },
+    {
+      "dataset_id": "MINK-CODE-006",
+      "records": 216152,
+      "flagged_records": 2805,
+      "strong_eval_records": 27,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 4871.8
+    },
+    {
+      "dataset_id": "MINK-CODE-015",
+      "records": 435061,
+      "flagged_records": 3011,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 768.1
+    },
+    {
+      "dataset_id": "MINK-CODE-019",
+      "records": 624477,
+      "flagged_records": 78558,
+      "strong_eval_records": 1,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 676.6
+    },
+    {
+      "dataset_id": "MINK-CODE-023",
+      "records": 237,
+      "flagged_records": 40,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.9
+    },
+    {
+      "dataset_id": "MINK-GEN-002",
+      "records": 75197,
+      "flagged_records": 350,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 112.2
+    },
+    {
+      "dataset_id": "MINK-GEN-003",
+      "records": 66383,
+      "flagged_records": 956,
+      "strong_eval_records": 2,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 274.8
+    },
+    {
+      "dataset_id": "MINK-GEN-004",
+      "records": 87299,
+      "flagged_records": 417,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 281.7
+    },
+    {
+      "dataset_id": "MINK-GEN-005",
+      "records": 276911,
+      "flagged_records": 174,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 67.6
+    },
+    {
+      "dataset_id": "MINK-GEN-015",
+      "records": 63952,
+      "flagged_records": 545,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 249.7
+    },
+    {
+      "dataset_id": "MINK-GEN-016",
+      "records": 517977,
+      "flagged_records": 1359,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 635.6
+    },
+    {
+      "dataset_id": "MINK-LOCAL-001",
+      "records": 8,
+      "flagged_records": 0,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.5
+    },
+    {
+      "dataset_id": "MINK-LOW-002",
+      "records": 56825,
+      "flagged_records": 34,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 34.6
+    },
+    {
+      "dataset_id": "MINK-LOW-005",
+      "records": 4316,
+      "flagged_records": 93,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 26.7
+    },
+    {
+      "dataset_id": "MINK-LOW-006",
+      "records": 4517,
+      "flagged_records": 718,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 24.4
+    },
+    {
+      "dataset_id": "MINK-LOW-007",
+      "records": 38447,
+      "flagged_records": 33,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 2.1
+    },
+    {
+      "dataset_id": "MINK-LOW-008",
+      "records": 28631,
+      "flagged_records": 278,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 35.7
+    },
+    {
+      "dataset_id": "MINK-LOW-009",
+      "records": 275,
+      "flagged_records": 38,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 1.1
+    },
+    {
+      "dataset_id": "MINK-SCI-004",
+      "records": 121430,
+      "flagged_records": 113,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 108.2
+    },
+    {
+      "dataset_id": "MINK-SCI-005",
+      "records": 313,
+      "flagged_records": 0,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.5
+    },
+    {
+      "dataset_id": "MINK-SCI-007",
+      "records": 40819,
+      "flagged_records": 7,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 222.5
+    },
+    {
+      "dataset_id": "MINK-SCI-008",
+      "records": 271,
+      "flagged_records": 5,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.3
+    },
+    {
+      "dataset_id": "MINK-SCI-009",
+      "records": 105,
+      "flagged_records": 4,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 1.1
+    },
+    {
+      "dataset_id": "MINK-SCI-010",
+      "records": 0,
+      "flagged_records": 0,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.0
+    },
+    {
+      "dataset_id": "MINK-SCI-014",
+      "records": 1748909,
+      "flagged_records": 3836,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 1857.7
+    },
+    {
+      "dataset_id": "MINK-SCI-021",
+      "records": 234,
+      "flagged_records": 25,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.5
+    },
+    {
+      "dataset_id": "MINK-SCI-025",
+      "records": 16,
+      "flagged_records": 1,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.2
+    },
+    {
+      "dataset_id": "MINK-SEC-002",
+      "records": 53201,
+      "flagged_records": 91,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 148.3
+    },
+    {
+      "dataset_id": "MINK-SEC-003",
+      "records": 46669,
+      "flagged_records": 488,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 173.6
+    },
+    {
+      "dataset_id": "MINK-SEC-004",
+      "records": 433155,
+      "flagged_records": 416792,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 507.1
+    },
+    {
+      "dataset_id": "MINK-SEC-011",
+      "records": 114,
+      "flagged_records": 2,
+      "strong_eval_records": 0,
+      "coverage": "FULL_CORPUS_CONTEXT",
+      "seconds": 0.4
+    }
+  ],
+  "limitations": [
+    "Detector is heuristic; human privacy approval is required.",
+    "No sensitive value is stored; only record hashes, rule ids and classes.",
+    "Contextual classification covers all records if status is COMPLETE.",
+    "Residual risk: detection cannot be perfect; false negatives possible."
+  ]
+}

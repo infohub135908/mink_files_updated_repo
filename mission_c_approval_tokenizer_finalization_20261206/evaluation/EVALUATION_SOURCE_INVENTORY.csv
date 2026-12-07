@@ -1,0 +1,17 @@
+evaluation_id,name,type,source_dataset,confidence,status,task_count,primary_file,primary_bytes,primary_sha256,required_human_confirmation
+EVAL-001,SWE-rebench-V2 (AG-005) tasks,SWE-bench-style held-out candidate,MINK-AG-005,CONFIRMED_EVAL_SHAPED,RESERVE_PENDING_HUMAN_APPROVAL,32079,D:\mink_mission_staging\raw\MINK-AG-005\nebius__SWE-rebench-V2\data\train-00000-of-00001.parquet,428839266,0e0bf9355f892ad74ae98d4e1c404f39fd6654a8e351ee3e6ab162e4a64cd3ad,True
+EVAL-002,NuminaMath-CoT official test split,True upstream held-out split (math reasoning),MINK-SCI-014,CONFIRMED_HELD_OUT_SPLIT,RESERVE_PENDING_HUMAN_APPROVAL,100,D:\mink_mission_staging\raw\MINK-SCI-014\project-numina__NuminaMath-CoT\data\test-00000-of-00001.parquet,165933,62f94a9529fadf5fa08711ac932205eb4ee9fe57320052c8bb6a61ba0759d731,True
+EVAL-003,Tokenizer B.3 held-out / leave-one-project-out split,Tokenizer-quality held-out split (NOT language-model eval),MINK-LOCAL-001 (9 licensed files),CONFIRMED_TOKENIZER_HOLDOUT,SEPARATE_TOKENIZER_EVAL_ONLY,,D:\code\mink\tokenizer\reports\mission_b_finalization\b3_split_manifest.csv,4331,779a83650976c87aed3233b60d8f5dc9890340c2d3e3a5671c14c7232437de97,False
+EVAL-004,Longtail-SWE trajectories (AG-004) eval-shaped records,Agent-trajectory eval candidate,MINK-AG-004,PROBABLE,HOLD_FOR_EVAL_REVIEW,6652,D:\mink_mission_staging\raw\MINK-AG-004\nebius__Longtail-SWE-trajectories\data\swelike__claude-opus-5.5-high.parquet,36213846,45b9323ae1b33c7301e60a266594202e6f6684de4386c9d50356783b113bea91,True
+EVAL-005,SWE-rebench-openhands trajectories (AG-002) eval-shaped records,Agent trajectory eval candidate,MINK-AG-002,PROBABLE,HOLD_FOR_EVAL_REVIEW,449,,,,True
+EVAL-006,SWE-agent trajectories (AG-003) eval-shaped records,Agent trajectory eval candidate,MINK-AG-003,PROBABLE,HOLD_FOR_EVAL_REVIEW,55,D:\mink_mission_staging\raw\MINK-AG-003\nebius__SWE-agent-trajectories\data\train-00000-of-00012.parquet,89182938,5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13,True
+EVAL-007,Reserved strong-eval SHA hold-list (all datasets),Hash-only contamination reservation,ALL,CONFIRMED_RECORD_SET,HOLD_FOR_EVAL_REVIEW,7257,D:\mink_research\mission_c_final_closeout_20261206\BENCHMARK_EXCLUSION_MANIFEST.csv,1124754,510e4079bd10400e8e242ae80bb6b979acc1109182a55ae8336c57aeb0eb3b41,True
+INTERNAL,benchmarks,INTERNAL_ENGINEERING_NOT_HELDOUT,,N/A,NOT_HELDOUT,,D:\code\mink\mink_architecture_redesign\benchmarks,,,False
+INTERNAL,benchmark.py,INTERNAL_ENGINEERING_NOT_HELDOUT,,N/A,NOT_HELDOUT,,D:\code\mink\mink_cpr_audit\benchmark.py,,,False
+INTERNAL,benchmarks,INTERNAL_ENGINEERING_NOT_HELDOUT,,N/A,NOT_HELDOUT,,D:\code\mink\mink_final_validation\benchmarks,,,False
+INTERNAL,benchmarks,INTERNAL_ENGINEERING_NOT_HELDOUT,,N/A,NOT_HELDOUT,,D:\code\mink\mink_hybrid_validation\benchmarks,,,False
+INTERNAL,benchmarks,SYNTHETIC_TOKENIZER_BENCHMARK,,N/A,NOT_HELDOUT,,D:\code\mink\tokenizer\benchmarks,,,False
+INTERNAL,tests,INTERNAL_UNIT_TEST,,N/A,NOT_HELDOUT,,D:\code\mink\tokenizer\d\tests,,,False
+INTERNAL,benchmark_harness.py,SYNTHETIC_FIXTURE_BENCHMARK,,N/A,NOT_HELDOUT,,D:\mink_research\tokenizer_finalization_20261205\benchmark_harness.py,,,False
+INTERNAL,correctness_harness.py,SYNTHETIC_FIXTURE_CORRECTNESS,,N/A,NOT_HELDOUT,,D:\mink_research\tokenizer_finalization_20261205\correctness_harness.py,,,False
+INTERNAL,scripts,PIPELINE_ENGINEERING_TEST,,N/A,NOT_HELDOUT,,D:\mink_mission_staging\scripts,,,False

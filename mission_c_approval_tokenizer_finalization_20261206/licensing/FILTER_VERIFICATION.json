@@ -1,0 +1,242 @@
+{
+  "schema": "mink_filter_verification/1",
+  "published_closeout": "D:\\mink_research\\mission_c_final_closeout_20261206",
+  "reproduced_in": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\licensing\\staging",
+  "byte_identical_files": [
+    {
+      "file": "LOCAL-001.filtered.clean.jsonl.gz",
+      "published_sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+      "reproduced_sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+      "identical": true
+    },
+    {
+      "file": "LOCAL-001.component_manifest.csv",
+      "published_sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+      "reproduced_sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+      "identical": true
+    },
+    {
+      "file": "LOW-006.filtered.clean.jsonl.gz",
+      "published_sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+      "reproduced_sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+      "identical": true
+    },
+    {
+      "file": "LOW-006.per_row_license_manifest.csv",
+      "published_sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+      "reproduced_sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+      "identical": true
+    },
+    {
+      "file": "SCI-021.filtered.clean.jsonl.gz",
+      "published_sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+      "reproduced_sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+      "identical": true
+    },
+    {
+      "file": "SCI-021.component_manifest.csv",
+      "published_sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+      "reproduced_sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+      "identical": true
+    },
+    {
+      "file": "SCI-021_notice_pack/PDEBench-LICENSE.txt",
+      "published_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+      "reproduced_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+      "identical": true
+    },
+    {
+      "file": "SCI-021_notice_pack/ATTRIBUTION.md",
+      "published_sha256": "d5e2dd0feafcd3d108f0f936778571161fad55fce8ca780ff211fb83591f0400",
+      "reproduced_sha256": "d5e2dd0feafcd3d108f0f936778571161fad55fce8ca780ff211fb83591f0400",
+      "identical": true
+    }
+  ],
+  "all_identical": true,
+  "leak_tests": {
+    "local_001": {
+      "pass": true,
+      "matches": []
+    },
+    "low_006": {
+      "pass": true,
+      "matches": []
+    },
+    "sci_021": {
+      "pass": true,
+      "matches": []
+    }
+  },
+  "results": {
+    "local_001": {
+      "source": "MINK-LOCAL-001",
+      "raw_manifest_entries": 15,
+      "raw_files_including_manifest": 16,
+      "promoted_clean_records": 8,
+      "staged_retained_records": 8,
+      "excluded_gpl_components": 1,
+      "excluded_clean_records": 0,
+      "leak_test_matches": [],
+      "leak_test_pass": true,
+      "filtered_sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+      "component_manifest_sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+      "note": "The promoted clean file already contained only the 8 permissive components. This staged copy proves the GPL component is absent."
+    },
+    "low_006": {
+      "source": "MINK-LOW-006",
+      "raw_rows": 4632,
+      "promoted_clean_records": 4517,
+      "staged_retained_records": 4517,
+      "excluded_license_rows": 55,
+      "quality_or_dedup_dropped_allowed_rows": 60,
+      "per_license": {
+        "mit": {
+          "rows": 4249,
+          "bytes": 33986209,
+          "retained_clean": 4190
+        },
+        "apache-2.0": {
+          "rows": 208,
+          "bytes": 1128861,
+          "retained_clean": 207
+        },
+        "gpl-3.0": {
+          "rows": 55,
+          "bytes": 245800,
+          "retained_clean": 0
+        },
+        "bsd-3-clause": {
+          "rows": 120,
+          "bytes": 1931066,
+          "retained_clean": 120
+        }
+      },
+      "allowlist": [
+        "apache-2.0",
+        "bsd-3-clause",
+        "mit"
+      ],
+      "denylist_present": [
+        "gpl-3.0"
+      ],
+      "leak_test_matches": [],
+      "leak_test_pass": true,
+      "filtered_sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+      "manifest_sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+      "note": "SPDX allowlist is a proposed policy, not a human-approved license policy."
+    },
+    "sci_021": {
+      "source": "MINK-SCI-021",
+      "zip_entries": 281,
+      "promoted_clean_records": 234,
+      "mapped_clean_records": 233,
+      "staged_retained_records": 212,
+      "excluded_noncommercial": 20,
+      "excluded_license_text": 1,
+      "excluded_unmapped": 1,
+      "license_category_counts": {
+        "REPO_MIT_DEFAULT": 210,
+        "LICENSE_TEXT": 1,
+        "NEC_NONCOMMERCIAL_RESEARCH_ONLY": 20,
+        "UNMAPPED_QUARANTINE": 1,
+        "MIT_EXPLICIT": 2
+      },
+      "leak_test_matches": [],
+      "leak_test_pass": true,
+      "filtered_sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+      "manifest_sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+      "license_text_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+      "critical_finding": "Repository-level MIT does not cover every file; 20 promoted records are noncommercial research-only and must not enter training.",
+      "note": "Human legal approval is still required for the filtered subset."
+    }
+  },
+  "published_results": {
+    "local_001": {
+      "source": "MINK-LOCAL-001",
+      "raw_manifest_entries": 15,
+      "raw_files_including_manifest": 16,
+      "promoted_clean_records": 8,
+      "staged_retained_records": 8,
+      "excluded_gpl_components": 1,
+      "excluded_clean_records": 0,
+      "leak_test_matches": [],
+      "leak_test_pass": true,
+      "filtered_sha256": "b839e86db6e4423e9c2c4b2fdf840b854a341c33ac21e11de761dd1dacf56a18",
+      "component_manifest_sha256": "75f0b0cef420931ee71fbb7282c9949df2d68f1a4a024c50e605b4edbea6054e",
+      "note": "The promoted clean file already contained only the 8 permissive components. This staged copy proves the GPL component is absent."
+    },
+    "low_006": {
+      "source": "MINK-LOW-006",
+      "raw_rows": 4632,
+      "promoted_clean_records": 4517,
+      "staged_retained_records": 4517,
+      "excluded_license_rows": 55,
+      "quality_or_dedup_dropped_allowed_rows": 60,
+      "per_license": {
+        "mit": {
+          "rows": 4249,
+          "bytes": 33986209,
+          "retained_clean": 4190
+        },
+        "apache-2.0": {
+          "rows": 208,
+          "bytes": 1128861,
+          "retained_clean": 207
+        },
+        "gpl-3.0": {
+          "rows": 55,
+          "bytes": 245800,
+          "retained_clean": 0
+        },
+        "bsd-3-clause": {
+          "rows": 120,
+          "bytes": 1931066,
+          "retained_clean": 120
+        }
+      },
+      "allowlist": [
+        "apache-2.0",
+        "bsd-3-clause",
+        "mit"
+      ],
+      "denylist_present": [
+        "gpl-3.0"
+      ],
+      "leak_test_matches": [],
+      "leak_test_pass": true,
+      "filtered_sha256": "e67e86fd0bd0b14e8e98911b86b5aa61fcf6e4b73cb21cc9cb30e87761dc0862",
+      "manifest_sha256": "2d8e090b0aa247013f868b24e00561b22f331feabbbe017479e00b68788826e4",
+      "note": "SPDX allowlist is a proposed policy, not a human-approved license policy."
+    },
+    "sci_021": {
+      "source": "MINK-SCI-021",
+      "zip_entries": 281,
+      "promoted_clean_records": 234,
+      "mapped_clean_records": 233,
+      "staged_retained_records": 212,
+      "excluded_noncommercial": 20,
+      "excluded_license_text": 1,
+      "excluded_unmapped": 1,
+      "license_category_counts": {
+        "REPO_MIT_DEFAULT": 210,
+        "LICENSE_TEXT": 1,
+        "NEC_NONCOMMERCIAL_RESEARCH_ONLY": 20,
+        "UNMAPPED_QUARANTINE": 1,
+        "MIT_EXPLICIT": 2
+      },
+      "leak_test_matches": [],
+      "leak_test_pass": true,
+      "filtered_sha256": "9d19c1092cabe004b037e0d7af23f02574ee96de2c934183263be0d847fd4801",
+      "manifest_sha256": "000655c898fb61aeea6291dfa0c71bd56d15c0313cd93f4730227a0f812b97a1",
+      "license_text_sha256": "53015b22f7d9eccb67ab5aeb991b1b705d367ee70efa2311d34e72d2a36b9cc9",
+      "critical_finding": "Repository-level MIT does not cover every file; 20 promoted records are noncommercial research-only and must not enter training.",
+      "note": "Human legal approval is still required for the filtered subset."
+    }
+  },
+  "exclusion_rows": 78,
+  "exclusions_by_source": {
+    "MINK-LOCAL-001": 1,
+    "MINK-LOW-006": 55,
+    "MINK-SCI-021": 22
+  }
+}

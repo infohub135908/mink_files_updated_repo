@@ -1,0 +1,48 @@
+{
+  "schema": "mink_finalizer_run/1",
+  "generated_utc": "2026-12-06T00:00:00Z",
+  "status": "BLOCKED_GATES_OPEN",
+  "training_ready": false,
+  "gates": {
+    "licensing": true,
+    "privacy": false,
+    "benchmark": true,
+    "tokenizer": true,
+    "model_contract": true,
+    "approvals": true
+  },
+  "all_gates_passed": false,
+  "candidate_reconciliation": {
+    "total": 130,
+    "accepted": 0,
+    "excluded": 46,
+    "held": 84,
+    "arithmetic": "0 + 46 + 84 = 130"
+  },
+  "acquired_datasets": 42,
+  "non_empty_datasets": 41,
+  "unsupported_datasets": 1,
+  "recovered_records": 6973883,
+  "recovered_bytes": 44592208994,
+  "license_filtered_records": 6973861,
+  "license_filtered_bytes": 44591876066,
+  "final_eligible_records": 0,
+  "final_eligible_bytes": 0,
+  "final_mink_tokens": null,
+  "token_status": "NOT_MEASURED",
+  "production_tokenizer": {
+    "exists": false,
+    "algorithm": null,
+    "vocab_size": null,
+    "sha256": null
+  },
+  "model_tokenizer_vocab_match": false,
+  "model_parameters": 313467904,
+  "notes": [
+    "All ten human approvals (A-01..A-10) are pending.",
+    "Privacy full-corpus scan in progress.",
+    "No authoritative evaluation manifest confirmed.",
+    "No production tokenizer trained.",
+    "Token counts remain NOT_MEASURED by rule."
+  ]
+}

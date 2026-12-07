@@ -1,0 +1,131 @@
+record_id,dataset_name,source_family_id,acquisition_status,promoted_clean_file,records,utf8_bytes,compressed_bytes,source_evidence,provenance_verified
+MICROCORE-HIST-001,MICROCORE Rev 7.3 Local Filtered Corpus Sample,FAM-MICROCORE-HIST,NOT_ACQUIRED,,0,0,0,D:\code\microcore_repo\MICROCORE_REVISION_7_3\MICROCORE_REV7_3_DATASET_REGISTRY.jsonl,False
+MINK-AG-001,CoderForge-Preview,FAM-CODERFORGE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/togethercomputer/CoderForge-Preview/raw/main/README.md,False
+MINK-AG-002,SWE-rebench-openhands-trajectories,FAM-NEBIUS-SWE-REBENCH,ACQUIRED,MINK-AG-002.clean.jsonl.gz,67075,16180457603,2641526952,https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories/raw/main/README.md,True
+MINK-AG-003,SWE-agent-trajectories,FAM-NEBIUS-SWE-AGENT,ACQUIRED,MINK-AG-003.clean.jsonl.gz,79979,4465302299,501467841,https://huggingface.co/datasets/nebius/SWE-agent-trajectories/raw/main/README.md,True
+MINK-AG-004,Longtail-SWE-trajectories,FAM-NEBIUS-LONGTAIL,ACQUIRED,MINK-AG-004.clean.jsonl.gz,6653,4672898039,870143594,https://huggingface.co/datasets/nebius/Longtail-SWE-trajectories/raw/main/README.md,True
+MINK-AG-005,SWE-rebench-V2,FAM-NEBIUS-SWE-REBENCH,ACQUIRED,MINK-AG-005.clean.jsonl.gz,31885,259674558,73503931,https://huggingface.co/datasets/nebius/SWE-rebench-V2/raw/main/README.md,True
+MINK-AG-006,SWE-Zero-openhands-trajectories,FAM-NVIDIA-SWE-OPENHANDS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/SWE-Zero-openhands-trajectories/raw/main/README.md,False
+MINK-AG-007,SWE-Hero-openhands-trajectories,FAM-NVIDIA-SWE-OPENHANDS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/SWE-Hero-openhands-trajectories/raw/main/README.md,False
+MINK-AG-008,Nemotron-Terminal-Corpus,FAM-NVIDIA-NEMOTRON-TERM,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/Nemotron-Terminal-Corpus/raw/main/README.md,False
+MINK-AG-009,Nemotron-RL-Agentic-Terminal-Pivot-v1,FAM-NVIDIA-NEMOTRON-TERM,ACQUIRED,MINK-AG-009.clean.jsonl.gz,31109,35617838,8854049,https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1/raw/main/README.md,True
+MINK-AG-010,SWE-smith-trajectories,FAM-SWE-SMITH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/raw/main/README.md,False
+MINK-AG-011,SWE-smith (Core & Go verified MIT),FAM-SWE-SMITH,ACQUIRED,MINK-AG-011.clean.jsonl.gz,59099,145306199,36374656,https://huggingface.co/datasets/SWE-bench/SWE-smith/raw/main/README.md,True
+MINK-AG-012,SWE-smith-cpp / rs / java / js / ts (Unlicensed Satellite Repos),FAM-SWE-SMITH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/SWE-bench/SWE-smith-cpp/raw/main/README.md,False
+MINK-AG-013,daVinci-Agency,FAM-DAVINCI-AGENCY,ACQUIRED,MINK-AG-013.clean.jsonl.gz,239,86294354,12171719,https://github.com/GAIR-NLP/daVinci-Agency/blob/main/LICENSE,True
+MINK-AG-014,CodeActInstruct (code-act),FAM-CODEACT,ACQUIRED,MINK-AG-014.clean.jsonl.gz,75498,261151903,74998735,https://huggingface.co/datasets/xingyaoww/code-act/raw/main/README.md,True
+MINK-AG-015,Multi-SWE-bench_trajs,FAM-MULTI-SWE-BENCH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench_trajs/raw/main/README.md,False
+MINK-AG-016,Multi-SWE-bench (Tasks),FAM-MULTI-SWE-BENCH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench/raw/main/README.md,False
+MINK-AG-017,R2E-Gym-Subset,FAM-R2E-GYM,ACQUIRED,MINK-AG-017.clean.jsonl.gz,4578,101281750,12552781,https://huggingface.co/datasets/R2E-Gym/R2E-Gym-Subset/raw/main/README.md,True
+MINK-AG-018,R2EGym-SFT-Trajectories,FAM-R2E-GYM,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/R2E-Gym/R2EGym-SFT-Trajectories/raw/main/README.md,False
+MINK-AG-019,SWE-Gym/OpenHands-SFT-Trajectories & SWE-Gym,FAM-SWE-GYM,ACQUIRED,MINK-AG-019.clean.jsonl.gz,2929,49542573,10895284,https://huggingface.co/datasets/SWE-Gym/OpenHands-SFT-Trajectories/raw/main/README.md,True
+MINK-AG-020,SETA-Env / seta-env-release,FAM-SETA-ENV,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/camel-ai/seta-env-release/raw/main/README.md,False
+MINK-AG-021,SWE-bench_Pro (Benchmark Tasks),FAM-SWE-BENCH-PRO,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro/raw/main/README.md,False
+MINK-AG-022,ScaleAI SWE-bench_Pro-os Harness,FAM-SWE-BENCH-PRO,NOT_ACQUIRED,,0,0,0,https://raw.githubusercontent.com/scaleapi/SWE-bench_Pro-os/main/LICENSE,False
+MINK-AG-023,thoughtworks/agentic-coding-trajectories,FAM-NEBIUS-SWE-REBENCH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/thoughtworks/agentic-coding-trajectories/raw/main/README.md,False
+MINK-AG-024,ForagerAgent / CWM (Code World Model),FAM-FORAGER-CWM,NOT_ACQUIRED,,0,0,0,https://raw.githubusercontent.com/facebookresearch/cwm/main/LICENSE,False
+MINK-AG-025,Terminal-Bench 2.0 & Terminal-Bench Science & Long-Horizon-Terminal-Bench,FAM-TERMINAL-BENCH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/harborframework/terminal-bench-2.0/raw/main/README.md,False
+MINK-AG-026,SWE-bench-Live (MultiLang & Live & SWE-bench_Multilingual),FAM-SWE-BENCH-LIVE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/SWE-bench-Live/MultiLang/raw/main/README.md,False
+MINK-AG-027,SWE-bench_Verified,FAM-SWE-BENCH-VERIFIED,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified/raw/main/README.md,False
+MINK-CODE-001,Common Pile: Stack v2 Edu Filtered,FAM-COMMONPILE-STACKV2,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/common-pile/stackv2_edu_filtered/raw/main/README.md,False
+MINK-CODE-002,Common Pile: Stack v2 (Permissive Unfiltered),FAM-COMMONPILE-STACKV2,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/common-pile/stackv2/raw/main/README.md,False
+MINK-CODE-003,Common Pile: Stack v2 HTML Filtered,FAM-COMMONPILE-STACKV2,ACQUIRED,MINK-CODE-003.clean.jsonl.gz,1672283,4513959459,1612317900,https://huggingface.co/datasets/common-pile/stackv2_html_filtered/raw/main/README.md,True
+MINK-CODE-004,Common Pile: GitHub Archive Issues & PRs,FAM-COMMONPILE-GHARCHIVE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/common-pile/github_archive_filtered/raw/main/README.md,False
+MINK-CODE-005,Common Pile: Python Enhancement Proposals (PEPs),FAM-COMMONPILE-PEPS,ACQUIRED,MINK-CODE-005.clean.jsonl.gz,655,11324787,3729192,https://huggingface.co/datasets/common-pile/python_enhancement_proposals_filtered/raw/main/README.md,True
+MINK-CODE-006,Common Pile: Ubuntu IRC Support Logs,FAM-COMMONPILE-UBUNTUIRC,ACQUIRED,MINK-CODE-006.clean.jsonl.gz,216152,5291647484,1822076536,https://huggingface.co/datasets/common-pile/ubuntu_irc_filtered/raw/main/README.md,True
+MINK-CODE-007,Common Pile: StackExchange Q&A Archive,FAM-STACKEXCHANGE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/common-pile/stackexchange_filtered/raw/main/README.md,False
+MINK-CODE-008,The Stack v2 (Raw Gated),FAM-BIGCODE-STACKV2,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/bigcode/the-stack-v2/raw/main/README.md,False
+MINK-CODE-009,The Stack v2 Dedup (Gated),FAM-BIGCODE-STACKV2,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/bigcode/the-stack-v2-dedup/raw/main/README.md,False
+MINK-CODE-010,StarCoderData (Gated),FAM-BIGCODE-STARCODER,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/bigcode/starcoderdata/raw/main/README.md,False
+MINK-CODE-011,Stack-Edu (SWH Blob IDs),FAM-BIGCODE-STACKV2,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/HuggingFaceTB/stack-edu/raw/main/README.md,False
+MINK-CODE-012,OpenCoder FineWeb-Code Corpus,FAM-OPENCODER,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/OpenCoder-LLM/opc-fineweb-code-corpus/raw/main/README.md,False
+MINK-CODE-013,OpenCoder Annealing Corpus,FAM-OPENCODER,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/OpenCoder-LLM/opc-annealing-corpus/raw/main/README.md,False
+MINK-CODE-014,OpenCoder SFT Stage 1,FAM-OPENCODER,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1/raw/main/README.md,False
+MINK-CODE-015,OpenCoder SFT Stage 2,FAM-OPENCODER,ACQUIRED,MINK-CODE-015.clean.jsonl.gz,435061,1070889353,326418595,https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/raw/main/README.md,True
+MINK-CODE-016,NVIDIA OpenCodeInstruct,FAM-NVIDIA-OPENCODE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/OpenCodeInstruct/raw/main/README.md,False
+MINK-CODE-017,NVIDIA OpenCodeReasoning-2,FAM-NVIDIA-OPENCODE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2/raw/main/README.md,False
+MINK-CODE-018,NVIDIA OpenCodeReasoning v1,FAM-NVIDIA-OPENCODE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/OpenCodeReasoning/raw/main/README.md,False
+MINK-CODE-019,BigCode CommitPackFT,FAM-BIGCODE-COMMITPACK,ACQUIRED,MINK-CODE-019.clean.jsonl.gz,624477,978334928,236989939,https://huggingface.co/datasets/bigcode/commitpackft/raw/main/README.md,True
+MINK-CODE-020,DeepMind CodeContests,FAM-DEEPMIND-CODECONTESTS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/deepmind/code_contests/raw/main/README.md,False
+MINK-CODE-021,Open-R1 Codeforces,FAM-OPENR1-CODEFORCES,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/open-r1/codeforces/raw/main/README.md,False
+MINK-CODE-022,IBM Project CodeNet (Full Tarball),FAM-PROJECT-CODENET,NOT_ACQUIRED,,0,0,0,https://raw.githubusercontent.com/IBM/Project_CodeNet/main/README.md,False
+MINK-CODE-023,IBM/Project_CodeNet Tooling Repo,FAM-PROJECT-CODENET,ACQUIRED,MINK-CODE-023.clean.jsonl.gz,237,1313188,303083,https://raw.githubusercontent.com/IBM/Project_CodeNet/main/LICENSE,True
+MINK-CODE-024,TheFinAI/ibm-project-codenet (Gated HF Mirror) & iidai/codenet (1k subset),FAM-PROJECT-CODENET,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/TheFinAI/ibm-project-codenet/raw/main/README.md,False
+MINK-GEN-001,FineWeb-Edu (MICROCORE REV71-PT-001),FAM-FINEWEB-EDU,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu/raw/main/README.md,False
+MINK-GEN-002,Magicoder-OSS-Instruct-75K & Evol-Instruct-110K,FAM-MAGICODER,ACQUIRED,MINK-GEN-002.clean.jsonl.gz,75197,170703592,47450234,https://huggingface.co/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K/raw/main/README.md,True
+MINK-GEN-003,Code-Feedback (MICROCORE REV71-PO-004),FAM-CODE-FEEDBACK,ACQUIRED,MINK-GEN-003.clean.jsonl.gz,66383,391060514,106611919,https://huggingface.co/datasets/m-a-p/Code-Feedback/raw/main/README.md,True
+MINK-GEN-004,HelpSteer2 & HelpSteer3,FAM-NVIDIA-HELPSTEER,ACQUIRED,MINK-GEN-004.clean.jsonl.gz,87299,413513728,121236000,https://huggingface.co/datasets/nvidia/HelpSteer2/raw/main/README.md,True
+MINK-GEN-005,OpenAssistant oasst1 & oasst2,FAM-OPENASSISTANT,ACQUIRED,MINK-GEN-005.clean.jsonl.gz,276911,108241609,53203340,https://huggingface.co/datasets/OpenAssistant/oasst1/raw/main/README.md,True
+MINK-GEN-006,AI2 Dolmino-Mix-1124,FAM-AI2-MIXES,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/allenai/dolmino-mix-1124/raw/main/README.md,False
+MINK-GEN-007,AI2 OLMo-Mix-1124 & Tulu-3-SFT-Mixture,FAM-AI2-MIXES,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/allenai/olmo-mix-1124/raw/main/README.md,False
+MINK-GEN-008,AI2 Dolma (MICROCORE Rejected Re-eval),FAM-AI2-DOLMA,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/allenai/dolma/raw/main/README.md,False
+MINK-GEN-009,AllenAI C4 (MICROCORE Rejected),FAM-AI2-C4,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/allenai/c4/raw/main/README.md,False
+MINK-GEN-010,FineWeb Raw (MICROCORE Rejected),FAM-FINEWEB-RAW,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/HuggingFaceFW/fineweb/raw/main/README.md,False
+MINK-GEN-011,The Pile (MICROCORE Rejected),FAM-ELEUTHER-PILE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/EleutherAI/the_pile/raw/main/README.md,False
+MINK-GEN-012,RedPajama-Data-V2 (MICROCORE Rejected),FAM-REDPAJAMA-V2,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/togethercomputer/RedPajama-Data-V2/raw/main/README.md,False
+MINK-GEN-013,Wikimedia Wikipedia,FAM-WIKIPEDIA,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/wikimedia/wikipedia/raw/main/README.md,False
+MINK-GEN-014,StackExchange Preferences (MICROCORE Rejected Re-eval),FAM-STACKEXCHANGE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/HuggingFaceH4/stack-exchange-preferences/raw/main/README.md,False
+MINK-GEN-015,UltraFeedback (MICROCORE Unverified),FAM-ULTRAFEEDBACK,ACQUIRED,MINK-GEN-015.clean.jsonl.gz,63952,350414705,108606535,https://huggingface.co/datasets/openbmb/UltraFeedback/raw/main/README.md,True
+MINK-GEN-016,SlimOrca (MICROCORE Unverified),FAM-SLIMORCA,ACQUIRED,MINK-GEN-016.clean.jsonl.gz,517977,902342723,327023332,https://huggingface.co/datasets/Open-Orca/SlimOrca/raw/main/README.md,True
+MINK-GEN-017,Evol-Instruct-Code-80k-v1,FAM-EVOL-INSTRUCT-CODE-NC,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nickrosh/Evol-Instruct-Code-80k-v1/raw/main/README.md,False
+MINK-GEN-018,LMSYS-Chat-1M (Gated),FAM-LMSYS-CHAT,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/lmsys/lmsys-chat-1m/raw/main/README.md,False
+MINK-GEN-019,Salesforce xLAM Function Calling 60K (Gated),FAM-XLAM-FC,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k/raw/main/README.md,False
+MINK-GEN-020,SmolTalk & SmolTalk2,FAM-SMOLTALK,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/HuggingFaceTB/smoltalk/raw/main/README.md,False
+MINK-GEN-021,PrimeIntellect Verifiable Coding Problems (SYNTHETIC-1),FAM-PRIMEINTELLECT-SYNTH1,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/PrimeIntellect/verifiable-coding-problems/raw/main/README.md,False
+MINK-GEN-022,OpenHermes-2.5,FAM-OPENHERMES-25,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/teknium/OpenHermes-2.5/raw/main/README.md,False
+MINK-GEN-023,CodeParrot github-code & code_search_net & proof-pile-2,FAM-LEGACY-CODE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/codeparrot/github-code/raw/main/README.md,False
+MINK-LOCAL-001,MINK Local Licensed Source Corpus,FAM-MINK-LOCAL-SEED,ACQUIRED,MINK-LOCAL-001.clean.jsonl.gz,8,670471,153389,D:\code\mink\tokenizer\corpus\licensed\fetch_manifest.json,True
+MINK-LOCAL-002,MINK Local Technical Fixture,FAM-MINK-FIXTURE,NOT_ACQUIRED,,0,0,0,D:\code\mink\tokenizer\reports\mission_c_inventory\inventory_summary.md,False
+MINK-LOW-001,LLM4Binary/decompile-bench,FAM-LLM4BINARY,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/LLM4Binary/decompile-bench/raw/main/README.md,False
+MINK-LOW-002,LLM4Binary/decompile-ghidra-100k,FAM-LLM4BINARY,ACQUIRED,MINK-LOW-002.clean.jsonl.gz,56825,48488356,10148249,https://huggingface.co/datasets/LLM4Binary/decompile-ghidra-100k/raw/main/README.md,True
+MINK-LOW-003,mjbommar/binary-30k,FAM-MJBOMMAR-BINARY,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/mjbommar/binary-30k/raw/main/README.md,False
+MINK-LOW-004,NickIBrody/x86-asm-instructions-23k,FAM-NICKIBRODY-X86,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/NickIBrody/x86-asm-instructions-23k/raw/main/README.md,False
+MINK-LOW-005,MegaBites-AI/Windows-powershell & RevoGen/powershell-compat,FAM-POWERSHELL-CORE,ACQUIRED,MINK-LOW-005.clean.jsonl.gz,4316,40564591,6391328,https://huggingface.co/datasets/MegaBites-AI/Windows-powershell/raw/main/README.md,True
+MINK-LOW-006,NickIBrody/powershell-code-corpus,FAM-POWERSHELL-GITHUB,ACQUIRED,MINK-LOW-006.clean.jsonl.gz,4517,36116924,4719696,https://huggingface.co/datasets/NickIBrody/powershell-code-corpus/raw/main/README.md,True
+MINK-LOW-007,InterCode-ALFA / NL2SH-ALFA,FAM-INTERCODE-ALFA,ACQUIRED,MINK-LOW-007.clean.jsonl.gz,38447,2970787,2545743,https://raw.githubusercontent.com/westenfelder/InterCode-ALFA/main/LICENSE,True
+MINK-LOW-008,"Linux Command Datasets (mecha-org, manpages, linux_man_pages_library, bash-commands, nl2bash-custom)",FAM-LINUX-CLI-STATIC,ACQUIRED,MINK-LOW-008.clean.jsonl.gz,28631,55420065,18088825,https://huggingface.co/datasets/mecha-org/linux-command-dataset/raw/main/README.md,True
+MINK-LOW-009,Muni.cz Shell Commands Dataset,FAM-MUNICZ-SHELL,ACQUIRED,MINK-LOW-009.clean.jsonl.gz,275,1451925,255072,https://zenodo.org/api/records/8136017,True
+MINK-LOW-010,Linux Kernel Bugfixes Diffs,FAM-LINUX-KERNEL-DIFFS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/switlydev/linux-kernel-bugfixes-diffs/raw/main/README.md,False
+MINK-LOW-011,Linux Kernel Commits AI-Reason Instruct,FAM-LINUX-KERNEL-DIFFS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/ewedubs/linux-kernel-commits-aireason-instruct/raw/main/README.md,False
+MINK-LOW-012,KernelLLM-1,FAM-KERNELLLM,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/frisk2137/KernelLLM-1/raw/main/README.md,False
+MINK-SCI-001,Common Pile: ArXiv Papers (Openly Licensed),FAM-COMMONPILE-ARXIV,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/common-pile/arxiv_papers_filtered/raw/main/README.md,False
+MINK-SCI-002,Common Pile: PeS2o (Openly Licensed STEM),FAM-COMMONPILE-PES2O,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/common-pile/peS2o_filtered/raw/main/README.md,False
+MINK-SCI-003,Common Pile: PubMed Central Openly Licensed,FAM-COMMONPILE-PUBMED,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/common-pile/pubmed_filtered/raw/main/README.md,False
+MINK-SCI-004,HPC-Instruct,FAM-HPC-INSTRUCT,ACQUIRED,MINK-SCI-004.clean.jsonl.gz,121430,161544321,51727769,https://huggingface.co/datasets/hpcgroup/hpc-instruct/raw/main/README.md,True
+MINK-SCI-005,HPC Fortran-to-C++,FAM-HPC-FORTRAN-CPP,ACQUIRED,MINK-SCI-005.clean.jsonl.gz,313,637654,128681,https://huggingface.co/datasets/HPC-Forran2Cpp/HPC_Fortran_CPP/raw/main/README.md,True
+MINK-SCI-006,NVIDIA OpenScienceReasoning-2,FAM-NVIDIA-OPENSCIENCE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/OpenScienceReasoning-2/raw/main/README.md,False
+MINK-SCI-007,OpenSciReasoning Chemistry 20K,FAM-TERRY-CHEM,ACQUIRED,MINK-SCI-007.clean.jsonl.gz,40819,280822779,74974181,https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Chemistry-20K/raw/main/README.md,True
+MINK-SCI-008,Deep-Principle Computational Chemistry,FAM-DEEPPRINCIPLE-CHEM,ACQUIRED,MINK-SCI-008.clean.jsonl.gz,271,408126,117855,https://huggingface.co/datasets/deep-principle/science_chemistry/raw/main/README.md,True
+MINK-SCI-009,Computational Physics Corpus,FAM-COMP-PHYSICS,ACQUIRED,MINK-SCI-009.clean.jsonl.gz,105,1498054,316834,https://huggingface.co/datasets/introvoyz041/Computational-physics/raw/main/README.md,True
+MINK-SCI-010,Greengenes Computational Genomics,FAM-GREENGENES,ACQUIRED,MINK-SCI-010.clean.jsonl.gz,0,0,57,https://huggingface.co/datasets/systems-genomics-lab/greengenes/raw/main/README.md,True
+MINK-SCI-011,NVIDIA OpenMathReasoning,FAM-NVIDIA-OPENMATH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/OpenMathReasoning/raw/main/README.md,False
+MINK-SCI-012,NVIDIA OpenMathInstruct-2,FAM-NVIDIA-OPENMATH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/nvidia/OpenMathInstruct-2/raw/main/README.md,False
+MINK-SCI-013,Open-R1 Math 220K,FAM-NUMINA-MATH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/raw/main/README.md,False
+MINK-SCI-014,NuminaMath-CoT & NuminaMath-1.5,FAM-NUMINA-MATH,ACQUIRED,MINK-SCI-014.clean.jsonl.gz,1748909,2307287558,776165325,https://huggingface.co/datasets/project-numina/NuminaMath-CoT/raw/main/README.md,True
+MINK-SCI-015,HuggingFaceTB FineMath,FAM-FINEMATH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/HuggingFaceTB/finemath/raw/main/README.md,False
+MINK-SCI-016,OpenWebMath,FAM-OPENWEBMATH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/open-web-math/open-web-math/raw/main/README.md,False
+MINK-SCI-017,SciCode Benchmark & akshathmangudi/SciCode,FAM-SCICODE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/SciCode1/SciCode/raw/main/README.md,False
+MINK-SCI-018,SciCodePile (Domain-Code & Programming-Problems),FAM-SCICODEPILE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/SciCodePile/SciCode-Domain-Code/raw/main/README.md,False
+MINK-SCI-019,SWE-bench-Science (Unrestricted 96 vs Restricted 23),FAM-SWEBENCH-SCIENCE,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/OpenMOSS-Team/SWE-bench-Science/raw/main/README.md,False
+MINK-SCI-020,PDEBench Simulation Data (DaRUS / HuggingFace),FAM-PDEBENCH,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/pdebench/Burgers/raw/main/README.md,False
+MINK-SCI-021,pdebench/PDEBench Simulation Code Repo,FAM-PDEBENCH,ACQUIRED,MINK-SCI-021.clean.jsonl.gz,234,712839,126582,https://raw.githubusercontent.com/pdebench/PDEBench/main/LICENSE,True
+MINK-SCI-022,MPICodeCorpus / MPI-rical / MPI-rigen & HPCorpus,FAM-MPICODECORPUS,NOT_ACQUIRED,,0,0,0,https://api.github.com/repos/Scientific-Computing-Lab/MPI-rigen,False
+MINK-SCI-023,GenSLM (ramanathanlab/genslm),FAM-GENSLM,NOT_ACQUIRED,,0,0,0,NOT_AVAILABLE,False
+MINK-SCI-024,PubChem Bulk FTP Corpus,FAM-PUBCHEM,NOT_ACQUIRED,,0,0,0,https://ftp.ncbi.nlm.nih.gov/pubchem/README,False
+MINK-SCI-025,fastai/numerical-linear-algebra,FAM-FASTAI-NLA,ACQUIRED,MINK-SCI-025.clean.jsonl.gz,16,209459,68171,https://raw.githubusercontent.com/fastai/numerical-linear-algebra/master/LICENSE,True
+MINK-SCI-026,XekRung (arXiv:2605.00072),FAM-XEKRUNG,NOT_ACQUIRED,,0,0,0,NOT_AVAILABLE,False
+MINK-SEC-001,WitFoo Precinct6 Cybersecurity,FAM-WITFOO-PRECINCT6,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/witfoo/precinct6-cybersecurity/raw/main/README.md,False
+MINK-SEC-002,Trendyol Cybersecurity Instruction Tuning,FAM-TRENDYOL-CYBERSEC,ACQUIRED,MINK-SEC-002.clean.jsonl.gz,53201,192921484,40294977,https://huggingface.co/datasets/Trendyol/Trendyol-Cybersecurity-Instruction-Tuning-Dataset/raw/main/README.md,True
+MINK-SEC-003,Cybersecurity Dataset Fenrir v2.1,FAM-FENRIR-CYBERSEC,ACQUIRED,MINK-SEC-003.clean.jsonl.gz,46669,233632171,53527355,https://huggingface.co/datasets/AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1/raw/main/README.md,True
+MINK-SEC-004,CVE Vulnerability Catalogue (NVD),FAM-NVD-CVE,ACQUIRED,MINK-SEC-004.clean.jsonl.gz,433155,764988334,85234170,https://huggingface.co/datasets/samyakbayar/cve-vulnerability-catalogue/raw/main/README.md,True
+MINK-SEC-005,SecData Raw (Qwen PDF Candidate),FAM-SECDATA-RAW,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/deardaniel/secdata-raw/raw/main/README.md,False
+MINK-SEC-006,Primus-FineWeb (Gated),FAM-PRIMUS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/trendmicro-ailab/Primus-FineWeb/raw/main/README.md,False
+MINK-SEC-007,Primus-Seed (Gated),FAM-PRIMUS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/trendmicro-ailab/Primus-Seed/raw/main/README.md,False
+MINK-SEC-008,Primus-Instruct & Primus-Reasoning (Gated),FAM-PRIMUS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/trendmicro-ailab/Primus-Instruct/raw/main/README.md,False
+MINK-SEC-009,trend-cybertron Primus Redirect Stubs (FineWeb/Instruct/Reasoning),FAM-PRIMUS,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/trend-cybertron/Primus-FineWeb/raw/main/README.md,False
+MINK-SEC-010,Loghub v1 & Loghub-2.0,FAM-LOGHUB,NOT_ACQUIRED,,0,0,0,https://zenodo.org/api/records/8275861,False
+MINK-SEC-011,AuditLogsBench (aanand300/auditlogsbench),FAM-AUDITLOGSBENCH,ACQUIRED,MINK-SEC-011.clean.jsonl.gz,114,589910,80118,https://raw.githubusercontent.com/aanand300/auditlogsbench/main/LICENSE,True
+MINK-SEC-012,Alias Robotics CAI Dataset,FAM-ALIAS-CAI,NOT_ACQUIRED,,0,0,0,NOT_AVAILABLE,False
+MINK-SEC-013,Vyber07/cyber-security (Gated),FAM-VYBER-CYBERSEC,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/Vyber07/cyber-security/raw/main/README.md,False
+MINK-SEC-014,Voidreaper2026/cybersec-master-dataset (Gated),FAM-VOIDREAPER-CYBERSEC,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/Voidreaper2026/cybersec-master-dataset/raw/main/README.md,False
+MINK-SEC-015,oi-uae/cyber-security (Gated),FAM-OIUAE-CYBERSEC,NOT_ACQUIRED,,0,0,0,https://huggingface.co/datasets/oi-uae/cyber-security/raw/main/README.md,False

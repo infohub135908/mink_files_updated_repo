@@ -1,0 +1,400 @@
+{
+  "schema": "mink_final_eligible_corpus_manifest/1",
+  "status": "BLOCKED_NO_ELIGIBLE_CORPUS",
+  "training_ready": false,
+  "generated_utc": "2026-12-06T00:00:00Z",
+  "gate_policy": "A record is tokenizer/training eligible only with approved licence, cleared privacy, cleared benchmark status, and a frozen production tokenizer. None of these gates is approved, so no record is eligible.",
+  "stages": {
+    "recovered_global_dedup": {
+      "datasets": 42,
+      "records": 6973883,
+      "utf8_bytes": 44592208994,
+      "status": "VERIFIED_RECOVERY_ARTIFACT_NOT_APPROVED_TRAINING_CORPUS"
+    },
+    "license_filtered": {
+      "datasets": 41,
+      "records": 6973861,
+      "utf8_bytes": 44591876066,
+      "excluded_records": 22,
+      "excluded_bytes": 332928,
+      "excluded_datasets": 1,
+      "status": "FILTERS_APPLIED_PENDING_HUMAN_APPROVAL"
+    },
+    "privacy_cleared": {
+      "datasets": 0,
+      "records": 0,
+      "utf8_bytes": 0,
+      "contextual_scan_datasets_completed": 42,
+      "contextual_scan_records_completed": 6973883,
+      "contextual_scan_flagged": 615224,
+      "status": "PENDING_POLICY_APPROVAL_AND_FULL_SCAN_COMPLETION"
+    },
+    "benchmark_cleared": {
+      "datasets": 0,
+      "records": 0,
+      "utf8_bytes": 0,
+      "strong_eval_records_held": 7257,
+      "status": "PENDING_AUTHORITATIVE_EVAL_MANIFEST"
+    },
+    "tokenizer_training_allowlist": {
+      "datasets": 0,
+      "records": 0,
+      "utf8_bytes": 0,
+      "status": "EMPTY_NO_APPROVED_PRIVACY_BENCHMARK_CLEARED_DATA"
+    },
+    "final_training_allowlist": {
+      "datasets": 0,
+      "records": 0,
+      "utf8_bytes": 0,
+      "mink_tokens": null,
+      "token_status": "NOT_MEASURED",
+      "status": "EMPTY_BLOCKED"
+    }
+  },
+  "accepted_datasets": 0,
+  "candidate_accounting": {
+    "candidates": 130,
+    "accepted": 0,
+    "excluded_from_corpus": 46,
+    "held": 84,
+    "reconciles_130": true
+  },
+  "per_dataset_license_stage": [
+    {
+      "dataset_id": "MINK-AG-002",
+      "recovered_records": 67075,
+      "recovered_bytes": 16180457603,
+      "license_filtered_records": 67075,
+      "license_filtered_bytes": 16180457603,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-003",
+      "recovered_records": 79979,
+      "recovered_bytes": 4465302299,
+      "license_filtered_records": 79979,
+      "license_filtered_bytes": 4465302299,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-004",
+      "recovered_records": 6653,
+      "recovered_bytes": 4672898039,
+      "license_filtered_records": 6653,
+      "license_filtered_bytes": 4672898039,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-005",
+      "recovered_records": 31885,
+      "recovered_bytes": 259674558,
+      "license_filtered_records": 31885,
+      "license_filtered_bytes": 259674558,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-009",
+      "recovered_records": 31109,
+      "recovered_bytes": 35617838,
+      "license_filtered_records": 31109,
+      "license_filtered_bytes": 35617838,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-011",
+      "recovered_records": 59099,
+      "recovered_bytes": 145306199,
+      "license_filtered_records": 59099,
+      "license_filtered_bytes": 145306199,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-013",
+      "recovered_records": 239,
+      "recovered_bytes": 86294354,
+      "license_filtered_records": 239,
+      "license_filtered_bytes": 86294354,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-014",
+      "recovered_records": 75498,
+      "recovered_bytes": 261151903,
+      "license_filtered_records": 75498,
+      "license_filtered_bytes": 261151903,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-017",
+      "recovered_records": 4578,
+      "recovered_bytes": 101281750,
+      "license_filtered_records": 4578,
+      "license_filtered_bytes": 101281750,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-AG-019",
+      "recovered_records": 2929,
+      "recovered_bytes": 49542573,
+      "license_filtered_records": 2929,
+      "license_filtered_bytes": 49542573,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-CODE-003",
+      "recovered_records": 1672283,
+      "recovered_bytes": 4513959459,
+      "license_filtered_records": 1672283,
+      "license_filtered_bytes": 4513959459,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-CODE-005",
+      "recovered_records": 655,
+      "recovered_bytes": 11324787,
+      "license_filtered_records": 655,
+      "license_filtered_bytes": 11324787,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-CODE-006",
+      "recovered_records": 216152,
+      "recovered_bytes": 5291647484,
+      "license_filtered_records": 216152,
+      "license_filtered_bytes": 5291647484,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-CODE-015",
+      "recovered_records": 435061,
+      "recovered_bytes": 1070889353,
+      "license_filtered_records": 435061,
+      "license_filtered_bytes": 1070889353,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-CODE-019",
+      "recovered_records": 624477,
+      "recovered_bytes": 978334928,
+      "license_filtered_records": 624477,
+      "license_filtered_bytes": 978334928,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-CODE-023",
+      "recovered_records": 237,
+      "recovered_bytes": 1313188,
+      "license_filtered_records": 237,
+      "license_filtered_bytes": 1313188,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-GEN-002",
+      "recovered_records": 75197,
+      "recovered_bytes": 170703592,
+      "license_filtered_records": 75197,
+      "license_filtered_bytes": 170703592,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-GEN-003",
+      "recovered_records": 66383,
+      "recovered_bytes": 391060514,
+      "license_filtered_records": 66383,
+      "license_filtered_bytes": 391060514,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-GEN-004",
+      "recovered_records": 87299,
+      "recovered_bytes": 413513728,
+      "license_filtered_records": 87299,
+      "license_filtered_bytes": 413513728,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-GEN-005",
+      "recovered_records": 276911,
+      "recovered_bytes": 108241609,
+      "license_filtered_records": 276911,
+      "license_filtered_bytes": 108241609,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-GEN-015",
+      "recovered_records": 63952,
+      "recovered_bytes": 350414705,
+      "license_filtered_records": 63952,
+      "license_filtered_bytes": 350414705,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-GEN-016",
+      "recovered_records": 517977,
+      "recovered_bytes": 902342723,
+      "license_filtered_records": 517977,
+      "license_filtered_bytes": 902342723,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-LOCAL-001",
+      "recovered_records": 8,
+      "recovered_bytes": 670471,
+      "license_filtered_records": 8,
+      "license_filtered_bytes": 670471,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-LOW-002",
+      "recovered_records": 56825,
+      "recovered_bytes": 48488356,
+      "license_filtered_records": 56825,
+      "license_filtered_bytes": 48488356,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-LOW-005",
+      "recovered_records": 4316,
+      "recovered_bytes": 40564591,
+      "license_filtered_records": 4316,
+      "license_filtered_bytes": 40564591,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-LOW-006",
+      "recovered_records": 4517,
+      "recovered_bytes": 36116924,
+      "license_filtered_records": 4517,
+      "license_filtered_bytes": 36116924,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-LOW-007",
+      "recovered_records": 38447,
+      "recovered_bytes": 2970787,
+      "license_filtered_records": 38447,
+      "license_filtered_bytes": 2970787,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-LOW-008",
+      "recovered_records": 28631,
+      "recovered_bytes": 55420065,
+      "license_filtered_records": 28631,
+      "license_filtered_bytes": 55420065,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-LOW-009",
+      "recovered_records": 275,
+      "recovered_bytes": 1451925,
+      "license_filtered_records": 275,
+      "license_filtered_bytes": 1451925,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SCI-004",
+      "recovered_records": 121430,
+      "recovered_bytes": 161544321,
+      "license_filtered_records": 121430,
+      "license_filtered_bytes": 161544321,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SCI-005",
+      "recovered_records": 313,
+      "recovered_bytes": 637654,
+      "license_filtered_records": 313,
+      "license_filtered_bytes": 637654,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SCI-007",
+      "recovered_records": 40819,
+      "recovered_bytes": 280822779,
+      "license_filtered_records": 40819,
+      "license_filtered_bytes": 280822779,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SCI-008",
+      "recovered_records": 271,
+      "recovered_bytes": 408126,
+      "license_filtered_records": 271,
+      "license_filtered_bytes": 408126,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SCI-009",
+      "recovered_records": 105,
+      "recovered_bytes": 1498054,
+      "license_filtered_records": 105,
+      "license_filtered_bytes": 1498054,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SCI-010",
+      "recovered_records": 0,
+      "recovered_bytes": 0,
+      "license_filtered_records": 0,
+      "license_filtered_bytes": 0,
+      "note": "Unsupported biological sequence; 0 records."
+    },
+    {
+      "dataset_id": "MINK-SCI-014",
+      "recovered_records": 1748909,
+      "recovered_bytes": 2307287558,
+      "license_filtered_records": 1748909,
+      "license_filtered_bytes": 2307287558,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SCI-021",
+      "recovered_records": 234,
+      "recovered_bytes": 712839,
+      "license_filtered_records": 212,
+      "license_filtered_bytes": 379911,
+      "note": "22 noncommercial/licence/unmapped records excluded."
+    },
+    {
+      "dataset_id": "MINK-SCI-025",
+      "recovered_records": 16,
+      "recovered_bytes": 209459,
+      "license_filtered_records": 16,
+      "license_filtered_bytes": 209459,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SEC-002",
+      "recovered_records": 53201,
+      "recovered_bytes": 192921484,
+      "license_filtered_records": 53201,
+      "license_filtered_bytes": 192921484,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SEC-003",
+      "recovered_records": 46669,
+      "recovered_bytes": 233632171,
+      "license_filtered_records": 46669,
+      "license_filtered_bytes": 233632171,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SEC-004",
+      "recovered_records": 433155,
+      "recovered_bytes": 764988334,
+      "license_filtered_records": 433155,
+      "license_filtered_bytes": 764988334,
+      "note": "No source-level licence exclusion required."
+    },
+    {
+      "dataset_id": "MINK-SEC-011",
+      "recovered_records": 114,
+      "recovered_bytes": 589910,
+      "license_filtered_records": 114,
+      "license_filtered_bytes": 589910,
+      "note": "No source-level licence exclusion required."
+    }
+  ]
+}

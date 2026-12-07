@@ -1,0 +1,23 @@
+{
+  "schema": "mink_licensing_final/1",
+  "candidates": 130,
+  "final_status_counts": {
+    "EXCLUDED": 26,
+    "HELD_PENDING_APPROVAL": 83,
+    "NOT_ACQUIRED": 20,
+    "HELD_UNSUPPORTED": 1
+  },
+  "accepted": 0,
+  "excluded_from_corpus": 46,
+  "held": 84,
+  "acquired": 42,
+  "evidence_files": 109,
+  "evidence_verified": 109,
+  "evidence_missing_or_mismatched": [],
+  "filtered_sources": [
+    "MINK-LOCAL-001",
+    "MINK-LOW-006",
+    "MINK-SCI-021"
+  ],
+  "no_approval_inferred": true
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "mink_model_tokenizer_contract/1",
+  "generated_utc": "2026-12-06T15:57:56Z",
+  "status": "CONTRACT_VIOLATION_PERSISTS",
+  "model_contract": {
+    "model_vocab_size": 48000,
+    "model_params_313m": 313467904,
+    "model_params_41m": 41103872,
+    "actual_params_313m": 313467904,
+    "actual_params_41m": 41103872,
+    "params_match_313m": true,
+    "params_match_41m": true,
+    "special_token_contract": {
+      "PAD": 0,
+      "BOS": 1,
+      "EOS": 2,
+      "byte_range": [
+        3,
+        258
+      ]
+    },
+    "tied_embeddings": true,
+    "production_tokenizer_exists": false,
+    "production_tokenizer_vocab": null,
+    "production_tokenizer_sha256": null,
+    "vocab_match": false,
+    "blockers": [
+      "No production tokenizer trained; all artifacts are synthetic vocab 512."
+    ]
+  },
+  "tokenizer_artifacts": {
+    "byte_bpe_synthetic_v512.json": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\..\\mission_c_final_closeout_20261206\\source_snapshot\\tokenizer\\artifacts\\byte_bpe_synthetic_v512.json",
+      "vocab_size": null,
+      "sha256": "12ac4febc9c17ab04f0b24b06757fc594cb656641c145139c0c0376956d18fd0"
+    },
+    "mink_hbt_synthetic_v512.json": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\..\\mission_c_final_closeout_20261206\\source_snapshot\\tokenizer\\artifacts\\mink_hbt_synthetic_v512.json",
+      "vocab_size": null,
+      "sha256": "1555b39ca0a9a51ed6e8b7d0303a68174a086c502e027a47a78e4655f8db9f5a"
+    },
+    "mission_b_synthetic_v512.json": {
+      "path": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206\\..\\mission_c_final_closeout_20261206\\source_snapshot\\tokenizer\\artifacts\\mission_b_synthetic_v512.json",
+      "vocab_size": null,
+      "sha256": "dd6852bb07f6cd847b5cce6c9cd4bf7d6675a3c6cc51640e7ab378e1878440ea"
+    }
+  },
+  "integration_test": {
+    "test_vocab": 512,
+    "loss_equivalence": true,
+    "grad_equivalence": true,
+    "tied_embedding_preserved": true,
+    "loss_std": 32.11053466796875,
+    "loss_chunked": 32.11053466796875,
+    "note": "Small CPU integration test only; not a full training run."
+  },
+  "tokenizer_correctness": {
+    "contract_checks_total": 34,
+    "contract_checks_passed": 34,
+    "checks": [
+      "special token ids PAD=0/BOS=1/EOS=2",
+      "byte ids 3..258",
+      "byte-exact round-trip UTF-8, CJK, emoji, control, invalid UTF-8",
+      "empty input and 5000-char input",
+      "literal special spelling does not become control id",
+      "allowed_special honoured",
+      "in-process determinism",
+      "serialization round-trip and deterministic hash"
+    ],
+    "artifact_tested": "byte_bpe_synthetic_v512.json",
+    "artifact_sha256": "12ac4febc9c17ab04f0b24b06757fc594cb656641c145139c0c0376956d18fd0"
+  },
+  "requires_production_tokenizer": true,
+  "approval_gate": "A-08"
+}

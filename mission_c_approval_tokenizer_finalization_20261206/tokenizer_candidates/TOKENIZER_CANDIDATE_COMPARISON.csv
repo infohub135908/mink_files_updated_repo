@@ -1,0 +1,13 @@
+candidate,algorithm,vocab_size,status,corpus,bytes_per_token,tokens_per_byte,merge_utilisation,heldout_gap_pct,encode_bytes_per_second,eligible_for_production,note,evidence,tokenizer_sha256,training_seconds
+mink_byte_bpe_v8192,byte_bpe,8192,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_bpe_v16384,byte_bpe,16384,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_bpe_v24576,byte_bpe,24576,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_bpe_v32768,byte_bpe,32768,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_bpe_v48000,byte_bpe,48000,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_unigram_v8192,byte_unigram,8192,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_unigram_v16384,byte_unigram,16384,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_unigram_v24576,byte_unigram,24576,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_unigram_v32768,byte_unigram,32768,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_unigram_v48000,byte_unigram,48000,NOT_RUN_ELIGIBLE_CORPUS_ABSENT,NONE,0.0,0.0,0.0,0.0,0.0,NO,No approved eligible corpus; legal/privacy/benchmark gates open.,,,0.0
+mink_byte_bpe_v8192,byte_bpe,8192,MEASURED_REAL_CORPUS_B3,"pooled_clean (403,607 B)",3.3592,0.14662,0.436,1.03,0.0,NO,Prior B.3 real-corpus measurement reused; not retrained in this mission.,MINK_TOKENIZER_VOCABULARY_RESEARCH.md / b3_vocab_sweep.csv,,0.0
+mink_byte_bpe_v16384,byte_bpe,16384,MEASURED_REAL_CORPUS_B3,"pooled_clean (403,607 B)",3.6362,0.13052,0.264,0.87,0.0,NO,Prior B.3 real-corpus measurement reused; not retrained in this mission.,MINK_TOKENIZER_VOCABULARY_RESEARCH.md / b3_vocab_sweep.csv,,0.0

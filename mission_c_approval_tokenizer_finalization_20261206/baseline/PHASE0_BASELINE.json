@@ -1,0 +1,161 @@
+{
+  "schema": "mink_phase0_baseline/1",
+  "generated_utc": "2026-12-06T15:32:15Z",
+  "workspace": "D:\\mink_research\\mink_corpus_approval_tokenizer_finalization_20261206",
+  "source_closeout": "D:\\mink_research\\mission_c_final_closeout_20261206",
+  "closeout_manifest": {
+    "entries": 51,
+    "mismatches": []
+  },
+  "production_clean": {
+    "files": 42,
+    "verified": 42,
+    "bytes": 10133520524,
+    "mismatches": [],
+    "expected_files": 42
+  },
+  "git": {
+    "branch": "main",
+    "head": "08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc",
+    "porcelain_lines": 119,
+    "mission_branch_head": "441e72a34698fc3662322ac7d1bbd925a348f944",
+    "upstream": "origin/main (recorded)"
+  },
+  "tokenizer_source_tree": [
+    {
+      "path": "__init__.py",
+      "bytes": 1152,
+      "sha256": "f8397e4dac5f9293fe34e90ecd827f48498eda607a5fda77140761cb10696f8e"
+    },
+    {
+      "path": "bpe.py",
+      "bytes": 13717,
+      "sha256": "f34f8370e5385265b85eade6e0030e7e5ae4753174a85fbf3a32317da4893c7d"
+    },
+    {
+      "path": "bpe_fast.py",
+      "bytes": 2747,
+      "sha256": "14f41e0684596a4ebc4d6bc58b14171c9693c52d9b3eaae9bd0e9a2920ed772d"
+    },
+    {
+      "path": "bpe_train_compact.py",
+      "bytes": 12053,
+      "sha256": "8a4dea0e1cbea1a0b4ae5c98748a9bebfa173fb2ab50c1bc047291e76deacd33"
+    },
+    {
+      "path": "bpe_train_fast.py",
+      "bytes": 6840,
+      "sha256": "87630d5193f9fe853a881a3109102289edf8a27cc69c5f92afa1abc120186303"
+    },
+    {
+      "path": "bpe_train_packed.py",
+      "bytes": 12793,
+      "sha256": "7a51105b379b3e40074fb9c56fb1df92b034857c440343279b1e12c991b88a2e"
+    },
+    {
+      "path": "hybrid.py",
+      "bytes": 2495,
+      "sha256": "1c61f922aead2c017c6adc263006a7177e351592fc9235bb4eafe2790f3f7bbf"
+    },
+    {
+      "path": "serialization.py",
+      "bytes": 668,
+      "sha256": "34c5cdba40f6047b5c21eab09eac5f99292118f2c047e60fe687b5fce88e1c97"
+    },
+    {
+      "path": "storage.py",
+      "bytes": 7134,
+      "sha256": "3ac39c85e50b50b06e7fd45a15d4f154dccd6cd58cac30e889d95524d9b3ebc2"
+    },
+    {
+      "path": "streaming.py",
+      "bytes": 55920,
+      "sha256": "b6d51f3fe37008c8d18169484278550ad47008b6f3c07794937313778c4cbc63"
+    },
+    {
+      "path": "training.py",
+      "bytes": 26648,
+      "sha256": "a170e034fd0f6bcf6a731ac4ab09a85552f8cfd5fdf4208ce210fc57a87ca851"
+    },
+    {
+      "path": "unigram.py",
+      "bytes": 5777,
+      "sha256": "e49c24835866832ef219343f9ae3f7d673fe84b14118060d19d3d0fb6389edef"
+    },
+    {
+      "path": "unigram_fast.py",
+      "bytes": 1218,
+      "sha256": "68dc75e2072106094f32ee56088d62f52a985d774db8c6056793d20d99705d85"
+    },
+    {
+      "path": "__pycache__/__init__.cpython-314.pyc",
+      "bytes": 1138,
+      "sha256": "14dac35422fdcddb0a161b547f5d2a41ccf46b8adc707802f57131c0de004752"
+    },
+    {
+      "path": "__pycache__/bpe.cpython-314.pyc",
+      "bytes": 26042,
+      "sha256": "f4cebc00e630d0b099d89c2cbfe2e8c3e9469eff9ee1a5e95e4065464396d294"
+    },
+    {
+      "path": "__pycache__/bpe_fast.cpython-314.pyc",
+      "bytes": 5232,
+      "sha256": "98d8a69553a078656a33a44d7a8c770a7e33092b9eb163450cc63d35823bfaf9"
+    },
+    {
+      "path": "__pycache__/bpe_train_compact.cpython-314.pyc",
+      "bytes": 20317,
+      "sha256": "482d67cc2d2252c3689bf5e577229bcc7a619500be8d8a5637e3622a5a73abdd"
+    },
+    {
+      "path": "__pycache__/bpe_train_fast.cpython-314.pyc",
+      "bytes": 12989,
+      "sha256": "b50cb082a715ea107b8771462f8d8c61161092e9937792d288730beb1b2bb73b"
+    },
+    {
+      "path": "__pycache__/bpe_train_packed.cpython-314.pyc",
+      "bytes": 18763,
+      "sha256": "90ee9df77711e76370bd389f972a6619f8eaefc7a4888a8b56187b641a2d19f5"
+    },
+    {
+      "path": "__pycache__/hybrid.cpython-314.pyc",
+      "bytes": 5124,
+      "sha256": "ac242ce612de42685876e6a9411c73102ae80e9c277e13e982c434f38e00062b"
+    },
+    {
+      "path": "__pycache__/serialization.cpython-314.pyc",
+      "bytes": 1355,
+      "sha256": "b710cdf7f71357835aa0081faa048180045b00b853e8769fdfd4e8cca2c9e500"
+    },
+    {
+      "path": "__pycache__/storage.cpython-314.pyc",
+      "bytes": 15365,
+      "sha256": "4c267a57861599a0a8f5d7b68ba0dffca07f91305f80d7d324400b8915576fdf"
+    },
+    {
+      "path": "__pycache__/streaming.cpython-314.pyc",
+      "bytes": 94045,
+      "sha256": "df4f6f2f70983160fce53c39e8c2ffecf3e342e7428473ed3bfea3fe5ab1361a"
+    },
+    {
+      "path": "__pycache__/training.cpython-314.pyc",
+      "bytes": 43997,
+      "sha256": "ff6c5a8ebb9b54aa1fadaeed2876aeb1fe76e996ec94dff83083709772758cb4"
+    },
+    {
+      "path": "__pycache__/unigram.cpython-314.pyc",
+      "bytes": 12358,
+      "sha256": "35e8bbb4001e1fca4732ee617fae0e80ed0b17fd64e49945181310bd5c046de1"
+    },
+    {
+      "path": "__pycache__/unigram_fast.cpython-314.pyc",
+      "bytes": 2961,
+      "sha256": "432087dc28dfd8e99d9334f552aaa3870aef1c374e485821f08faebfd6b46ccc"
+    }
+  ],
+  "gqa_model": {
+    "path": "D:\\code\\mink\\mink_final_validation\\src\\gqa_model.py",
+    "sha256": "09cd0e452b85cf2bcb725036c0e069bcb81e1c8277282488aa87c5774a2d7c00"
+  },
+  "seconds": 51.9
+}

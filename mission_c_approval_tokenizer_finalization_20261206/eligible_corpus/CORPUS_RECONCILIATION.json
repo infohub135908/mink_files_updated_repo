@@ -1,0 +1,21 @@
+{
+  "schema": "mink_corpus_reconciliation/1",
+  "candidate_total": 130,
+  "accepted": 0,
+  "excluded_from_corpus": 46,
+  "held": 84,
+  "arithmetic": "0 + 46 + 84 = 130",
+  "reconciled": true,
+  "acquired_datasets": 42,
+  "non_empty_datasets": 41,
+  "unsupported_datasets": 1,
+  "recovered_records": 6973883,
+  "recovered_bytes": 44592208994,
+  "license_filtered_records": 6973861,
+  "license_filtered_bytes": 44591876066,
+  "final_eligible_records": 0,
+  "final_eligible_bytes": 0,
+  "final_mink_tokens": null,
+  "final_token_status": "NOT_MEASURED",
+  "strong_eval_held": 7257
+}

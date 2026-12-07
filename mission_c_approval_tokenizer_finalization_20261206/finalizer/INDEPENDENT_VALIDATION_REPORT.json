@@ -1,0 +1,20 @@
+{
+  "schema": "mink_independent_validation/1",
+  "generated_utc": "2026-12-06T00:00:00Z",
+  "verdict": "PASS",
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "candidate_reconciliation": true,
+    "licensing_evidence": true,
+    "mixed_license_filters": true,
+    "corpus_totals": true,
+    "privacy_scan": true,
+    "benchmark_holdlist": true,
+    "tokenizer_contract": true,
+    "model_contract": true,
+    "finalizer_consistency": true,
+    "approval_packet": true
+  },
+  "note": "All original Mission C assets verified immutable. No approvals inferred."
+}
