@@ -1,0 +1,27 @@
+{
+  "schema": "mink_approval_status_current/1",
+  "generated_date": "2026-12-07",
+  "source_release_commit": "1c5dd47",
+  "amendment_id": "AMENDMENT-001",
+  "status": "APPROVALS_IN_PROGRESS",
+  "approvals_completed": 1,
+  "approvals_total": 10,
+  "gates": {
+    "A-01": "PENDING",
+    "A-02": "PENDING",
+    "A-03": "PENDING",
+    "A-04": "PENDING",
+    "A-05": "APPROVED",
+    "A-06": "PENDING",
+    "A-07": "PENDING",
+    "A-08": "PENDING",
+    "A-09": "PENDING",
+    "A-10": "PENDING"
+  },
+  "training_authorized": false,
+  "training_allowlist_rows": 0,
+  "mink_tokens": "NOT_MEASURED",
+  "production_tokenizer_exists": false,
+  "approvals_inferred": false,
+  "note": "A-05 records the Project Owner's explicit approval to permanently exclude MINK-SCI-010 from the current MINK corpus. All other gates remain pending. This status overlay does not modify or supersede the immutable V2 evidence snapshot and does not authorize training."
+}
