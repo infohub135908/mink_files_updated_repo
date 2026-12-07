@@ -1,0 +1,45 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Python314\python.exe
+rootdir: D:\mink_research\mink_prism_total_redesign_20261207\tests
+plugins: anyio-4.14.1, platformdirs-4.13.7
+collecting ... collected 28 items
+
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\causality\test_strict_causality.py::test_future_token_perturbation_all_lengths[16] PASSED [  3%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\causality\test_strict_causality.py::test_future_token_perturbation_all_lengths[32] PASSED [  7%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\causality\test_strict_causality.py::test_future_token_perturbation_all_lengths[64] PASSED [ 10%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\causality\test_strict_causality.py::test_future_token_perturbation_all_lengths[128] PASSED [ 14%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\causality\test_strict_causality.py::test_future_token_perturbation_all_lengths[256] PASSED [ 17%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\causality\test_strict_causality.py::test_chunked_streaming_equivalence_and_chunk_causality PASSED [ 21%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\learning\test_learning_gates.py::test_overfit_tiny_fixed_dataset PASSED [ 25%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\learning\test_learning_gates.py::test_learns_delayed_copy_and_associative_retrieval_and_collision PASSED [ 28%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\learning\test_learning_gates.py::test_mink_tokenized_technical_lm_learns_and_generalizes PASSED [ 32%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\memory\test_memory_integrity.py::test_kram_write_read_overwrite_and_saturation PASSED [ 35%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\memory\test_memory_integrity.py::test_memory_independence_reset_and_serialization PASSED [ 39%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\numerical\test_numerical_stability.py::test_multi_seed_stability_8_layers[0] PASSED [ 42%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\numerical\test_numerical_stability.py::test_multi_seed_stability_8_layers[1] PASSED [ 46%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\numerical\test_numerical_stability.py::test_multi_seed_stability_8_layers[2] PASSED [ 50%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\numerical\test_numerical_stability.py::test_bfloat16_cpu_forward_backward_stability PASSED [ 53%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\regression\test_regression.py::test_qk_norm_has_learnable_logit_scale_above_one PASSED [ 57%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\regression\test_regression.py::test_shared_kv_block_rejects_missing_shared_kv PASSED [ 60%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\regression\test_regression.py::test_key_ctx_streaming_boundary_matches_full_sequence PASSED [ 64%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\retrieval\test_synthetic_retrieval.py::test_retrieval_task_generators_and_praxis_forward_backward PASSED [ 67%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_parameter_counts_and_config_validation PASSED [ 71%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_forward_backward_and_optimizer_step PASSED [ 75%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_chunk_vs_sequential_kram_equivalence PASSED [ 78%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_sdpa_vs_math_parity_and_flash_fail_closed PASSED [ 82%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_chunked_loss_matches_standard PASSED [ 85%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_defensive_token_validation PASSED [ 89%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_batch_independence_across_sizes_and_lengths PASSED [ 92%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_checkpoint_save_sha256_and_restore_parity PASSED [ 96%]
+..\..\mink_research\mink_prism_total_redesign_20261207\tests\unit\test_basic_correctness.py::test_mink_tokenizer_adapter_readonly PASSED [100%]
+
+============================== warnings summary ===============================
+C:\Users\user\AppData\Roaming\Python\Python314\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\user\AppData\Roaming\Python\Python314\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 28 passed, 1 warning in 50.20s ========================

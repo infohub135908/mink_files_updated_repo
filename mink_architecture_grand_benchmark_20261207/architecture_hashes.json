@@ -1,0 +1,14 @@
+{
+  "praxis_v2": {
+    "path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_ix\\src\\praxis_v2.py",
+    "sha256": "f2f88bded4da5db4da8608d707181bee507b1f03dbbf66cd1340b48367977951"
+  },
+  "praxis_v3": {
+    "path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_x_v2\\src\\praxis_v3.py",
+    "sha256": "d1c32d8f604337029f85a6d4e4574edd884b093b4a963d65140c9b3185b50e79"
+  },
+  "gqa": {
+    "path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\baseline\\gqa_model.py",
+    "sha256": "09cd0e452b85cf2bcb725036c0e069bcb81e1c8277282488aa87c5774a2d7c00"
+  }
+}

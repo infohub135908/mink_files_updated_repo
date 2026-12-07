@@ -1,0 +1,4 @@
+{
+  "status": "INCOMPLETE",
+  "reason": "No authorized common five-contestant training/evaluation manifest was available. Existing local fixture provenance is only exercised in frozen baseline tests."
+}

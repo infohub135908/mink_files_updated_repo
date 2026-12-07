@@ -1,0 +1,346 @@
+{
+  "mink_head": "08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc",
+  "mink_porcelain_count": 119,
+  "files": [
+    {
+      "path": "src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/baseline/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/baseline/gqa_model.py",
+      "bytes": 6352,
+      "sha256": "09cd0e452b85cf2bcb725036c0e069bcb81e1c8277282488aa87c5774a2d7c00"
+    },
+    {
+      "path": "src/baseline/retrieval_tasks.py",
+      "bytes": 6233,
+      "sha256": "5be4109e8081833554edaf7367691eaaf889012a2dea94196e74c56ad99ccc56"
+    },
+    {
+      "path": "src/memory/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/memory/praxis_blocks.py",
+      "bytes": 11406,
+      "sha256": "678a043f4e78d52de8107be10f4979437ce2623f3c321dc0888e737216987379"
+    },
+    {
+      "path": "src/model/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/model/config.py",
+      "bytes": 3436,
+      "sha256": "1d12c1e371159b3fb1381e00647d505bc6c6ec89eab314fa24b5c041e8265778"
+    },
+    {
+      "path": "src/model/praxis_model.py",
+      "bytes": 10935,
+      "sha256": "4dd29e9a516879e597c40aac023484a91ea643730028bc61383860bec1350092"
+    },
+    {
+      "path": "src/operations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/operations/kram_ops.py",
+      "bytes": 8157,
+      "sha256": "784b0c36c3907cf17f24a8b5badd62145ec477719e9df8571b91e6659513056b"
+    },
+    {
+      "path": "src/training/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/training/trainer.py",
+      "bytes": 4854,
+      "sha256": "f35671e58e0242bad4402ecb15bacddb02511ea5ffb3c8c4c89053befe567f3c"
+    },
+    {
+      "path": "src/utilities/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/utilities/profiling.py",
+      "bytes": 2545,
+      "sha256": "1d17844018b9a23b4935831909b9c21dc0c0c350b5507ee3cc411e39a37de9e0"
+    },
+    {
+      "path": "src/utilities/tokenizer_adapter.py",
+      "bytes": 3342,
+      "sha256": "88cb405b514357aee4c176de3ae24e712654f7904552b1ba0e5c24cfc308f236"
+    },
+    {
+      "path": "configs/praxis_313m.json",
+      "bytes": 494,
+      "sha256": "554dee48466262ef1608f0c83e9656651cb20ff1ddbfd062e6136728da457f31"
+    },
+    {
+      "path": "configs/praxis_41m_pilot.json",
+      "bytes": 488,
+      "sha256": "e4109e539d7f87fec31b5c8fa9f6bb6bcce9f0b5e587eacd1657554c49d59156"
+    },
+    {
+      "path": "configs/praxis_tiny_cpu.json",
+      "bytes": 475,
+      "sha256": "bff7c2fd9fa0ddca9c2bddf471c6ea3a4d84fcfb6e571f0760564c36d3459668"
+    },
+    {
+      "path": "tests/causality/test_strict_causality.py",
+      "bytes": 2314,
+      "sha256": "88889816820b22f24770677ed426f42f1213db0723b3b65c9c30d14ce2d0f56d"
+    },
+    {
+      "path": "tests/learning/test_learning_gates.py",
+      "bytes": 4705,
+      "sha256": "d2f1bd5d6c2810bd7935caebef7a8c723ab37d40bada817708419f44315a0ecb"
+    },
+    {
+      "path": "tests/memory/test_memory_integrity.py",
+      "bytes": 3795,
+      "sha256": "455f50052b0bd018f578c120a2d80d1f76272a105a6a037f4e4fad30b9be5af6"
+    },
+    {
+      "path": "tests/numerical/test_numerical_stability.py",
+      "bytes": 1986,
+      "sha256": "0d793936c975a9d92f068efc829ce7afae973959175ddad45a1f5e987f828a64"
+    },
+    {
+      "path": "tests/regression/test_regression.py",
+      "bytes": 1920,
+      "sha256": "35dedd005737c69d45314e01c7d48fa0c5e07c604ff75ca277dc170f5995f7f6"
+    },
+    {
+      "path": "tests/retrieval/test_synthetic_retrieval.py",
+      "bytes": 3586,
+      "sha256": "31d76852f57502b1f9806d0c2c50f2c76d042c0818d57e77ff0dd555b14d133a"
+    },
+    {
+      "path": "tests/unit/test_basic_correctness.py",
+      "bytes": 6666,
+      "sha256": "1d31ebc378c30074036fd67a1d29816a514618179c013da2b857c44df1f4a2be"
+    },
+    {
+      "path": "benchmarks/gqa_comparison/gqa_vs_praxis_mink_lm.csv",
+      "bytes": 1395,
+      "sha256": "370109e43bb26dbba6344ad9f5b8ca03ed749d3cd4e86f19a26cd213efa0f9fb"
+    },
+    {
+      "path": "benchmarks/gqa_comparison/gqa_vs_praxis_tasks.csv",
+      "bytes": 2284,
+      "sha256": "5adcf3ee94413c2decfb62449bb0ab088d8eaaa759b66ef7617485572c735416"
+    },
+    {
+      "path": "benchmarks/learning_efficiency/ablation_results.csv",
+      "bytes": 3496,
+      "sha256": "b1ff4d2695823febb10904844d86642c2357ed0e5f3b72c58759b5eb4e93934f"
+    },
+    {
+      "path": "benchmarks/memory_profile/environment_metadata.json",
+      "bytes": 207,
+      "sha256": "02fd1c7697447583ecc6631c20f9586885da52f5c20c9144351b1c0469004bea"
+    },
+    {
+      "path": "benchmarks/memory_profile/scaling_profile.csv",
+      "bytes": 1042,
+      "sha256": "461c1982b47c4caf7c78af41a347a03bcf6ac00381810b9ff4dc06662d1b5db9"
+    },
+    {
+      "path": "experiments/results/phase2_candidate_bakeoff.csv",
+      "bytes": 1037,
+      "sha256": "59b8ed4dc8ca024726fff63d17ac428f6cb6a5cc572f002b298f5a04b62182c7"
+    },
+    {
+      "path": "experiments/results/token_budget_overtrain_curriculum.csv",
+      "bytes": 1226,
+      "sha256": "c3883b3a21ca79ad1b56206f5e58266c3d48a1e57ff4c9bc2e5e7b3c01dc6624"
+    },
+    {
+      "path": "experiments/results/token_budget_repetition.csv",
+      "bytes": 606,
+      "sha256": "c38e7d62a8bbd4ce91a55d321b456138493e5f944927987745a5b803ab9d0977"
+    },
+    {
+      "path": "experiments/results/token_budget_scaling.csv",
+      "bytes": 2015,
+      "sha256": "8921f89ff5e52e25ac677c729ea482a5241c13bbf01e59d044da7b34d0e5ba5a"
+    },
+    {
+      "path": "phase_ix/src/csv_utils.py",
+      "bytes": 619,
+      "sha256": "0ad53c869353ae0a7573ad3d606333cea7d05bfaa456ae655af9672cd5407e3b"
+    },
+    {
+      "path": "phase_ix/src/praxis_v2.py",
+      "bytes": 13043,
+      "sha256": "f2f88bded4da5db4da8608d707181bee507b1f03dbbf66cd1340b48367977951"
+    },
+    {
+      "path": "phase_ix/configs/praxis_v2_313m.json",
+      "bytes": 601,
+      "sha256": "ce6ecc29224eb93d140c8fb9dcdf8b0e2b817846d6c2ea0e18d4aee24bd6ff98"
+    },
+    {
+      "path": "phase_ix/configs/praxis_v2_41m_pilot.json",
+      "bytes": 595,
+      "sha256": "1b51ffc25ceb56983e27893dc7375f7c7629f820242ff39e99f4ba77c8791069"
+    },
+    {
+      "path": "phase_ix/configs/praxis_v2_tiny_cpu.json",
+      "bytes": 582,
+      "sha256": "aa62c37e71e8a63d315aa8395be7de48a9741844024ab70af741cd686bec148c"
+    },
+    {
+      "path": "phase_ix/scripts/phase9a_diagnose_distractor.py",
+      "bytes": 9148,
+      "sha256": "d4d2bd2faf8ba0a0efc3a1f439ef6e289c79094d6aa3d8f469453d4ffff187d1"
+    },
+    {
+      "path": "phase_ix/scripts/phase9a_test_fixes.py",
+      "bytes": 9943,
+      "sha256": "70fe1cf913cbc6ece64b2700f88c986d44a2697f635e906c2703f2973f1fd917"
+    },
+    {
+      "path": "phase_ix/scripts/phase9b_long_distance.py",
+      "bytes": 8407,
+      "sha256": "702461d2bd1b9d94040e13bbfdd2021f8c1676f9201c4a55528396f0fd4088d1"
+    },
+    {
+      "path": "phase_ix/scripts/phase9c_associative_reasoning.py",
+      "bytes": 11895,
+      "sha256": "1a326ded9fa2d9859a579293aef7f18c11125194ee67a9c99c1d8854e349f6b9"
+    },
+    {
+      "path": "phase_ix/scripts/phase9d_language_modeling.py",
+      "bytes": 10810,
+      "sha256": "78452cc4ee07f5a8d63d0ba2f3113481f6e620601b4af2c8282b6a93f567fb40"
+    },
+    {
+      "path": "phase_ix/scripts/phase9e_scale_and_313m.py",
+      "bytes": 8360,
+      "sha256": "443dd59cfbca2858b3aefffeec2eb870c4f35ad2880d3ea75cf6a0492e19feac"
+    },
+    {
+      "path": "phase_ix/scripts/phase9f_deep_audits.py",
+      "bytes": 15305,
+      "sha256": "bc93692dc47c1e799444066339251b7ed470213da783b4163af41b88306bcaac"
+    },
+    {
+      "path": "phase_ix/scripts/phase9i_ablations_and_generalization.py",
+      "bytes": 8240,
+      "sha256": "f64b2fc0a97817578d27f50a82322a058b21bde40c7e581c5abfec10979aab7a"
+    },
+    {
+      "path": "phase_ix/scripts/phase9kl_budget_curriculum.py",
+      "bytes": 11189,
+      "sha256": "4791603ca67247bed4e8d67e205a26f04f2e9d3d7537ef9d3e9fda553247cc2c"
+    },
+    {
+      "path": "phase_ix/scripts/praxis_amd_smoke_test.py",
+      "bytes": 3416,
+      "sha256": "efd45ff2dbc92bb5624bcaa39ed99915d5789a2ffac6cde69df707bf1ed5663d"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9a_distractor_diagnosis.csv",
+      "bytes": 3441,
+      "sha256": "3c9055db5adfa4a91d0c8a4dbcba4a62fda80c6ad52d3126e25cdd979f91e355"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9a_fix_comparison.csv",
+      "bytes": 3832,
+      "sha256": "82f5f8cdff12bb16b6800d8845d782b45704ed5308368880374df2e046364db9"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9b_long_distance.csv",
+      "bytes": 3208,
+      "sha256": "9e749476e1dd7138625fbed32549b0e6e875f0350e55e34db213cda95cf85e20"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9c_associative_reasoning.csv",
+      "bytes": 2235,
+      "sha256": "dc31c3ccd06dbdcd4df9a4d9e98322f22c1bc9ac06bd459794ac0cff08c1ab5b"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9d_corpus_provenance.json",
+      "bytes": 1595,
+      "sha256": "b9da00f90df9e26318fb913c0656fa9ce0c0f578f7ecaa06c9e61fbb7abadbc5"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9d_lm_scaling.csv",
+      "bytes": 7833,
+      "sha256": "f228626dd1d60f077b3587a92c46814e4b0019f01323554e092b9adedfa77246"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9e_5m_benchmark.csv",
+      "bytes": 286,
+      "sha256": "f081811a46ed19aef269ae6e654134983ef62ee9e022713e3fca06b9c979f8d8"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9e_long_context_rss.csv",
+      "bytes": 761,
+      "sha256": "5fa82ac9568539df51bd7716bc002c26ee4c8b4918b9d3a97e5ba2c8e08eb89c"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9f_kram_state_dynamics.csv",
+      "bytes": 801,
+      "sha256": "e3ea3846fd5be236f2093851cfb2a03c401c86f5a1e59040a38244a0725220ce"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9f_kram_wy_equivalence.csv",
+      "bytes": 671,
+      "sha256": "e73c6ba3cd348b60921b99568d670807ffa637c772230674094316cada077b72"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9gh_rank_and_anchor_audit.csv",
+      "bytes": 668,
+      "sha256": "47593d2bdd86c022abb20ff6c6af8db5572f92be697127c1177f48d2b55f3fc4"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9i_hard_ablations.csv",
+      "bytes": 4249,
+      "sha256": "59503acf733e041cc26b0b0313efa486a6266413106a3aaf27584508296ae0b0"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9j_module_bottlenecks.csv",
+      "bytes": 947,
+      "sha256": "bbce5e69e4d95ea4c2facb77a3853258f9eb5966fce64f96fbcd06354d1bf25e"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9k_budget_repetition.csv",
+      "bytes": 3476,
+      "sha256": "cbf7ce260bb6ec8da89d7dcc0172c620cdb3d80ccd46a5bdc5458710037a3f77"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9l_curriculum_quality.csv",
+      "bytes": 871,
+      "sha256": "71144fd029e8bc93d7ac25446f54f2ed0b00bbb3e26e25afd1564a389ad51da5"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9m_ood_generalization.csv",
+      "bytes": 673,
+      "sha256": "01eba9ad5eab849ffc634989f68fad52ff849e67344e542e4550fb3bbf974c0f"
+    },
+    {
+      "path": "phase_ix/experiments/results/phase9r_macro_313m_analytical.csv",
+      "bytes": 2506,
+      "sha256": "29d3a82e7c860305124db25306523b2fc4fab5110f322334189a9d07f21b95fc"
+    },
+    {
+      "path": "phase_ix/tests/test_phase_ix_comprehensive.py",
+      "bytes": 7375,
+      "sha256": "53784dd30b48eeb0441228a8f25ad4ce6b9c788bd768096f413179400083bfcf"
+    }
+  ]
+}

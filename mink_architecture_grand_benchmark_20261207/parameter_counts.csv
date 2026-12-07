@@ -1,0 +1,7 @@
+architecture,scale,parameters,status,evidence
+PRAXIS-V2,41M configured,41102626,SOURCE_CONFIG,phase_ix/configs/praxis_v2_41m_pilot.json
+PRAXIS-V2,313M configured,313458516,SOURCE_CONFIG,phase_ix/configs/praxis_v2_313m.json
+GQA Transformer,41M/313M,validated in frozen meta-device test; exact row not exported,PASSED_CHECK_ONLY,logs/phase_ix_frozen_tests.log
+PRAXIS-V3,41M/313M,,NOT_RUN,no frozen primary-scale configuration supplied
+Mamba-2,41M/313M,,NOT_RUN,implementation unavailable
+RetNet,41M/313M,,NOT_RUN,implementation unavailable

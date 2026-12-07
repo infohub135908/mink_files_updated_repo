@@ -1,0 +1,14 @@
+{
+  "oracle_cases_verified": 64,
+  "issue05_repro": {
+    "v1_8L": {
+      "equal_4x3_max_diff": 0.0,
+      "unequal_4_8_error": "RuntimeError: The size of tensor a (8) must match the size of tensor b (4) at non-singleton dimension 1"
+    },
+    "v2_8L": {
+      "equal_4x3_max_diff": 0.0,
+      "unequal_4_8_error": "RuntimeError: The size of tensor a (8) must match the size of tensor b (4) at non-singleton dimension 1"
+    }
+  },
+  "issue07_v2_ignored_flash_attn": true
+}

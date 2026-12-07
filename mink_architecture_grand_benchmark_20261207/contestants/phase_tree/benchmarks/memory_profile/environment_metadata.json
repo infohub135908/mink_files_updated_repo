@@ -1,0 +1,9 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.6",
+  "torch": "2.14.0+cpu",
+  "cuda_available": false,
+  "cpu_count_logical": 16,
+  "total_ram_bytes": 8322273280,
+  "rss_bytes": 237236224
+}

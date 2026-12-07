@@ -1,0 +1,37 @@
+[
+  {
+    "suite": "A",
+    "name": "Frozen shared PRAXIS baseline suite",
+    "status": "PASSED",
+    "evidence": "logs/shared_baseline_tests.log",
+    "samples": "28 tests"
+  },
+  {
+    "suite": "A",
+    "name": "Frozen PRAXIS-V2 suite",
+    "status": "PASSED",
+    "evidence": "logs/phase_ix_frozen_tests.log",
+    "samples": "16 tests"
+  },
+  {
+    "suite": "A",
+    "name": "Frozen PRAXIS-V3 suite",
+    "status": "PASSED",
+    "evidence": "logs/phase_x_v3_frozen_tests.log",
+    "samples": "5 tests"
+  },
+  {
+    "suite": "B-R",
+    "name": "Five-contestant training/capability/efficiency campaign",
+    "status": "NOT RUN \u2014 HARDWARE / IMPLEMENTATION",
+    "evidence": "hardware_manifest.json; contestant_manifest.json",
+    "samples": "0"
+  },
+  {
+    "suite": "Historical",
+    "name": "Phase IX distractor reproduction",
+    "status": "INCONCLUSIVE",
+    "evidence": "logs/phase9a_diagnose_reproduction.log",
+    "samples": "partial run; 2 seeds; interrupted before completion"
+  }
+]

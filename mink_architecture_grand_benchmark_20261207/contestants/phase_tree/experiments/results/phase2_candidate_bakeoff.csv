@@ -1,0 +1,16 @@
+model,task,seed,params,causal_ok,steps,seconds,train_loss_last50,eval_metric_name,eval_metric
+gqa_control,copy,0,37152,True,450,7.699,2.2961,eval_acc,0.988
+gqa_control,copy,1,37152,True,450,7.666,2.2679,eval_acc,0.9938
+prism_classic,copy,0,44068,True,450,48.61,4.1212,eval_acc,0.0182
+prism_classic,copy,1,44068,True,450,49.95,4.1143,eval_acc,0.0169
+ms_psn,copy,0,44608,True,450,17.07,4.1189,eval_acc,0.0169
+ms_psn,copy,1,44608,True,450,17.268,4.1118,eval_acc,0.0299
+ccsa,copy,0,36836,True,450,14.407,4.1222,eval_acc,0.0182
+ccsa,copy,1,36836,True,450,14.239,4.1141,eval_acc,0.0247
+prism_x,copy,0,42837,True,450,16.326,4.1221,eval_acc,0.0182
+prism_x,copy,1,42837,True,450,17.104,4.1159,eval_acc,0.0186
+cl_adagqa,copy,0,41172,True,450,12.823,4.0229,eval_acc,0.1888
+cl_adagqa,copy,1,41172,True,450,12.904,2.3479,eval_acc,0.9788
+gqa_control,assoc,0,37152,True,600,11.823,3.6628,eval_acc,0.1406
+gqa_control,assoc,1,37152,True,600,11.977,3.8687,eval_acc,0.0677
+prism_classic,assoc,0,44068,True,600,57.493,3.9433,eval_acc,0.0365

@@ -1,0 +1,4 @@
+scale,model,params,steps,tokens_seen,tok_per_s,elapsed_s,rss_mb_after,rss_delta_mb,val_go_loss
+scale_5m,gqa,4591872,30,7680,2951.9,2.6,456.1,123.5,8.4389
+scale_5m,praxis_v1,4657730,30,7680,2194.3,3.5,475.6,14.7,4.4787
+scale_5m,praxis_v2,4642530,30,7680,2032.7,3.78,472.6,9.6,4.6283

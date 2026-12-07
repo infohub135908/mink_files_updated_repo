@@ -1,0 +1,14 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 165 Stepping 5, GenuineIntel",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.14.0+cpu",
+  "cuda_available": false,
+  "hip_version": null,
+  "cpu_count_logical": 16,
+  "total_ram_bytes": 8322273280,
+  "available_ram_bytes": 1047576576,
+  "mink_repo_head": "08cdc8cf8cac2abfa5057f8a59a142bfd5572cbc",
+  "mink_repo_porcelain_count": 119
+}

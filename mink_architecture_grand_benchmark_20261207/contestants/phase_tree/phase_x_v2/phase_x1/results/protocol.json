@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "variants": {
+    "v2_frozen": null,
+    "v3_gamma_0": 0.0,
+    "v3_gamma_025": 0.25,
+    "v3_gamma_1": 1.0
+  },
+  "steps": 80,
+  "batch": 4,
+  "vocab": 320,
+  "held_out_graph_edge_parity": 1
+}

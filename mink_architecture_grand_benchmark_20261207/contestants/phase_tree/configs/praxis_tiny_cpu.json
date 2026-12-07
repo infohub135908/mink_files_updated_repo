@@ -1,0 +1,25 @@
+{
+  "vocab_size": 64,
+  "d_model": 32,
+  "layers": 4,
+  "query_heads": 4,
+  "kv_heads": 1,
+  "ffn_hidden": 43,
+  "ffn_hidden_shared": 46,
+  "ctx_rank": 16,
+  "chunk_size": 16,
+  "max_context": 256,
+  "backend": "math",
+  "use_key_ctx": true,
+  "use_delta_rule": true,
+  "use_qk_norm": true,
+  "use_v_res": true,
+  "use_head_gate": false,
+  "use_sequential_ref": false,
+  "schedule": [
+    "kram",
+    "anchor_kv",
+    "anchor_shared",
+    "kram"
+  ]
+}

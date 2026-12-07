@@ -1,0 +1,13 @@
+variant,supervision,layers,seed,steps,seconds,hop1_probe_acc,final_acc
+gqa_4L_ans_only,answer_only,4,0,1800,35.48,,0.3281
+gqa_4L_ans_only,answer_only,4,1,1800,35.07,,0.2604
+v2_4L_ans_only,answer_only,4,0,1800,58.8,,0.0156
+v2_4L_ans_only,answer_only,4,1,1800,62.62,,0.0885
+v2_4L_all_anchor_ans_only,answer_only,4,0,1800,43.45,,0.0208
+v2_4L_all_anchor_ans_only,answer_only,4,1,1800,48.46,,0.0104
+gqa_4L_aux_hop1,aux_hop1,4,0,1800,32.76,0.0,0.2917
+gqa_4L_aux_hop1,aux_hop1,4,1,1800,31.91,0.0,0.2448
+v2_4L_aux_hop1,aux_hop1,4,0,1800,53.49,0.026,0.1979
+v2_4L_aux_hop1,aux_hop1,4,1,1800,53.66,0.0,0.0104
+v2_4L_all_anchor_aux_hop1,aux_hop1,4,0,1800,44.47,0.1563,0.2188
+v2_4L_all_anchor_aux_hop1,aux_hop1,4,1,1800,43.22,0.276,0.0052

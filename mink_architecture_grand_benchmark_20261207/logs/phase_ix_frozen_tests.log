@@ -1,0 +1,33 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Python314\python.exe
+rootdir: D:\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests
+plugins: anyio-4.14.1, platformdirs-4.13.7
+collecting ... collected 16 items
+
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_strict_causality_under_future_perturbations[schedule0] PASSED [  6%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_strict_causality_under_future_perturbations[schedule1] PASSED [ 12%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_streaming_chunk_parity[splits0] PASSED [ 18%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_streaming_chunk_parity[splits1] PASSED [ 25%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_streaming_chunk_parity[splits2] PASSED [ 31%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_streaming_chunk_parity[splits3] PASSED [ 37%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_streaming_chunk_parity[splits4] PASSED [ 43%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_kram_wy_vs_sequential_grad_and_bf16[33-8-8] PASSED [ 50%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_kram_wy_vs_sequential_grad_and_bf16[97-16-16] PASSED [ 56%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_kram_wy_vs_sequential_grad_and_bf16[129-32-32] PASSED [ 62%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_kram_v2_initial_residual_bounded PASSED [ 68%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_v2_defensive_token_checks PASSED [ 75%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_phase9c_reasoning_generators_integrity PASSED [ 81%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_mink_domain_splits_zero_leakage PASSED [ 87%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_meta_device_macro_313m_parameter_match PASSED [ 93%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_ix\tests\test_phase_ix_comprehensive.py::test_amd_smoke_test_fails_closed_on_cpu PASSED [100%]
+
+============================== warnings summary ===============================
+C:\Users\user\AppData\Roaming\Python\Python314\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\user\AppData\Roaming\Python\Python314\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 16 passed, 1 warning in 24.50s ========================

@@ -1,0 +1,28 @@
+{
+  "vocab_size": 64,
+  "d_model": 32,
+  "layers": 4,
+  "query_heads": 4,
+  "kv_heads": 1,
+  "ffn_hidden": 42,
+  "ffn_hidden_shared": 45,
+  "ctx_rank": 16,
+  "chunk_size": 16,
+  "max_context": 256,
+  "backend": "math",
+  "schedule": [
+    "anchor_kv",
+    "anchor_shared",
+    "kram",
+    "kram"
+  ],
+  "use_kram_onorm": true,
+  "use_kram_out_gate": true,
+  "kram_out_gate_bias": 0.0,
+  "kram_residual_scale_init": 0.25,
+  "anchor_logit_scale_init": 1.5,
+  "use_anchor_diff_gate": false,
+  "use_v_res": true,
+  "use_key_ctx": true,
+  "use_qk_norm": true
+}

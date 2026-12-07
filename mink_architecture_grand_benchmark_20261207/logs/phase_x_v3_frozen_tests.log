@@ -1,0 +1,22 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Python314\python.exe
+rootdir: D:\mink_research\mink_prism_total_redesign_20261207\phase_x_v2
+plugins: anyio-4.14.1, platformdirs-4.13.7
+collecting ... collected 5 items
+
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_x_v2\tests\test_praxis_v3.py::test_v3_streaming_parity_two_macro_blocks_irregular_chunks PASSED [ 20%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_x_v2\tests\test_praxis_v3.py::test_v3_gate_is_content_aware_and_bounded PASSED [ 40%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_x_v2\tests\test_praxis_v3.py::test_v3_is_strictly_causal PASSED [ 60%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_x_v2\phase_x1\tests\test_streaming_x1.py::test_long_irregular_singleton_streaming_and_reset PASSED [ 80%]
+..\..\mink_research\mink_prism_total_redesign_20261207\phase_x_v2\phase_x1\tests\test_streaming_x1.py::test_batch_independence_under_streaming PASSED [100%]
+
+============================== warnings summary ===============================
+C:\Users\user\AppData\Roaming\Python\Python314\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\user\AppData\Roaming\Python\Python314\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 5 passed, 1 warning in 2.25s =========================

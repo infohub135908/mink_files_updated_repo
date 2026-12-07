@@ -1,0 +1,6 @@
+suite,name,status,evidence,samples
+A,Frozen shared PRAXIS baseline suite,PASSED,logs/shared_baseline_tests.log,28 tests
+A,Frozen PRAXIS-V2 suite,PASSED,logs/phase_ix_frozen_tests.log,16 tests
+A,Frozen PRAXIS-V3 suite,PASSED,logs/phase_x_v3_frozen_tests.log,5 tests
+B-R,Five-contestant training/capability/efficiency campaign,NOT RUN — HARDWARE / IMPLEMENTATION,hardware_manifest.json; contestant_manifest.json,0
+Historical,Phase IX distractor reproduction,INCONCLUSIVE,logs/phase9a_diagnose_reproduction.log,partial run; 2 seeds; interrupted before completion

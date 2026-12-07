@@ -1,0 +1,106 @@
+[
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\architecture_hashes.json",
+    "Hash": "E1468EF53971264A37DA7CA6B12F14A8916DF342E860176EB8D4DD1E8206FFA1"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\confidence_intervals.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\configuration_manifest.json",
+    "Hash": "9A90875D72BE44822C94103B51EB23B15CD21E40C42EF474FEB9D7530CC6C6A4"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\contestant_manifest.json",
+    "Hash": "F9A45F18AF28D7BC599152273AB94FC81B988E69E741D47049043686528C9A54"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\dataset_manifest.json",
+    "Hash": "1B3A01B08A6D538D65DCC30AB4498A0BD100574D7378495D8C2879624BAD3180"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\FINAL_GRAND_BENCHMARK_REPORT.md",
+    "Hash": "B4A5F5DF591B487A4C3BC09E49EF3D62C91FF31A8AF49B01CD7592A80710E75E"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\final_scoreboard.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\hardware_manifest.json",
+    "Hash": "9BF96B65F5524BCEA10AF5C754B006A08BD083F8DC9EC46C8D05C6DB23737D2B"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\inference_performance.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\language_model_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\long_context_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\memory_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\numerical_stability_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\parameter_counts.csv",
+    "Hash": "F2CEEDF4DB010E54B43950ECF316CBFFDB3E68E38B631F4A58911C3A2FF177F5"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\pareto_analysis.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\programming_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\reasoning_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\retrieval_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\seed_statistics.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\streaming_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\technical_domain_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\test_catalogue.json",
+    "Hash": "FC877623514B3EFF16255E48B210127C8EA6759F7FFF4A34889E1150334E17C0"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\test_status.csv",
+    "Hash": "20811BC0AC55130E5263AFD0B3E374EB9F10A0DB3A43537112F08D80E223EE3E"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\training_performance.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\training_results.csv",
+    "Hash": "E278CE8A677CD5609DD20C3ED41AE89409A3C19191DA282E07DCA4C6FF407A76"
+  },
+  {
+    "file": "D:\\mink_research\\mink_architecture_grand_benchmark_20261207\\UPLOAD_README.md",
+    "Hash": "78229238BAEF9CF10266570A69C479665B17F3C56309565B1841E963450A047C"
+  }
+]

@@ -1,0 +1,7 @@
+issue_id,status,root_cause,modification,test_evidence,remaining_limit
+ISSUE-05,IMPROVED_BUT_NOT_FIXED,V2 persisted sequence-local v_anchor0 across chunks,V3 resets v_anchor0 on incoming state,tests/test_praxis_v3.py::test_v3_streaming_parity_two_macro_blocks_irregular_chunks,Only tiny CPU configuration tested; large-model/cache stress remains required
+ISSUE-02,IMPROVED_BUT_NOT_FIXED,V2 KRAM gate observes u but not retrieved read energy,V3 adds per-head log1p RMS read evidence to gate,tests/test_praxis_v3.py::test_v3_gate_is_content_aware_and_bounded,No retrieval or LM outcome claim without matched multi-seed experiment
+ISSUE-01,UNRESOLVED,Anchor/FFN residual amplification under distractors,No change in this narrow candidate,No new distractor experiment,Requires controlled residual/temperature ablation
+ISSUE-04,UNRESOLVED,Sparse terminal supervision and insufficient compositional read pathway,No change,No new multihop experiment,Requires validated graph generator and matched controls
+ISSUE-06,UNRESOLVED,Python chunk loop/allocation and LM-head cost,No change,No performance run,Requires profiler and CPU/GPU benchmark
+ISSUE-07,UNRESOLVED,V2 eager Anchor path ignores advertised backend selection,No change,No backend dispatch test,Requires fail-closed dispatch implementation

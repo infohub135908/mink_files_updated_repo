@@ -1,0 +1,71 @@
+{
+  "tokenizer": "D:\\code\\mink\\tokenizer\\artifacts\\byte_bpe_synthetic_v512.json",
+  "vocab_size": 512,
+  "train_tokens": 249859,
+  "ood_rust_tokens": 149361,
+  "files": [
+    {
+      "domain": "go",
+      "file": "encode.go",
+      "bytes": 39765,
+      "tokens": 28715,
+      "sha256_16": "8203ffe95480b9d7"
+    },
+    {
+      "domain": "go",
+      "file": "server.go",
+      "bytes": 147994,
+      "tokens": 103903,
+      "sha256_16": "de1a70c9ff5baa05"
+    },
+    {
+      "domain": "javascript",
+      "file": "fs.js",
+      "bytes": 114263,
+      "tokens": 76642,
+      "sha256_16": "8ee25954106df36e"
+    },
+    {
+      "domain": "javascript",
+      "file": "net.js",
+      "bytes": 94893,
+      "tokens": 63789,
+      "sha256_16": "740f0518a1f20959"
+    },
+    {
+      "domain": "python",
+      "file": "encoder.py",
+      "bytes": 17186,
+      "tokens": 10916,
+      "sha256_16": "ff6c98fdfbc0f4dc"
+    },
+    {
+      "domain": "python",
+      "file": "tasks.py",
+      "bytes": 41529,
+      "tokens": 27066,
+      "sha256_16": "fd44ce8967b970be"
+    },
+    {
+      "domain": "rust",
+      "file": "map.rs",
+      "bytes": 95658,
+      "tokens": 67981,
+      "sha256_16": "e4685a821cf7f655"
+    },
+    {
+      "domain": "rust",
+      "file": "mod.rs",
+      "bytes": 119191,
+      "tokens": 81380,
+      "sha256_16": "895b540d9c166ea0"
+    },
+    {
+      "domain": "cli_fixture",
+      "file": "technical_fixture.jsonl",
+      "bytes": 2344,
+      "tokens": 1295,
+      "sha256_16": "9bf8e3ea29046f4c"
+    }
+  ]
+}

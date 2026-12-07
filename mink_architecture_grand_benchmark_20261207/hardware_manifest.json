@@ -1,0 +1,12 @@
+{
+  "captured_at_utc": "2026-12-07T16:27:30.273505+00:00",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.0+cpu",
+  "cuda_available": "False",
+  "cuda_version": "None",
+  "hip_version": "None",
+  "cpu": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+  "memory_bytes": "8322273280",
+  "gpu": "Intel(R) UHD Graphics 630"
+}

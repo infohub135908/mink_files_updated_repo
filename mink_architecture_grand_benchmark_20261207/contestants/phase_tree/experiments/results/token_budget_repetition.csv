@@ -1,0 +1,9 @@
+experiment,model,seed,unique_pool_tokens,total_tokens_trained,effective_epochs,final_train_loss,val_loss
+repetition_vs_unique,praxis,0,56000,204800,3.66,2.0251,2.9484
+repetition_vs_unique,praxis,1,56000,204800,3.66,2.976,2.9303
+repetition_vs_unique,praxis,0,25000,204800,8.19,1.3026,4.042
+repetition_vs_unique,praxis,1,25000,204800,8.19,1.4827,4.1036
+repetition_vs_unique,praxis,0,8000,204800,25.6,1.1607,5.2738
+repetition_vs_unique,praxis,1,8000,204800,25.6,0.9589,5.2927
+repetition_vs_unique,praxis,0,2500,204800,81.92,0.1478,6.5143
+repetition_vs_unique,praxis,1,2500,204800,81.92,0.1683,6.5798

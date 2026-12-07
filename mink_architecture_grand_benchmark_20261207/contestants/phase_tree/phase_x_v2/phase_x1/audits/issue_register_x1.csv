@@ -1,0 +1,7 @@
+issue_id,status,evidence,decision
+X1-01,IMPROVED_BUT_NOT_FIXED,V3 irregular multi-macro-block and singleton streaming tests pass,Retain local-state repair and test at larger scale
+X1-02,UNRESOLVED,All controlled gate variants were near chance after 80 steps,Do not select gamma or claim confidence calibration
+X1-03,UNRESOLVED,V2/V3 long-association results were 0.0 at all evaluated distances,Establish a converged and validated baseline before gate comparison
+X1-04,UNRESOLVED,Held-out graph parity evaluation was near chance for all variants,Do not infer cold-reasoning benefit
+X1-05,UNRESOLVED,V2 Anchor uses eager score construction regardless of configured backend,Implement fail-closed backend dispatch before performance claims
+X1-06,BLOCKED_BY_HARDWARE,CUDA unavailable,No GPU or AMD conclusion
