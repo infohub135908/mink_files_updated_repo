@@ -1,0 +1,230 @@
+{
+  "small": {
+    "praxis_lm": {
+      "config": {
+        "vocab_size": 259,
+        "d_model": 16,
+        "layers": 4,
+        "query_heads": 8,
+        "kv_heads": 1,
+        "ffn_hidden": 32,
+        "ffn_hidden_shared": 32,
+        "ctx_rank": 8,
+        "chunk_size": 4,
+        "max_context": 256,
+        "backend": "math",
+        "schedule": [
+          "anchor_kv",
+          "anchor_shared",
+          "kram",
+          "kram"
+        ],
+        "tie_embeddings": true,
+        "use_key_ctx": true,
+        "use_qk_norm": true,
+        "use_v_res": true,
+        "use_kram_onorm": true,
+        "use_kram_out_gate": true,
+        "anchor_logit_scale_init": 1.5,
+        "kram_residual_scale_init": 0.25
+      },
+      "actual_parameters": 15754,
+      "target": 16000,
+      "abs_diff": 246,
+      "rel_diff": 0.015375,
+      "within_1pct": false,
+      "within_3pct": true
+    },
+    "mamba_lm": {
+      "config": {
+        "vocab_size": 259,
+        "d_model": 32,
+        "d_state": 16,
+        "d_conv": 4,
+        "expand": 2,
+        "headdim": 8,
+        "ngroups": 1,
+        "chunk_size": 4,
+        "tie_embeddings": true
+      },
+      "actual_parameters": 16280,
+      "target": 16000,
+      "abs_diff": 280,
+      "rel_diff": 0.0175,
+      "within_1pct": false,
+      "within_3pct": true
+    },
+    "retnet_lm": {
+      "config": {
+        "vocab_size": 259,
+        "embed_dim": 36,
+        "value_dim": 36,
+        "num_heads": 2,
+        "ffn_dim": 144,
+        "layers": 4,
+        "gate_fn": "swish",
+        "recurrent_chunk_size": 4,
+        "tie_embeddings": true,
+        "full_decoder_available": false
+      },
+      "actual_parameters": 15804,
+      "target": 16000,
+      "abs_diff": 196,
+      "rel_diff": 0.01225,
+      "within_1pct": false,
+      "within_3pct": true
+    }
+  },
+  "medium": {
+    "praxis_lm": {
+      "config": {
+        "vocab_size": 259,
+        "d_model": 16,
+        "layers": 12,
+        "query_heads": 2,
+        "kv_heads": 1,
+        "ffn_hidden": 40,
+        "ffn_hidden_shared": 40,
+        "ctx_rank": 8,
+        "chunk_size": 4,
+        "max_context": 256,
+        "backend": "math",
+        "schedule": [
+          "anchor_kv",
+          "anchor_shared",
+          "kram",
+          "kram"
+        ],
+        "tie_embeddings": true,
+        "use_key_ctx": true,
+        "use_qk_norm": true,
+        "use_v_res": true,
+        "use_kram_onorm": true,
+        "use_kram_out_gate": true,
+        "anchor_logit_scale_init": 1.5,
+        "kram_residual_scale_init": 0.25
+      },
+      "actual_parameters": 42454,
+      "target": 42000,
+      "abs_diff": 454,
+      "rel_diff": 0.010809523809523809,
+      "within_1pct": false,
+      "within_3pct": true
+    },
+    "mamba_lm": {
+      "config": {
+        "vocab_size": 259,
+        "d_model": 56,
+        "d_state": 64,
+        "d_conv": 4,
+        "expand": 2,
+        "headdim": 8,
+        "ngroups": 1,
+        "chunk_size": 4,
+        "tie_embeddings": true
+      },
+      "actual_parameters": 42626,
+      "target": 42000,
+      "abs_diff": 626,
+      "rel_diff": 0.014904761904761905,
+      "within_1pct": false,
+      "within_3pct": true
+    },
+    "retnet_lm": {
+      "config": {
+        "vocab_size": 259,
+        "embed_dim": 72,
+        "value_dim": 72,
+        "num_heads": 2,
+        "ffn_dim": 288,
+        "layers": 4,
+        "gate_fn": "swish",
+        "recurrent_chunk_size": 4,
+        "tie_embeddings": true,
+        "full_decoder_available": false
+      },
+      "actual_parameters": 44568,
+      "target": 42000,
+      "abs_diff": 2568,
+      "rel_diff": 0.061142857142857145,
+      "within_1pct": false,
+      "within_3pct": false
+    }
+  },
+  "large": {
+    "praxis_lm": {
+      "config": {
+        "vocab_size": 259,
+        "d_model": 24,
+        "layers": 12,
+        "query_heads": 4,
+        "kv_heads": 1,
+        "ffn_hidden": 72,
+        "ffn_hidden_shared": 72,
+        "ctx_rank": 12,
+        "chunk_size": 4,
+        "max_context": 256,
+        "backend": "math",
+        "schedule": [
+          "anchor_kv",
+          "anchor_shared",
+          "kram",
+          "kram"
+        ],
+        "tie_embeddings": true,
+        "use_key_ctx": true,
+        "use_qk_norm": true,
+        "use_v_res": true,
+        "use_kram_onorm": true,
+        "use_kram_out_gate": true,
+        "anchor_logit_scale_init": 1.5,
+        "kram_residual_scale_init": 0.25
+      },
+      "actual_parameters": 101564,
+      "target": 100000,
+      "abs_diff": 1564,
+      "rel_diff": 0.01564,
+      "within_1pct": false,
+      "within_3pct": true
+    },
+    "mamba_lm": {
+      "config": {
+        "vocab_size": 259,
+        "d_model": 96,
+        "d_state": 64,
+        "d_conv": 4,
+        "expand": 2,
+        "headdim": 8,
+        "ngroups": 1,
+        "chunk_size": 4,
+        "tie_embeddings": true
+      },
+      "actual_parameters": 96616,
+      "target": 100000,
+      "abs_diff": 3384,
+      "rel_diff": 0.03384,
+      "within_1pct": false,
+      "within_3pct": false
+    },
+    "retnet_lm": {
+      "config": {
+        "vocab_size": 259,
+        "embed_dim": 96,
+        "value_dim": 96,
+        "num_heads": 2,
+        "ffn_dim": 384,
+        "layers": 4,
+        "gate_fn": "swish",
+        "recurrent_chunk_size": 4,
+        "tie_embeddings": true,
+        "full_decoder_available": false
+      },
+      "actual_parameters": 70944,
+      "target": 100000,
+      "abs_diff": 29056,
+      "rel_diff": 0.29056,
+      "within_1pct": false,
+      "within_3pct": false
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "PRAXIS v2": {
+    "forward_ms": 6.484531999958563,
+    "forward_backward_ms": 81.58655000006547,
+    "core_parameters": 11244,
+    "interface_parameters": 2048
+  },
+  "Mamba-2": {
+    "forward_ms": 1.8311420000100043,
+    "forward_backward_ms": 5.3876850000960985,
+    "core_parameters": 11183,
+    "interface_parameters": 4608
+  },
+  "RetNet": {
+    "forward_ms": 0.8693440000206465,
+    "forward_backward_ms": 2.199395000025106,
+    "core_parameters": 11520,
+    "interface_parameters": 6144
+  }
+}

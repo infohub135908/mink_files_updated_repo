@@ -1,0 +1,5070 @@
+{
+  "architecture": "RetNet",
+  "tier": "small",
+  "seed": 1,
+  "steps": 1000,
+  "batch_size": 4,
+  "lr": 0.001,
+  "seq_len": 32,
+  "task_vocab_size": 64,
+  "train_loss_curve": [
+    {
+      "step": 0,
+      "task": "basic_copy",
+      "loss": 4.16179084777832
+    },
+    {
+      "step": 1,
+      "task": "delayed_copy",
+      "loss": 4.162856578826904
+    },
+    {
+      "step": 2,
+      "task": "selective_copy",
+      "loss": 4.137056827545166
+    },
+    {
+      "step": 3,
+      "task": "associative_recall",
+      "loss": 4.160820960998535
+    },
+    {
+      "step": 4,
+      "task": "induction",
+      "loss": 4.159059047698975
+    },
+    {
+      "step": 5,
+      "task": "finite_state",
+      "loss": 4.154102325439453
+    },
+    {
+      "step": 6,
+      "task": "long_range",
+      "loss": 4.121883869171143
+    },
+    {
+      "step": 7,
+      "task": "modular_arithmetic",
+      "loss": 4.177712440490723
+    },
+    {
+      "step": 8,
+      "task": "interference",
+      "loss": 4.168233871459961
+    },
+    {
+      "step": 9,
+      "task": "basic_copy",
+      "loss": 4.1647186279296875
+    },
+    {
+      "step": 10,
+      "task": "delayed_copy",
+      "loss": 4.152600288391113
+    },
+    {
+      "step": 11,
+      "task": "selective_copy",
+      "loss": 4.194339752197266
+    },
+    {
+      "step": 12,
+      "task": "associative_recall",
+      "loss": 4.148110389709473
+    },
+    {
+      "step": 13,
+      "task": "induction",
+      "loss": 4.148775100708008
+    },
+    {
+      "step": 14,
+      "task": "finite_state",
+      "loss": 4.108860015869141
+    },
+    {
+      "step": 15,
+      "task": "long_range",
+      "loss": 4.1783766746521
+    },
+    {
+      "step": 16,
+      "task": "modular_arithmetic",
+      "loss": 4.147050857543945
+    },
+    {
+      "step": 17,
+      "task": "interference",
+      "loss": 4.110503196716309
+    },
+    {
+      "step": 18,
+      "task": "basic_copy",
+      "loss": 4.150143623352051
+    },
+    {
+      "step": 19,
+      "task": "delayed_copy",
+      "loss": 4.156610488891602
+    },
+    {
+      "step": 20,
+      "task": "selective_copy",
+      "loss": 4.106723308563232
+    },
+    {
+      "step": 21,
+      "task": "associative_recall",
+      "loss": 4.145402908325195
+    },
+    {
+      "step": 22,
+      "task": "induction",
+      "loss": 4.137386798858643
+    },
+    {
+      "step": 23,
+      "task": "finite_state",
+      "loss": 4.024783611297607
+    },
+    {
+      "step": 24,
+      "task": "long_range",
+      "loss": 4.1602044105529785
+    },
+    {
+      "step": 25,
+      "task": "modular_arithmetic",
+      "loss": 4.147971153259277
+    },
+    {
+      "step": 26,
+      "task": "interference",
+      "loss": 4.1591668128967285
+    },
+    {
+      "step": 27,
+      "task": "basic_copy",
+      "loss": 4.15779972076416
+    },
+    {
+      "step": 28,
+      "task": "delayed_copy",
+      "loss": 4.156006813049316
+    },
+    {
+      "step": 29,
+      "task": "selective_copy",
+      "loss": 4.215886116027832
+    },
+    {
+      "step": 30,
+      "task": "associative_recall",
+      "loss": 4.15960693359375
+    },
+    {
+      "step": 31,
+      "task": "induction",
+      "loss": 4.138153553009033
+    },
+    {
+      "step": 32,
+      "task": "finite_state",
+      "loss": 3.9257285594940186
+    },
+    {
+      "step": 33,
+      "task": "long_range",
+      "loss": 4.2448225021362305
+    },
+    {
+      "step": 34,
+      "task": "modular_arithmetic",
+      "loss": 4.1244001388549805
+    },
+    {
+      "step": 35,
+      "task": "interference",
+      "loss": 4.132238864898682
+    },
+    {
+      "step": 36,
+      "task": "basic_copy",
+      "loss": 4.183137893676758
+    },
+    {
+      "step": 37,
+      "task": "delayed_copy",
+      "loss": 4.191782474517822
+    },
+    {
+      "step": 38,
+      "task": "selective_copy",
+      "loss": 4.092442512512207
+    },
+    {
+      "step": 39,
+      "task": "associative_recall",
+      "loss": 4.163671493530273
+    },
+    {
+      "step": 40,
+      "task": "induction",
+      "loss": 4.137594223022461
+    },
+    {
+      "step": 41,
+      "task": "finite_state",
+      "loss": 3.7732136249542236
+    },
+    {
+      "step": 42,
+      "task": "long_range",
+      "loss": 4.130553722381592
+    },
+    {
+      "step": 43,
+      "task": "modular_arithmetic",
+      "loss": 4.156643867492676
+    },
+    {
+      "step": 44,
+      "task": "interference",
+      "loss": 4.159216403961182
+    },
+    {
+      "step": 45,
+      "task": "basic_copy",
+      "loss": 4.16843843460083
+    },
+    {
+      "step": 46,
+      "task": "delayed_copy",
+      "loss": 4.167978763580322
+    },
+    {
+      "step": 47,
+      "task": "selective_copy",
+      "loss": 4.159140586853027
+    },
+    {
+      "step": 48,
+      "task": "associative_recall",
+      "loss": 4.172542572021484
+    },
+    {
+      "step": 49,
+      "task": "induction",
+      "loss": 4.1144819259643555
+    },
+    {
+      "step": 50,
+      "task": "finite_state",
+      "loss": 3.631430149078369
+    },
+    {
+      "step": 51,
+      "task": "long_range",
+      "loss": 4.090641975402832
+    },
+    {
+      "step": 52,
+      "task": "modular_arithmetic",
+      "loss": 4.078829765319824
+    },
+    {
+      "step": 53,
+      "task": "interference",
+      "loss": 4.165680885314941
+    },
+    {
+      "step": 54,
+      "task": "basic_copy",
+      "loss": 4.204197406768799
+    },
+    {
+      "step": 55,
+      "task": "delayed_copy",
+      "loss": 4.166977405548096
+    },
+    {
+      "step": 56,
+      "task": "selective_copy",
+      "loss": 4.18449592590332
+    },
+    {
+      "step": 57,
+      "task": "associative_recall",
+      "loss": 4.204516410827637
+    },
+    {
+      "step": 58,
+      "task": "induction",
+      "loss": 4.124752044677734
+    },
+    {
+      "step": 59,
+      "task": "finite_state",
+      "loss": 3.439817190170288
+    },
+    {
+      "step": 60,
+      "task": "long_range",
+      "loss": 4.010037422180176
+    },
+    {
+      "step": 61,
+      "task": "modular_arithmetic",
+      "loss": 3.9934332370758057
+    },
+    {
+      "step": 62,
+      "task": "interference",
+      "loss": 4.194963455200195
+    },
+    {
+      "step": 63,
+      "task": "basic_copy",
+      "loss": 4.206168174743652
+    },
+    {
+      "step": 64,
+      "task": "delayed_copy",
+      "loss": 4.152799606323242
+    },
+    {
+      "step": 65,
+      "task": "selective_copy",
+      "loss": 4.106543064117432
+    },
+    {
+      "step": 66,
+      "task": "associative_recall",
+      "loss": 4.173811912536621
+    },
+    {
+      "step": 67,
+      "task": "induction",
+      "loss": 4.115667343139648
+    },
+    {
+      "step": 68,
+      "task": "finite_state",
+      "loss": 3.1916468143463135
+    },
+    {
+      "step": 69,
+      "task": "long_range",
+      "loss": 4.194629192352295
+    },
+    {
+      "step": 70,
+      "task": "modular_arithmetic",
+      "loss": 4.122893333435059
+    },
+    {
+      "step": 71,
+      "task": "interference",
+      "loss": 4.158206462860107
+    },
+    {
+      "step": 72,
+      "task": "basic_copy",
+      "loss": 4.2058305740356445
+    },
+    {
+      "step": 73,
+      "task": "delayed_copy",
+      "loss": 4.169942378997803
+    },
+    {
+      "step": 74,
+      "task": "selective_copy",
+      "loss": 4.247700214385986
+    },
+    {
+      "step": 75,
+      "task": "associative_recall",
+      "loss": 4.147932529449463
+    },
+    {
+      "step": 76,
+      "task": "induction",
+      "loss": 4.114621639251709
+    },
+    {
+      "step": 77,
+      "task": "finite_state",
+      "loss": 2.939135789871216
+    },
+    {
+      "step": 78,
+      "task": "long_range",
+      "loss": 3.9931602478027344
+    },
+    {
+      "step": 79,
+      "task": "modular_arithmetic",
+      "loss": 3.9495344161987305
+    },
+    {
+      "step": 80,
+      "task": "interference",
+      "loss": 4.189001560211182
+    },
+    {
+      "step": 81,
+      "task": "basic_copy",
+      "loss": 4.159232139587402
+    },
+    {
+      "step": 82,
+      "task": "delayed_copy",
+      "loss": 4.150848865509033
+    },
+    {
+      "step": 83,
+      "task": "selective_copy",
+      "loss": 4.18407678604126
+    },
+    {
+      "step": 84,
+      "task": "associative_recall",
+      "loss": 4.123765468597412
+    },
+    {
+      "step": 85,
+      "task": "induction",
+      "loss": 4.107977867126465
+    },
+    {
+      "step": 86,
+      "task": "finite_state",
+      "loss": 2.655308485031128
+    },
+    {
+      "step": 87,
+      "task": "long_range",
+      "loss": 4.069285869598389
+    },
+    {
+      "step": 88,
+      "task": "modular_arithmetic",
+      "loss": 4.151760578155518
+    },
+    {
+      "step": 89,
+      "task": "interference",
+      "loss": 4.1936163902282715
+    },
+    {
+      "step": 90,
+      "task": "basic_copy",
+      "loss": 4.17854642868042
+    },
+    {
+      "step": 91,
+      "task": "delayed_copy",
+      "loss": 4.248755931854248
+    },
+    {
+      "step": 92,
+      "task": "selective_copy",
+      "loss": 4.25654935836792
+    },
+    {
+      "step": 93,
+      "task": "associative_recall",
+      "loss": 4.119658470153809
+    },
+    {
+      "step": 94,
+      "task": "induction",
+      "loss": 4.016234397888184
+    },
+    {
+      "step": 95,
+      "task": "finite_state",
+      "loss": 2.314126968383789
+    },
+    {
+      "step": 96,
+      "task": "long_range",
+      "loss": 4.067233085632324
+    },
+    {
+      "step": 97,
+      "task": "modular_arithmetic",
+      "loss": 4.093374252319336
+    },
+    {
+      "step": 98,
+      "task": "interference",
+      "loss": 4.431342601776123
+    },
+    {
+      "step": 99,
+      "task": "basic_copy",
+      "loss": 4.180814266204834
+    },
+    {
+      "step": 100,
+      "task": "delayed_copy",
+      "loss": 4.146317005157471
+    },
+    {
+      "step": 101,
+      "task": "selective_copy",
+      "loss": 4.119131088256836
+    },
+    {
+      "step": 102,
+      "task": "associative_recall",
+      "loss": 4.174971580505371
+    },
+    {
+      "step": 103,
+      "task": "induction",
+      "loss": 4.056408405303955
+    },
+    {
+      "step": 104,
+      "task": "finite_state",
+      "loss": 1.9363296031951904
+    },
+    {
+      "step": 105,
+      "task": "long_range",
+      "loss": 4.087642192840576
+    },
+    {
+      "step": 106,
+      "task": "modular_arithmetic",
+      "loss": 4.169166564941406
+    },
+    {
+      "step": 107,
+      "task": "interference",
+      "loss": 4.238292217254639
+    },
+    {
+      "step": 108,
+      "task": "basic_copy",
+      "loss": 4.1451568603515625
+    },
+    {
+      "step": 109,
+      "task": "delayed_copy",
+      "loss": 4.168920040130615
+    },
+    {
+      "step": 110,
+      "task": "selective_copy",
+      "loss": 4.154988765716553
+    },
+    {
+      "step": 111,
+      "task": "associative_recall",
+      "loss": 4.1428070068359375
+    },
+    {
+      "step": 112,
+      "task": "induction",
+      "loss": 3.947734832763672
+    },
+    {
+      "step": 113,
+      "task": "finite_state",
+      "loss": 1.5713390111923218
+    },
+    {
+      "step": 114,
+      "task": "long_range",
+      "loss": 4.132328510284424
+    },
+    {
+      "step": 115,
+      "task": "modular_arithmetic",
+      "loss": 4.034812927246094
+    },
+    {
+      "step": 116,
+      "task": "interference",
+      "loss": 4.077421188354492
+    },
+    {
+      "step": 117,
+      "task": "basic_copy",
+      "loss": 4.165948390960693
+    },
+    {
+      "step": 118,
+      "task": "delayed_copy",
+      "loss": 4.1303582191467285
+    },
+    {
+      "step": 119,
+      "task": "selective_copy",
+      "loss": 4.127615451812744
+    },
+    {
+      "step": 120,
+      "task": "associative_recall",
+      "loss": 4.153590202331543
+    },
+    {
+      "step": 121,
+      "task": "induction",
+      "loss": 4.095792770385742
+    },
+    {
+      "step": 122,
+      "task": "finite_state",
+      "loss": 1.3036766052246094
+    },
+    {
+      "step": 123,
+      "task": "long_range",
+      "loss": 4.089768886566162
+    },
+    {
+      "step": 124,
+      "task": "modular_arithmetic",
+      "loss": 4.12795877456665
+    },
+    {
+      "step": 125,
+      "task": "interference",
+      "loss": 4.058837413787842
+    },
+    {
+      "step": 126,
+      "task": "basic_copy",
+      "loss": 4.141270160675049
+    },
+    {
+      "step": 127,
+      "task": "delayed_copy",
+      "loss": 4.2242045402526855
+    },
+    {
+      "step": 128,
+      "task": "selective_copy",
+      "loss": 4.193839073181152
+    },
+    {
+      "step": 129,
+      "task": "associative_recall",
+      "loss": 4.129019260406494
+    },
+    {
+      "step": 130,
+      "task": "induction",
+      "loss": 3.70524525642395
+    },
+    {
+      "step": 131,
+      "task": "finite_state",
+      "loss": 1.1090655326843262
+    },
+    {
+      "step": 132,
+      "task": "long_range",
+      "loss": 4.184885025024414
+    },
+    {
+      "step": 133,
+      "task": "modular_arithmetic",
+      "loss": 4.2051544189453125
+    },
+    {
+      "step": 134,
+      "task": "interference",
+      "loss": 4.1593918800354
+    },
+    {
+      "step": 135,
+      "task": "basic_copy",
+      "loss": 4.197622299194336
+    },
+    {
+      "step": 136,
+      "task": "delayed_copy",
+      "loss": 4.132803440093994
+    },
+    {
+      "step": 137,
+      "task": "selective_copy",
+      "loss": 4.291244029998779
+    },
+    {
+      "step": 138,
+      "task": "associative_recall",
+      "loss": 4.152693271636963
+    },
+    {
+      "step": 139,
+      "task": "induction",
+      "loss": 4.083462715148926
+    },
+    {
+      "step": 140,
+      "task": "finite_state",
+      "loss": 0.901208221912384
+    },
+    {
+      "step": 141,
+      "task": "long_range",
+      "loss": 4.070494174957275
+    },
+    {
+      "step": 142,
+      "task": "modular_arithmetic",
+      "loss": 4.124006271362305
+    },
+    {
+      "step": 143,
+      "task": "interference",
+      "loss": 4.18695592880249
+    },
+    {
+      "step": 144,
+      "task": "basic_copy",
+      "loss": 4.156530857086182
+    },
+    {
+      "step": 145,
+      "task": "delayed_copy",
+      "loss": 4.161866188049316
+    },
+    {
+      "step": 146,
+      "task": "selective_copy",
+      "loss": 4.190942287445068
+    },
+    {
+      "step": 147,
+      "task": "associative_recall",
+      "loss": 4.122387409210205
+    },
+    {
+      "step": 148,
+      "task": "induction",
+      "loss": 4.058896541595459
+    },
+    {
+      "step": 149,
+      "task": "finite_state",
+      "loss": 0.8536482453346252
+    },
+    {
+      "step": 150,
+      "task": "long_range",
+      "loss": 4.162980079650879
+    },
+    {
+      "step": 151,
+      "task": "modular_arithmetic",
+      "loss": 4.044432640075684
+    },
+    {
+      "step": 152,
+      "task": "interference",
+      "loss": 4.155157566070557
+    },
+    {
+      "step": 153,
+      "task": "basic_copy",
+      "loss": 4.158083438873291
+    },
+    {
+      "step": 154,
+      "task": "delayed_copy",
+      "loss": 4.142991542816162
+    },
+    {
+      "step": 155,
+      "task": "selective_copy",
+      "loss": 4.180397987365723
+    },
+    {
+      "step": 156,
+      "task": "associative_recall",
+      "loss": 4.201236248016357
+    },
+    {
+      "step": 157,
+      "task": "induction",
+      "loss": 3.6526694297790527
+    },
+    {
+      "step": 158,
+      "task": "finite_state",
+      "loss": 0.758368194103241
+    },
+    {
+      "step": 159,
+      "task": "long_range",
+      "loss": 4.175716400146484
+    },
+    {
+      "step": 160,
+      "task": "modular_arithmetic",
+      "loss": 4.088721752166748
+    },
+    {
+      "step": 161,
+      "task": "interference",
+      "loss": 4.161864280700684
+    },
+    {
+      "step": 162,
+      "task": "basic_copy",
+      "loss": 4.176741123199463
+    },
+    {
+      "step": 163,
+      "task": "delayed_copy",
+      "loss": 4.166688919067383
+    },
+    {
+      "step": 164,
+      "task": "selective_copy",
+      "loss": 4.19483757019043
+    },
+    {
+      "step": 165,
+      "task": "associative_recall",
+      "loss": 4.172077655792236
+    },
+    {
+      "step": 166,
+      "task": "induction",
+      "loss": 3.885108232498169
+    },
+    {
+      "step": 167,
+      "task": "finite_state",
+      "loss": 0.7234607934951782
+    },
+    {
+      "step": 168,
+      "task": "long_range",
+      "loss": 4.273684501647949
+    },
+    {
+      "step": 169,
+      "task": "modular_arithmetic",
+      "loss": 4.010476589202881
+    },
+    {
+      "step": 170,
+      "task": "interference",
+      "loss": 4.139330863952637
+    },
+    {
+      "step": 171,
+      "task": "basic_copy",
+      "loss": 4.162769317626953
+    },
+    {
+      "step": 172,
+      "task": "delayed_copy",
+      "loss": 4.193552494049072
+    },
+    {
+      "step": 173,
+      "task": "selective_copy",
+      "loss": 4.175037860870361
+    },
+    {
+      "step": 174,
+      "task": "associative_recall",
+      "loss": 4.134030342102051
+    },
+    {
+      "step": 175,
+      "task": "induction",
+      "loss": 3.8107242584228516
+    },
+    {
+      "step": 176,
+      "task": "finite_state",
+      "loss": 0.7548375129699707
+    },
+    {
+      "step": 177,
+      "task": "long_range",
+      "loss": 4.196682453155518
+    },
+    {
+      "step": 178,
+      "task": "modular_arithmetic",
+      "loss": 4.13092041015625
+    },
+    {
+      "step": 179,
+      "task": "interference",
+      "loss": 4.1363325119018555
+    },
+    {
+      "step": 180,
+      "task": "basic_copy",
+      "loss": 4.175718307495117
+    },
+    {
+      "step": 181,
+      "task": "delayed_copy",
+      "loss": 4.154328346252441
+    },
+    {
+      "step": 182,
+      "task": "selective_copy",
+      "loss": 4.161601543426514
+    },
+    {
+      "step": 183,
+      "task": "associative_recall",
+      "loss": 4.168830871582031
+    },
+    {
+      "step": 184,
+      "task": "induction",
+      "loss": 3.9852688312530518
+    },
+    {
+      "step": 185,
+      "task": "finite_state",
+      "loss": 0.7294616103172302
+    },
+    {
+      "step": 186,
+      "task": "long_range",
+      "loss": 3.9951372146606445
+    },
+    {
+      "step": 187,
+      "task": "modular_arithmetic",
+      "loss": 4.1828837394714355
+    },
+    {
+      "step": 188,
+      "task": "interference",
+      "loss": 4.1716508865356445
+    },
+    {
+      "step": 189,
+      "task": "basic_copy",
+      "loss": 4.16777229309082
+    },
+    {
+      "step": 190,
+      "task": "delayed_copy",
+      "loss": 4.15634822845459
+    },
+    {
+      "step": 191,
+      "task": "selective_copy",
+      "loss": 4.142390727996826
+    },
+    {
+      "step": 192,
+      "task": "associative_recall",
+      "loss": 4.1203179359436035
+    },
+    {
+      "step": 193,
+      "task": "induction",
+      "loss": 3.774369478225708
+    },
+    {
+      "step": 194,
+      "task": "finite_state",
+      "loss": 0.7269808053970337
+    },
+    {
+      "step": 195,
+      "task": "long_range",
+      "loss": 4.1784162521362305
+    },
+    {
+      "step": 196,
+      "task": "modular_arithmetic",
+      "loss": 4.113990783691406
+    },
+    {
+      "step": 197,
+      "task": "interference",
+      "loss": 4.171330451965332
+    },
+    {
+      "step": 198,
+      "task": "basic_copy",
+      "loss": 4.14408540725708
+    },
+    {
+      "step": 199,
+      "task": "delayed_copy",
+      "loss": 4.187773704528809
+    },
+    {
+      "step": 200,
+      "task": "selective_copy",
+      "loss": 4.226067543029785
+    },
+    {
+      "step": 201,
+      "task": "associative_recall",
+      "loss": 4.188732624053955
+    },
+    {
+      "step": 202,
+      "task": "induction",
+      "loss": 3.7828383445739746
+    },
+    {
+      "step": 203,
+      "task": "finite_state",
+      "loss": 0.706884503364563
+    },
+    {
+      "step": 204,
+      "task": "long_range",
+      "loss": 4.147822856903076
+    },
+    {
+      "step": 205,
+      "task": "modular_arithmetic",
+      "loss": 4.011416435241699
+    },
+    {
+      "step": 206,
+      "task": "interference",
+      "loss": 4.172330379486084
+    },
+    {
+      "step": 207,
+      "task": "basic_copy",
+      "loss": 4.1668877601623535
+    },
+    {
+      "step": 208,
+      "task": "delayed_copy",
+      "loss": 4.19207239151001
+    },
+    {
+      "step": 209,
+      "task": "selective_copy",
+      "loss": 4.2289018630981445
+    },
+    {
+      "step": 210,
+      "task": "associative_recall",
+      "loss": 4.078092575073242
+    },
+    {
+      "step": 211,
+      "task": "induction",
+      "loss": 3.9899330139160156
+    },
+    {
+      "step": 212,
+      "task": "finite_state",
+      "loss": 0.7417870163917542
+    },
+    {
+      "step": 213,
+      "task": "long_range",
+      "loss": 4.228725433349609
+    },
+    {
+      "step": 214,
+      "task": "modular_arithmetic",
+      "loss": 3.918673038482666
+    },
+    {
+      "step": 215,
+      "task": "interference",
+      "loss": 4.213348865509033
+    },
+    {
+      "step": 216,
+      "task": "basic_copy",
+      "loss": 4.184679985046387
+    },
+    {
+      "step": 217,
+      "task": "delayed_copy",
+      "loss": 4.146273136138916
+    },
+    {
+      "step": 218,
+      "task": "selective_copy",
+      "loss": 4.163957118988037
+    },
+    {
+      "step": 219,
+      "task": "associative_recall",
+      "loss": 4.109374046325684
+    },
+    {
+      "step": 220,
+      "task": "induction",
+      "loss": 4.010241508483887
+    },
+    {
+      "step": 221,
+      "task": "finite_state",
+      "loss": 0.7076746225357056
+    },
+    {
+      "step": 222,
+      "task": "long_range",
+      "loss": 4.159832000732422
+    },
+    {
+      "step": 223,
+      "task": "modular_arithmetic",
+      "loss": 4.048351287841797
+    },
+    {
+      "step": 224,
+      "task": "interference",
+      "loss": 4.242773056030273
+    },
+    {
+      "step": 225,
+      "task": "basic_copy",
+      "loss": 4.180103778839111
+    },
+    {
+      "step": 226,
+      "task": "delayed_copy",
+      "loss": 4.1714186668396
+    },
+    {
+      "step": 227,
+      "task": "selective_copy",
+      "loss": 4.134563446044922
+    },
+    {
+      "step": 228,
+      "task": "associative_recall",
+      "loss": 4.152756214141846
+    },
+    {
+      "step": 229,
+      "task": "induction",
+      "loss": 3.8477509021759033
+    },
+    {
+      "step": 230,
+      "task": "finite_state",
+      "loss": 0.7060818076133728
+    },
+    {
+      "step": 231,
+      "task": "long_range",
+      "loss": 4.136741638183594
+    },
+    {
+      "step": 232,
+      "task": "modular_arithmetic",
+      "loss": 4.038426399230957
+    },
+    {
+      "step": 233,
+      "task": "interference",
+      "loss": 4.096635341644287
+    },
+    {
+      "step": 234,
+      "task": "basic_copy",
+      "loss": 4.151340961456299
+    },
+    {
+      "step": 235,
+      "task": "delayed_copy",
+      "loss": 4.178997993469238
+    },
+    {
+      "step": 236,
+      "task": "selective_copy",
+      "loss": 4.117225646972656
+    },
+    {
+      "step": 237,
+      "task": "associative_recall",
+      "loss": 4.153128147125244
+    },
+    {
+      "step": 238,
+      "task": "induction",
+      "loss": 3.823803424835205
+    },
+    {
+      "step": 239,
+      "task": "finite_state",
+      "loss": 0.7142475247383118
+    },
+    {
+      "step": 240,
+      "task": "long_range",
+      "loss": 4.113685607910156
+    },
+    {
+      "step": 241,
+      "task": "modular_arithmetic",
+      "loss": 4.191442966461182
+    },
+    {
+      "step": 242,
+      "task": "interference",
+      "loss": 4.215001106262207
+    },
+    {
+      "step": 243,
+      "task": "basic_copy",
+      "loss": 4.146408557891846
+    },
+    {
+      "step": 244,
+      "task": "delayed_copy",
+      "loss": 4.1892523765563965
+    },
+    {
+      "step": 245,
+      "task": "selective_copy",
+      "loss": 4.180418968200684
+    },
+    {
+      "step": 246,
+      "task": "associative_recall",
+      "loss": 4.116456985473633
+    },
+    {
+      "step": 247,
+      "task": "induction",
+      "loss": 3.6546921730041504
+    },
+    {
+      "step": 248,
+      "task": "finite_state",
+      "loss": 0.6905295252799988
+    },
+    {
+      "step": 249,
+      "task": "long_range",
+      "loss": 4.109333515167236
+    },
+    {
+      "step": 250,
+      "task": "modular_arithmetic",
+      "loss": 4.038999557495117
+    },
+    {
+      "step": 251,
+      "task": "interference",
+      "loss": 4.307997226715088
+    },
+    {
+      "step": 252,
+      "task": "basic_copy",
+      "loss": 4.187044620513916
+    },
+    {
+      "step": 253,
+      "task": "delayed_copy",
+      "loss": 4.198239803314209
+    },
+    {
+      "step": 254,
+      "task": "selective_copy",
+      "loss": 4.20225715637207
+    },
+    {
+      "step": 255,
+      "task": "associative_recall",
+      "loss": 4.132797718048096
+    },
+    {
+      "step": 256,
+      "task": "induction",
+      "loss": 3.7544078826904297
+    },
+    {
+      "step": 257,
+      "task": "finite_state",
+      "loss": 0.7466669678688049
+    },
+    {
+      "step": 258,
+      "task": "long_range",
+      "loss": 4.124582767486572
+    },
+    {
+      "step": 259,
+      "task": "modular_arithmetic",
+      "loss": 4.078860282897949
+    },
+    {
+      "step": 260,
+      "task": "interference",
+      "loss": 4.1761698722839355
+    },
+    {
+      "step": 261,
+      "task": "basic_copy",
+      "loss": 4.17592716217041
+    },
+    {
+      "step": 262,
+      "task": "delayed_copy",
+      "loss": 4.146215915679932
+    },
+    {
+      "step": 263,
+      "task": "selective_copy",
+      "loss": 4.175258636474609
+    },
+    {
+      "step": 264,
+      "task": "associative_recall",
+      "loss": 4.115779876708984
+    },
+    {
+      "step": 265,
+      "task": "induction",
+      "loss": 3.8701159954071045
+    },
+    {
+      "step": 266,
+      "task": "finite_state",
+      "loss": 0.7016770243644714
+    },
+    {
+      "step": 267,
+      "task": "long_range",
+      "loss": 4.262129783630371
+    },
+    {
+      "step": 268,
+      "task": "modular_arithmetic",
+      "loss": 4.036644458770752
+    },
+    {
+      "step": 269,
+      "task": "interference",
+      "loss": 4.1358819007873535
+    },
+    {
+      "step": 270,
+      "task": "basic_copy",
+      "loss": 4.170980930328369
+    },
+    {
+      "step": 271,
+      "task": "delayed_copy",
+      "loss": 4.147307872772217
+    },
+    {
+      "step": 272,
+      "task": "selective_copy",
+      "loss": 4.261050224304199
+    },
+    {
+      "step": 273,
+      "task": "associative_recall",
+      "loss": 4.254438400268555
+    },
+    {
+      "step": 274,
+      "task": "induction",
+      "loss": 3.7336668968200684
+    },
+    {
+      "step": 275,
+      "task": "finite_state",
+      "loss": 0.788162112236023
+    },
+    {
+      "step": 276,
+      "task": "long_range",
+      "loss": 4.068195343017578
+    },
+    {
+      "step": 277,
+      "task": "modular_arithmetic",
+      "loss": 4.050264835357666
+    },
+    {
+      "step": 278,
+      "task": "interference",
+      "loss": 4.111171245574951
+    },
+    {
+      "step": 279,
+      "task": "basic_copy",
+      "loss": 4.146266460418701
+    },
+    {
+      "step": 280,
+      "task": "delayed_copy",
+      "loss": 4.160471439361572
+    },
+    {
+      "step": 281,
+      "task": "selective_copy",
+      "loss": 4.21763277053833
+    },
+    {
+      "step": 282,
+      "task": "associative_recall",
+      "loss": 4.225198745727539
+    },
+    {
+      "step": 283,
+      "task": "induction",
+      "loss": 3.587125301361084
+    },
+    {
+      "step": 284,
+      "task": "finite_state",
+      "loss": 0.7236568331718445
+    },
+    {
+      "step": 285,
+      "task": "long_range",
+      "loss": 4.115316390991211
+    },
+    {
+      "step": 286,
+      "task": "modular_arithmetic",
+      "loss": 3.9498658180236816
+    },
+    {
+      "step": 287,
+      "task": "interference",
+      "loss": 4.290992259979248
+    },
+    {
+      "step": 288,
+      "task": "basic_copy",
+      "loss": 4.148472309112549
+    },
+    {
+      "step": 289,
+      "task": "delayed_copy",
+      "loss": 4.138783931732178
+    },
+    {
+      "step": 290,
+      "task": "selective_copy",
+      "loss": 4.264033794403076
+    },
+    {
+      "step": 291,
+      "task": "associative_recall",
+      "loss": 4.156966686248779
+    },
+    {
+      "step": 292,
+      "task": "induction",
+      "loss": 3.5594348907470703
+    },
+    {
+      "step": 293,
+      "task": "finite_state",
+      "loss": 0.7061960697174072
+    },
+    {
+      "step": 294,
+      "task": "long_range",
+      "loss": 4.176480293273926
+    },
+    {
+      "step": 295,
+      "task": "modular_arithmetic",
+      "loss": 4.028479099273682
+    },
+    {
+      "step": 296,
+      "task": "interference",
+      "loss": 4.194662570953369
+    },
+    {
+      "step": 297,
+      "task": "basic_copy",
+      "loss": 4.19202184677124
+    },
+    {
+      "step": 298,
+      "task": "delayed_copy",
+      "loss": 4.167715072631836
+    },
+    {
+      "step": 299,
+      "task": "selective_copy",
+      "loss": 4.1215338706970215
+    },
+    {
+      "step": 300,
+      "task": "associative_recall",
+      "loss": 4.191515922546387
+    },
+    {
+      "step": 301,
+      "task": "induction",
+      "loss": 2.9872183799743652
+    },
+    {
+      "step": 302,
+      "task": "finite_state",
+      "loss": 0.6903743147850037
+    },
+    {
+      "step": 303,
+      "task": "long_range",
+      "loss": 4.013280868530273
+    },
+    {
+      "step": 304,
+      "task": "modular_arithmetic",
+      "loss": 4.005090713500977
+    },
+    {
+      "step": 305,
+      "task": "interference",
+      "loss": 4.1747541427612305
+    },
+    {
+      "step": 306,
+      "task": "basic_copy",
+      "loss": 4.161403179168701
+    },
+    {
+      "step": 307,
+      "task": "delayed_copy",
+      "loss": 4.178033351898193
+    },
+    {
+      "step": 308,
+      "task": "selective_copy",
+      "loss": 4.210508823394775
+    },
+    {
+      "step": 309,
+      "task": "associative_recall",
+      "loss": 4.129715442657471
+    },
+    {
+      "step": 310,
+      "task": "induction",
+      "loss": 3.1781630516052246
+    },
+    {
+      "step": 311,
+      "task": "finite_state",
+      "loss": 0.8029576539993286
+    },
+    {
+      "step": 312,
+      "task": "long_range",
+      "loss": 4.302825927734375
+    },
+    {
+      "step": 313,
+      "task": "modular_arithmetic",
+      "loss": 4.060511589050293
+    },
+    {
+      "step": 314,
+      "task": "interference",
+      "loss": 4.163185119628906
+    },
+    {
+      "step": 315,
+      "task": "basic_copy",
+      "loss": 4.166823863983154
+    },
+    {
+      "step": 316,
+      "task": "delayed_copy",
+      "loss": 4.2107319831848145
+    },
+    {
+      "step": 317,
+      "task": "selective_copy",
+      "loss": 4.263655662536621
+    },
+    {
+      "step": 318,
+      "task": "associative_recall",
+      "loss": 4.256145000457764
+    },
+    {
+      "step": 319,
+      "task": "induction",
+      "loss": 3.290339946746826
+    },
+    {
+      "step": 320,
+      "task": "finite_state",
+      "loss": 0.6805570721626282
+    },
+    {
+      "step": 321,
+      "task": "long_range",
+      "loss": 4.140229225158691
+    },
+    {
+      "step": 322,
+      "task": "modular_arithmetic",
+      "loss": 4.057088375091553
+    },
+    {
+      "step": 323,
+      "task": "interference",
+      "loss": 4.120955467224121
+    },
+    {
+      "step": 324,
+      "task": "basic_copy",
+      "loss": 4.150967121124268
+    },
+    {
+      "step": 325,
+      "task": "delayed_copy",
+      "loss": 4.2007246017456055
+    },
+    {
+      "step": 326,
+      "task": "selective_copy",
+      "loss": 4.166081428527832
+    },
+    {
+      "step": 327,
+      "task": "associative_recall",
+      "loss": 4.047308444976807
+    },
+    {
+      "step": 328,
+      "task": "induction",
+      "loss": 3.065828561782837
+    },
+    {
+      "step": 329,
+      "task": "finite_state",
+      "loss": 0.7495228052139282
+    },
+    {
+      "step": 330,
+      "task": "long_range",
+      "loss": 4.171655654907227
+    },
+    {
+      "step": 331,
+      "task": "modular_arithmetic",
+      "loss": 4.046700954437256
+    },
+    {
+      "step": 332,
+      "task": "interference",
+      "loss": 4.2367072105407715
+    },
+    {
+      "step": 333,
+      "task": "basic_copy",
+      "loss": 4.183106899261475
+    },
+    {
+      "step": 334,
+      "task": "delayed_copy",
+      "loss": 4.172452926635742
+    },
+    {
+      "step": 335,
+      "task": "selective_copy",
+      "loss": 4.149526119232178
+    },
+    {
+      "step": 336,
+      "task": "associative_recall",
+      "loss": 4.083171367645264
+    },
+    {
+      "step": 337,
+      "task": "induction",
+      "loss": 2.962536334991455
+    },
+    {
+      "step": 338,
+      "task": "finite_state",
+      "loss": 0.6963357329368591
+    },
+    {
+      "step": 339,
+      "task": "long_range",
+      "loss": 4.16226863861084
+    },
+    {
+      "step": 340,
+      "task": "modular_arithmetic",
+      "loss": 4.05403995513916
+    },
+    {
+      "step": 341,
+      "task": "interference",
+      "loss": 4.08346700668335
+    },
+    {
+      "step": 342,
+      "task": "basic_copy",
+      "loss": 4.163583278656006
+    },
+    {
+      "step": 343,
+      "task": "delayed_copy",
+      "loss": 4.150199890136719
+    },
+    {
+      "step": 344,
+      "task": "selective_copy",
+      "loss": 4.150113105773926
+    },
+    {
+      "step": 345,
+      "task": "associative_recall",
+      "loss": 4.069596290588379
+    },
+    {
+      "step": 346,
+      "task": "induction",
+      "loss": 3.0499701499938965
+    },
+    {
+      "step": 347,
+      "task": "finite_state",
+      "loss": 0.7214549779891968
+    },
+    {
+      "step": 348,
+      "task": "long_range",
+      "loss": 4.1406049728393555
+    },
+    {
+      "step": 349,
+      "task": "modular_arithmetic",
+      "loss": 4.044532775878906
+    },
+    {
+      "step": 350,
+      "task": "interference",
+      "loss": 4.177328109741211
+    },
+    {
+      "step": 351,
+      "task": "basic_copy",
+      "loss": 4.173840045928955
+    },
+    {
+      "step": 352,
+      "task": "delayed_copy",
+      "loss": 4.1535162925720215
+    },
+    {
+      "step": 353,
+      "task": "selective_copy",
+      "loss": 4.088193416595459
+    },
+    {
+      "step": 354,
+      "task": "associative_recall",
+      "loss": 4.118350028991699
+    },
+    {
+      "step": 355,
+      "task": "induction",
+      "loss": 3.070168972015381
+    },
+    {
+      "step": 356,
+      "task": "finite_state",
+      "loss": 0.70906662940979
+    },
+    {
+      "step": 357,
+      "task": "long_range",
+      "loss": 4.20806360244751
+    },
+    {
+      "step": 358,
+      "task": "modular_arithmetic",
+      "loss": 4.0427350997924805
+    },
+    {
+      "step": 359,
+      "task": "interference",
+      "loss": 4.201687812805176
+    },
+    {
+      "step": 360,
+      "task": "basic_copy",
+      "loss": 4.181395053863525
+    },
+    {
+      "step": 361,
+      "task": "delayed_copy",
+      "loss": 4.20408296585083
+    },
+    {
+      "step": 362,
+      "task": "selective_copy",
+      "loss": 4.196023464202881
+    },
+    {
+      "step": 363,
+      "task": "associative_recall",
+      "loss": 4.178598880767822
+    },
+    {
+      "step": 364,
+      "task": "induction",
+      "loss": 3.075676441192627
+    },
+    {
+      "step": 365,
+      "task": "finite_state",
+      "loss": 0.7335284948348999
+    },
+    {
+      "step": 366,
+      "task": "long_range",
+      "loss": 4.20914888381958
+    },
+    {
+      "step": 367,
+      "task": "modular_arithmetic",
+      "loss": 4.1086835861206055
+    },
+    {
+      "step": 368,
+      "task": "interference",
+      "loss": 4.173320770263672
+    },
+    {
+      "step": 369,
+      "task": "basic_copy",
+      "loss": 4.173647880554199
+    },
+    {
+      "step": 370,
+      "task": "delayed_copy",
+      "loss": 4.1649065017700195
+    },
+    {
+      "step": 371,
+      "task": "selective_copy",
+      "loss": 4.172521114349365
+    },
+    {
+      "step": 372,
+      "task": "associative_recall",
+      "loss": 4.212898254394531
+    },
+    {
+      "step": 373,
+      "task": "induction",
+      "loss": 3.110166072845459
+    },
+    {
+      "step": 374,
+      "task": "finite_state",
+      "loss": 0.7318863272666931
+    },
+    {
+      "step": 375,
+      "task": "long_range",
+      "loss": 4.184796333312988
+    },
+    {
+      "step": 376,
+      "task": "modular_arithmetic",
+      "loss": 4.09163761138916
+    },
+    {
+      "step": 377,
+      "task": "interference",
+      "loss": 4.143421173095703
+    },
+    {
+      "step": 378,
+      "task": "basic_copy",
+      "loss": 4.1533918380737305
+    },
+    {
+      "step": 379,
+      "task": "delayed_copy",
+      "loss": 4.173415184020996
+    },
+    {
+      "step": 380,
+      "task": "selective_copy",
+      "loss": 4.046297550201416
+    },
+    {
+      "step": 381,
+      "task": "associative_recall",
+      "loss": 4.217545509338379
+    },
+    {
+      "step": 382,
+      "task": "induction",
+      "loss": 3.43499755859375
+    },
+    {
+      "step": 383,
+      "task": "finite_state",
+      "loss": 0.709438681602478
+    },
+    {
+      "step": 384,
+      "task": "long_range",
+      "loss": 4.178156852722168
+    },
+    {
+      "step": 385,
+      "task": "modular_arithmetic",
+      "loss": 4.098398685455322
+    },
+    {
+      "step": 386,
+      "task": "interference",
+      "loss": 4.105961322784424
+    },
+    {
+      "step": 387,
+      "task": "basic_copy",
+      "loss": 4.116186141967773
+    },
+    {
+      "step": 388,
+      "task": "delayed_copy",
+      "loss": 4.159183979034424
+    },
+    {
+      "step": 389,
+      "task": "selective_copy",
+      "loss": 4.123049259185791
+    },
+    {
+      "step": 390,
+      "task": "associative_recall",
+      "loss": 4.12054443359375
+    },
+    {
+      "step": 391,
+      "task": "induction",
+      "loss": 3.104487419128418
+    },
+    {
+      "step": 392,
+      "task": "finite_state",
+      "loss": 0.715747594833374
+    },
+    {
+      "step": 393,
+      "task": "long_range",
+      "loss": 4.189835548400879
+    },
+    {
+      "step": 394,
+      "task": "modular_arithmetic",
+      "loss": 4.071035385131836
+    },
+    {
+      "step": 395,
+      "task": "interference",
+      "loss": 4.112335681915283
+    },
+    {
+      "step": 396,
+      "task": "basic_copy",
+      "loss": 4.149584770202637
+    },
+    {
+      "step": 397,
+      "task": "delayed_copy",
+      "loss": 4.161983966827393
+    },
+    {
+      "step": 398,
+      "task": "selective_copy",
+      "loss": 4.125454425811768
+    },
+    {
+      "step": 399,
+      "task": "associative_recall",
+      "loss": 4.041412353515625
+    },
+    {
+      "step": 400,
+      "task": "induction",
+      "loss": 2.983184576034546
+    },
+    {
+      "step": 401,
+      "task": "finite_state",
+      "loss": 0.7354630827903748
+    },
+    {
+      "step": 402,
+      "task": "long_range",
+      "loss": 4.223418235778809
+    },
+    {
+      "step": 403,
+      "task": "modular_arithmetic",
+      "loss": 4.0915350914001465
+    },
+    {
+      "step": 404,
+      "task": "interference",
+      "loss": 4.154319763183594
+    },
+    {
+      "step": 405,
+      "task": "basic_copy",
+      "loss": 4.134809970855713
+    },
+    {
+      "step": 406,
+      "task": "delayed_copy",
+      "loss": 4.160020351409912
+    },
+    {
+      "step": 407,
+      "task": "selective_copy",
+      "loss": 4.1327409744262695
+    },
+    {
+      "step": 408,
+      "task": "associative_recall",
+      "loss": 4.229757785797119
+    },
+    {
+      "step": 409,
+      "task": "induction",
+      "loss": 2.701549768447876
+    },
+    {
+      "step": 410,
+      "task": "finite_state",
+      "loss": 0.698742151260376
+    },
+    {
+      "step": 411,
+      "task": "long_range",
+      "loss": 4.239759922027588
+    },
+    {
+      "step": 412,
+      "task": "modular_arithmetic",
+      "loss": 4.189260482788086
+    },
+    {
+      "step": 413,
+      "task": "interference",
+      "loss": 4.342982769012451
+    },
+    {
+      "step": 414,
+      "task": "basic_copy",
+      "loss": 4.171057224273682
+    },
+    {
+      "step": 415,
+      "task": "delayed_copy",
+      "loss": 4.205785274505615
+    },
+    {
+      "step": 416,
+      "task": "selective_copy",
+      "loss": 4.11433744430542
+    },
+    {
+      "step": 417,
+      "task": "associative_recall",
+      "loss": 4.083066940307617
+    },
+    {
+      "step": 418,
+      "task": "induction",
+      "loss": 2.856818437576294
+    },
+    {
+      "step": 419,
+      "task": "finite_state",
+      "loss": 0.7263727784156799
+    },
+    {
+      "step": 420,
+      "task": "long_range",
+      "loss": 4.152616500854492
+    },
+    {
+      "step": 421,
+      "task": "modular_arithmetic",
+      "loss": 3.962364673614502
+    },
+    {
+      "step": 422,
+      "task": "interference",
+      "loss": 4.123712539672852
+    },
+    {
+      "step": 423,
+      "task": "basic_copy",
+      "loss": 4.149388313293457
+    },
+    {
+      "step": 424,
+      "task": "delayed_copy",
+      "loss": 4.18124532699585
+    },
+    {
+      "step": 425,
+      "task": "selective_copy",
+      "loss": 4.170882701873779
+    },
+    {
+      "step": 426,
+      "task": "associative_recall",
+      "loss": 3.773329257965088
+    },
+    {
+      "step": 427,
+      "task": "induction",
+      "loss": 3.102128505706787
+    },
+    {
+      "step": 428,
+      "task": "finite_state",
+      "loss": 0.650172770023346
+    },
+    {
+      "step": 429,
+      "task": "long_range",
+      "loss": 4.157729148864746
+    },
+    {
+      "step": 430,
+      "task": "modular_arithmetic",
+      "loss": 4.149620532989502
+    },
+    {
+      "step": 431,
+      "task": "interference",
+      "loss": 4.143332004547119
+    },
+    {
+      "step": 432,
+      "task": "basic_copy",
+      "loss": 4.157796859741211
+    },
+    {
+      "step": 433,
+      "task": "delayed_copy",
+      "loss": 4.15215539932251
+    },
+    {
+      "step": 434,
+      "task": "selective_copy",
+      "loss": 4.125296115875244
+    },
+    {
+      "step": 435,
+      "task": "associative_recall",
+      "loss": 4.14816427230835
+    },
+    {
+      "step": 436,
+      "task": "induction",
+      "loss": 2.884108543395996
+    },
+    {
+      "step": 437,
+      "task": "finite_state",
+      "loss": 0.8098199367523193
+    },
+    {
+      "step": 438,
+      "task": "long_range",
+      "loss": 4.202209949493408
+    },
+    {
+      "step": 439,
+      "task": "modular_arithmetic",
+      "loss": 3.959737777709961
+    },
+    {
+      "step": 440,
+      "task": "interference",
+      "loss": 4.2755632400512695
+    },
+    {
+      "step": 441,
+      "task": "basic_copy",
+      "loss": 4.165897369384766
+    },
+    {
+      "step": 442,
+      "task": "delayed_copy",
+      "loss": 4.190913200378418
+    },
+    {
+      "step": 443,
+      "task": "selective_copy",
+      "loss": 4.161791801452637
+    },
+    {
+      "step": 444,
+      "task": "associative_recall",
+      "loss": 4.200749397277832
+    },
+    {
+      "step": 445,
+      "task": "induction",
+      "loss": 2.9854722023010254
+    },
+    {
+      "step": 446,
+      "task": "finite_state",
+      "loss": 0.737723708152771
+    },
+    {
+      "step": 447,
+      "task": "long_range",
+      "loss": 4.136366844177246
+    },
+    {
+      "step": 448,
+      "task": "modular_arithmetic",
+      "loss": 4.0427327156066895
+    },
+    {
+      "step": 449,
+      "task": "interference",
+      "loss": 4.212557792663574
+    },
+    {
+      "step": 450,
+      "task": "basic_copy",
+      "loss": 4.1279144287109375
+    },
+    {
+      "step": 451,
+      "task": "delayed_copy",
+      "loss": 4.088377952575684
+    },
+    {
+      "step": 452,
+      "task": "selective_copy",
+      "loss": 4.0986247062683105
+    },
+    {
+      "step": 453,
+      "task": "associative_recall",
+      "loss": 4.19704532623291
+    },
+    {
+      "step": 454,
+      "task": "induction",
+      "loss": 2.1320688724517822
+    },
+    {
+      "step": 455,
+      "task": "finite_state",
+      "loss": 0.6976694464683533
+    },
+    {
+      "step": 456,
+      "task": "long_range",
+      "loss": 4.128173828125
+    },
+    {
+      "step": 457,
+      "task": "modular_arithmetic",
+      "loss": 3.783291816711426
+    },
+    {
+      "step": 458,
+      "task": "interference",
+      "loss": 4.173712730407715
+    },
+    {
+      "step": 459,
+      "task": "basic_copy",
+      "loss": 4.2031474113464355
+    },
+    {
+      "step": 460,
+      "task": "delayed_copy",
+      "loss": 4.116438388824463
+    },
+    {
+      "step": 461,
+      "task": "selective_copy",
+      "loss": 4.230860710144043
+    },
+    {
+      "step": 462,
+      "task": "associative_recall",
+      "loss": 4.417611122131348
+    },
+    {
+      "step": 463,
+      "task": "induction",
+      "loss": 2.763605833053589
+    },
+    {
+      "step": 464,
+      "task": "finite_state",
+      "loss": 0.699240505695343
+    },
+    {
+      "step": 465,
+      "task": "long_range",
+      "loss": 4.16688871383667
+    },
+    {
+      "step": 466,
+      "task": "modular_arithmetic",
+      "loss": 3.9981188774108887
+    },
+    {
+      "step": 467,
+      "task": "interference",
+      "loss": 4.273549556732178
+    },
+    {
+      "step": 468,
+      "task": "basic_copy",
+      "loss": 4.163917541503906
+    },
+    {
+      "step": 469,
+      "task": "delayed_copy",
+      "loss": 4.13394021987915
+    },
+    {
+      "step": 470,
+      "task": "selective_copy",
+      "loss": 4.262531280517578
+    },
+    {
+      "step": 471,
+      "task": "associative_recall",
+      "loss": 4.242791175842285
+    },
+    {
+      "step": 472,
+      "task": "induction",
+      "loss": 2.614590883255005
+    },
+    {
+      "step": 473,
+      "task": "finite_state",
+      "loss": 0.7557033896446228
+    },
+    {
+      "step": 474,
+      "task": "long_range",
+      "loss": 4.081089019775391
+    },
+    {
+      "step": 475,
+      "task": "modular_arithmetic",
+      "loss": 4.307289123535156
+    },
+    {
+      "step": 476,
+      "task": "interference",
+      "loss": 4.156083583831787
+    },
+    {
+      "step": 477,
+      "task": "basic_copy",
+      "loss": 4.185292720794678
+    },
+    {
+      "step": 478,
+      "task": "delayed_copy",
+      "loss": 4.167800426483154
+    },
+    {
+      "step": 479,
+      "task": "selective_copy",
+      "loss": 4.15968132019043
+    },
+    {
+      "step": 480,
+      "task": "associative_recall",
+      "loss": 4.260903358459473
+    },
+    {
+      "step": 481,
+      "task": "induction",
+      "loss": 2.6418819427490234
+    },
+    {
+      "step": 482,
+      "task": "finite_state",
+      "loss": 0.6959284543991089
+    },
+    {
+      "step": 483,
+      "task": "long_range",
+      "loss": 4.180929183959961
+    },
+    {
+      "step": 484,
+      "task": "modular_arithmetic",
+      "loss": 3.8895726203918457
+    },
+    {
+      "step": 485,
+      "task": "interference",
+      "loss": 4.127104759216309
+    },
+    {
+      "step": 486,
+      "task": "basic_copy",
+      "loss": 4.157731533050537
+    },
+    {
+      "step": 487,
+      "task": "delayed_copy",
+      "loss": 4.122053623199463
+    },
+    {
+      "step": 488,
+      "task": "selective_copy",
+      "loss": 4.076677322387695
+    },
+    {
+      "step": 489,
+      "task": "associative_recall",
+      "loss": 4.077803134918213
+    },
+    {
+      "step": 490,
+      "task": "induction",
+      "loss": 2.6900429725646973
+    },
+    {
+      "step": 491,
+      "task": "finite_state",
+      "loss": 0.7749571204185486
+    },
+    {
+      "step": 492,
+      "task": "long_range",
+      "loss": 4.280863285064697
+    },
+    {
+      "step": 493,
+      "task": "modular_arithmetic",
+      "loss": 4.416618824005127
+    },
+    {
+      "step": 494,
+      "task": "interference",
+      "loss": 4.1216230392456055
+    },
+    {
+      "step": 495,
+      "task": "basic_copy",
+      "loss": 4.195901870727539
+    },
+    {
+      "step": 496,
+      "task": "delayed_copy",
+      "loss": 4.162713527679443
+    },
+    {
+      "step": 497,
+      "task": "selective_copy",
+      "loss": 4.335752010345459
+    },
+    {
+      "step": 498,
+      "task": "associative_recall",
+      "loss": 4.064606666564941
+    },
+    {
+      "step": 499,
+      "task": "induction",
+      "loss": 2.701677083969116
+    },
+    {
+      "step": 500,
+      "task": "finite_state",
+      "loss": 0.7275738716125488
+    },
+    {
+      "step": 501,
+      "task": "long_range",
+      "loss": 4.11482048034668
+    },
+    {
+      "step": 502,
+      "task": "modular_arithmetic",
+      "loss": 3.913240432739258
+    },
+    {
+      "step": 503,
+      "task": "interference",
+      "loss": 4.171481132507324
+    },
+    {
+      "step": 504,
+      "task": "basic_copy",
+      "loss": 4.154778003692627
+    },
+    {
+      "step": 505,
+      "task": "delayed_copy",
+      "loss": 4.183382034301758
+    },
+    {
+      "step": 506,
+      "task": "selective_copy",
+      "loss": 4.107871055603027
+    },
+    {
+      "step": 507,
+      "task": "associative_recall",
+      "loss": 3.934034585952759
+    },
+    {
+      "step": 508,
+      "task": "induction",
+      "loss": 2.696439027786255
+    },
+    {
+      "step": 509,
+      "task": "finite_state",
+      "loss": 0.7353606820106506
+    },
+    {
+      "step": 510,
+      "task": "long_range",
+      "loss": 4.06999397277832
+    },
+    {
+      "step": 511,
+      "task": "modular_arithmetic",
+      "loss": 3.843620777130127
+    },
+    {
+      "step": 512,
+      "task": "interference",
+      "loss": 4.288119792938232
+    },
+    {
+      "step": 513,
+      "task": "basic_copy",
+      "loss": 4.149945259094238
+    },
+    {
+      "step": 514,
+      "task": "delayed_copy",
+      "loss": 4.158179759979248
+    },
+    {
+      "step": 515,
+      "task": "selective_copy",
+      "loss": 4.119499206542969
+    },
+    {
+      "step": 516,
+      "task": "associative_recall",
+      "loss": 4.2231574058532715
+    },
+    {
+      "step": 517,
+      "task": "induction",
+      "loss": 2.3024520874023438
+    },
+    {
+      "step": 518,
+      "task": "finite_state",
+      "loss": 0.7060698866844177
+    },
+    {
+      "step": 519,
+      "task": "long_range",
+      "loss": 4.21796989440918
+    },
+    {
+      "step": 520,
+      "task": "modular_arithmetic",
+      "loss": 4.339649200439453
+    },
+    {
+      "step": 521,
+      "task": "interference",
+      "loss": 4.243048667907715
+    },
+    {
+      "step": 522,
+      "task": "basic_copy",
+      "loss": 4.165639877319336
+    },
+    {
+      "step": 523,
+      "task": "delayed_copy",
+      "loss": 4.177502155303955
+    },
+    {
+      "step": 524,
+      "task": "selective_copy",
+      "loss": 4.169258117675781
+    },
+    {
+      "step": 525,
+      "task": "associative_recall",
+      "loss": 4.199713706970215
+    },
+    {
+      "step": 526,
+      "task": "induction",
+      "loss": 2.8326563835144043
+    },
+    {
+      "step": 527,
+      "task": "finite_state",
+      "loss": 0.7547287940979004
+    },
+    {
+      "step": 528,
+      "task": "long_range",
+      "loss": 4.262924671173096
+    },
+    {
+      "step": 529,
+      "task": "modular_arithmetic",
+      "loss": 4.194277763366699
+    },
+    {
+      "step": 530,
+      "task": "interference",
+      "loss": 4.189866542816162
+    },
+    {
+      "step": 531,
+      "task": "basic_copy",
+      "loss": 4.1757426261901855
+    },
+    {
+      "step": 532,
+      "task": "delayed_copy",
+      "loss": 4.162133693695068
+    },
+    {
+      "step": 533,
+      "task": "selective_copy",
+      "loss": 4.171453475952148
+    },
+    {
+      "step": 534,
+      "task": "associative_recall",
+      "loss": 4.406004905700684
+    },
+    {
+      "step": 535,
+      "task": "induction",
+      "loss": 2.333815097808838
+    },
+    {
+      "step": 536,
+      "task": "finite_state",
+      "loss": 0.6893932819366455
+    },
+    {
+      "step": 537,
+      "task": "long_range",
+      "loss": 4.274068355560303
+    },
+    {
+      "step": 538,
+      "task": "modular_arithmetic",
+      "loss": 4.150167465209961
+    },
+    {
+      "step": 539,
+      "task": "interference",
+      "loss": 4.131598472595215
+    },
+    {
+      "step": 540,
+      "task": "basic_copy",
+      "loss": 4.179007530212402
+    },
+    {
+      "step": 541,
+      "task": "delayed_copy",
+      "loss": 4.134045124053955
+    },
+    {
+      "step": 542,
+      "task": "selective_copy",
+      "loss": 4.1396918296813965
+    },
+    {
+      "step": 543,
+      "task": "associative_recall",
+      "loss": 4.117503643035889
+    },
+    {
+      "step": 544,
+      "task": "induction",
+      "loss": 2.419327974319458
+    },
+    {
+      "step": 545,
+      "task": "finite_state",
+      "loss": 0.7056521773338318
+    },
+    {
+      "step": 546,
+      "task": "long_range",
+      "loss": 4.201121807098389
+    },
+    {
+      "step": 547,
+      "task": "modular_arithmetic",
+      "loss": 3.955676555633545
+    },
+    {
+      "step": 548,
+      "task": "interference",
+      "loss": 4.164046287536621
+    },
+    {
+      "step": 549,
+      "task": "basic_copy",
+      "loss": 4.142331123352051
+    },
+    {
+      "step": 550,
+      "task": "delayed_copy",
+      "loss": 4.17466402053833
+    },
+    {
+      "step": 551,
+      "task": "selective_copy",
+      "loss": 4.032836437225342
+    },
+    {
+      "step": 552,
+      "task": "associative_recall",
+      "loss": 4.421886920928955
+    },
+    {
+      "step": 553,
+      "task": "induction",
+      "loss": 2.20580792427063
+    },
+    {
+      "step": 554,
+      "task": "finite_state",
+      "loss": 0.7100411653518677
+    },
+    {
+      "step": 555,
+      "task": "long_range",
+      "loss": 4.005129337310791
+    },
+    {
+      "step": 556,
+      "task": "modular_arithmetic",
+      "loss": 3.773120880126953
+    },
+    {
+      "step": 557,
+      "task": "interference",
+      "loss": 4.303843021392822
+    },
+    {
+      "step": 558,
+      "task": "basic_copy",
+      "loss": 4.232822895050049
+    },
+    {
+      "step": 559,
+      "task": "delayed_copy",
+      "loss": 4.205088138580322
+    },
+    {
+      "step": 560,
+      "task": "selective_copy",
+      "loss": 4.2110700607299805
+    },
+    {
+      "step": 561,
+      "task": "associative_recall",
+      "loss": 4.12387752532959
+    },
+    {
+      "step": 562,
+      "task": "induction",
+      "loss": 2.6652321815490723
+    },
+    {
+      "step": 563,
+      "task": "finite_state",
+      "loss": 0.7155603766441345
+    },
+    {
+      "step": 564,
+      "task": "long_range",
+      "loss": 4.2900285720825195
+    },
+    {
+      "step": 565,
+      "task": "modular_arithmetic",
+      "loss": 3.9733266830444336
+    },
+    {
+      "step": 566,
+      "task": "interference",
+      "loss": 4.0431084632873535
+    },
+    {
+      "step": 567,
+      "task": "basic_copy",
+      "loss": 4.208690166473389
+    },
+    {
+      "step": 568,
+      "task": "delayed_copy",
+      "loss": 4.268569469451904
+    },
+    {
+      "step": 569,
+      "task": "selective_copy",
+      "loss": 4.040196418762207
+    },
+    {
+      "step": 570,
+      "task": "associative_recall",
+      "loss": 4.360746383666992
+    },
+    {
+      "step": 571,
+      "task": "induction",
+      "loss": 2.1871705055236816
+    },
+    {
+      "step": 572,
+      "task": "finite_state",
+      "loss": 0.7000950574874878
+    },
+    {
+      "step": 573,
+      "task": "long_range",
+      "loss": 4.044967174530029
+    },
+    {
+      "step": 574,
+      "task": "modular_arithmetic",
+      "loss": 3.986762523651123
+    },
+    {
+      "step": 575,
+      "task": "interference",
+      "loss": 4.29750394821167
+    },
+    {
+      "step": 576,
+      "task": "basic_copy",
+      "loss": 4.091804504394531
+    },
+    {
+      "step": 577,
+      "task": "delayed_copy",
+      "loss": 4.1295623779296875
+    },
+    {
+      "step": 578,
+      "task": "selective_copy",
+      "loss": 4.165010929107666
+    },
+    {
+      "step": 579,
+      "task": "associative_recall",
+      "loss": 4.043931007385254
+    },
+    {
+      "step": 580,
+      "task": "induction",
+      "loss": 2.614482879638672
+    },
+    {
+      "step": 581,
+      "task": "finite_state",
+      "loss": 0.7450845241546631
+    },
+    {
+      "step": 582,
+      "task": "long_range",
+      "loss": 4.078422546386719
+    },
+    {
+      "step": 583,
+      "task": "modular_arithmetic",
+      "loss": 3.9874157905578613
+    },
+    {
+      "step": 584,
+      "task": "interference",
+      "loss": 4.176144599914551
+    },
+    {
+      "step": 585,
+      "task": "basic_copy",
+      "loss": 4.11901330947876
+    },
+    {
+      "step": 586,
+      "task": "delayed_copy",
+      "loss": 4.125275135040283
+    },
+    {
+      "step": 587,
+      "task": "selective_copy",
+      "loss": 3.950791120529175
+    },
+    {
+      "step": 588,
+      "task": "associative_recall",
+      "loss": 4.312216281890869
+    },
+    {
+      "step": 589,
+      "task": "induction",
+      "loss": 2.152322769165039
+    },
+    {
+      "step": 590,
+      "task": "finite_state",
+      "loss": 0.6991264820098877
+    },
+    {
+      "step": 591,
+      "task": "long_range",
+      "loss": 4.032684803009033
+    },
+    {
+      "step": 592,
+      "task": "modular_arithmetic",
+      "loss": 4.011085510253906
+    },
+    {
+      "step": 593,
+      "task": "interference",
+      "loss": 4.035569667816162
+    },
+    {
+      "step": 594,
+      "task": "basic_copy",
+      "loss": 4.192222595214844
+    },
+    {
+      "step": 595,
+      "task": "delayed_copy",
+      "loss": 4.162386894226074
+    },
+    {
+      "step": 596,
+      "task": "selective_copy",
+      "loss": 4.262317657470703
+    },
+    {
+      "step": 597,
+      "task": "associative_recall",
+      "loss": 4.175687789916992
+    },
+    {
+      "step": 598,
+      "task": "induction",
+      "loss": 2.2928149700164795
+    },
+    {
+      "step": 599,
+      "task": "finite_state",
+      "loss": 0.7474167943000793
+    },
+    {
+      "step": 600,
+      "task": "long_range",
+      "loss": 4.140741348266602
+    },
+    {
+      "step": 601,
+      "task": "modular_arithmetic",
+      "loss": 4.247376441955566
+    },
+    {
+      "step": 602,
+      "task": "interference",
+      "loss": 4.142268657684326
+    },
+    {
+      "step": 603,
+      "task": "basic_copy",
+      "loss": 4.145854473114014
+    },
+    {
+      "step": 604,
+      "task": "delayed_copy",
+      "loss": 4.208144664764404
+    },
+    {
+      "step": 605,
+      "task": "selective_copy",
+      "loss": 4.082720756530762
+    },
+    {
+      "step": 606,
+      "task": "associative_recall",
+      "loss": 4.155355453491211
+    },
+    {
+      "step": 607,
+      "task": "induction",
+      "loss": 2.041787624359131
+    },
+    {
+      "step": 608,
+      "task": "finite_state",
+      "loss": 0.7188959717750549
+    },
+    {
+      "step": 609,
+      "task": "long_range",
+      "loss": 4.077948570251465
+    },
+    {
+      "step": 610,
+      "task": "modular_arithmetic",
+      "loss": 4.235437393188477
+    },
+    {
+      "step": 611,
+      "task": "interference",
+      "loss": 4.078470230102539
+    },
+    {
+      "step": 612,
+      "task": "basic_copy",
+      "loss": 4.174407482147217
+    },
+    {
+      "step": 613,
+      "task": "delayed_copy",
+      "loss": 4.1007513999938965
+    },
+    {
+      "step": 614,
+      "task": "selective_copy",
+      "loss": 4.240783214569092
+    },
+    {
+      "step": 615,
+      "task": "associative_recall",
+      "loss": 4.115956783294678
+    },
+    {
+      "step": 616,
+      "task": "induction",
+      "loss": 2.3554141521453857
+    },
+    {
+      "step": 617,
+      "task": "finite_state",
+      "loss": 0.683961033821106
+    },
+    {
+      "step": 618,
+      "task": "long_range",
+      "loss": 4.1172308921813965
+    },
+    {
+      "step": 619,
+      "task": "modular_arithmetic",
+      "loss": 3.8902764320373535
+    },
+    {
+      "step": 620,
+      "task": "interference",
+      "loss": 4.28472900390625
+    },
+    {
+      "step": 621,
+      "task": "basic_copy",
+      "loss": 4.107800483703613
+    },
+    {
+      "step": 622,
+      "task": "delayed_copy",
+      "loss": 4.1535234451293945
+    },
+    {
+      "step": 623,
+      "task": "selective_copy",
+      "loss": 4.139896869659424
+    },
+    {
+      "step": 624,
+      "task": "associative_recall",
+      "loss": 4.158349990844727
+    },
+    {
+      "step": 625,
+      "task": "induction",
+      "loss": 2.339526414871216
+    },
+    {
+      "step": 626,
+      "task": "finite_state",
+      "loss": 0.6950901746749878
+    },
+    {
+      "step": 627,
+      "task": "long_range",
+      "loss": 4.047037124633789
+    },
+    {
+      "step": 628,
+      "task": "modular_arithmetic",
+      "loss": 4.032804489135742
+    },
+    {
+      "step": 629,
+      "task": "interference",
+      "loss": 4.089693069458008
+    },
+    {
+      "step": 630,
+      "task": "basic_copy",
+      "loss": 4.126323699951172
+    },
+    {
+      "step": 631,
+      "task": "delayed_copy",
+      "loss": 4.094411849975586
+    },
+    {
+      "step": 632,
+      "task": "selective_copy",
+      "loss": 4.220212936401367
+    },
+    {
+      "step": 633,
+      "task": "associative_recall",
+      "loss": 4.2343244552612305
+    },
+    {
+      "step": 634,
+      "task": "induction",
+      "loss": 2.085310697555542
+    },
+    {
+      "step": 635,
+      "task": "finite_state",
+      "loss": 0.7084310054779053
+    },
+    {
+      "step": 636,
+      "task": "long_range",
+      "loss": 4.178224086761475
+    },
+    {
+      "step": 637,
+      "task": "modular_arithmetic",
+      "loss": 4.050495147705078
+    },
+    {
+      "step": 638,
+      "task": "interference",
+      "loss": 4.193424701690674
+    },
+    {
+      "step": 639,
+      "task": "basic_copy",
+      "loss": 4.147239685058594
+    },
+    {
+      "step": 640,
+      "task": "delayed_copy",
+      "loss": 4.124544143676758
+    },
+    {
+      "step": 641,
+      "task": "selective_copy",
+      "loss": 4.272210597991943
+    },
+    {
+      "step": 642,
+      "task": "associative_recall",
+      "loss": 4.312782287597656
+    },
+    {
+      "step": 643,
+      "task": "induction",
+      "loss": 1.6839739084243774
+    },
+    {
+      "step": 644,
+      "task": "finite_state",
+      "loss": 0.6933826804161072
+    },
+    {
+      "step": 645,
+      "task": "long_range",
+      "loss": 4.531054496765137
+    },
+    {
+      "step": 646,
+      "task": "modular_arithmetic",
+      "loss": 4.151812553405762
+    },
+    {
+      "step": 647,
+      "task": "interference",
+      "loss": 4.174899101257324
+    },
+    {
+      "step": 648,
+      "task": "basic_copy",
+      "loss": 4.100589275360107
+    },
+    {
+      "step": 649,
+      "task": "delayed_copy",
+      "loss": 4.119235992431641
+    },
+    {
+      "step": 650,
+      "task": "selective_copy",
+      "loss": 4.46461296081543
+    },
+    {
+      "step": 651,
+      "task": "associative_recall",
+      "loss": 4.0816850662231445
+    },
+    {
+      "step": 652,
+      "task": "induction",
+      "loss": 1.4805610179901123
+    },
+    {
+      "step": 653,
+      "task": "finite_state",
+      "loss": 0.7443040609359741
+    },
+    {
+      "step": 654,
+      "task": "long_range",
+      "loss": 4.0103325843811035
+    },
+    {
+      "step": 655,
+      "task": "modular_arithmetic",
+      "loss": 3.9522905349731445
+    },
+    {
+      "step": 656,
+      "task": "interference",
+      "loss": 4.348885536193848
+    },
+    {
+      "step": 657,
+      "task": "basic_copy",
+      "loss": 4.160832405090332
+    },
+    {
+      "step": 658,
+      "task": "delayed_copy",
+      "loss": 4.1452202796936035
+    },
+    {
+      "step": 659,
+      "task": "selective_copy",
+      "loss": 4.084489822387695
+    },
+    {
+      "step": 660,
+      "task": "associative_recall",
+      "loss": 4.3068413734436035
+    },
+    {
+      "step": 661,
+      "task": "induction",
+      "loss": 1.6625877618789673
+    },
+    {
+      "step": 662,
+      "task": "finite_state",
+      "loss": 0.6929873824119568
+    },
+    {
+      "step": 663,
+      "task": "long_range",
+      "loss": 4.1353349685668945
+    },
+    {
+      "step": 664,
+      "task": "modular_arithmetic",
+      "loss": 4.002586841583252
+    },
+    {
+      "step": 665,
+      "task": "interference",
+      "loss": 4.205544948577881
+    },
+    {
+      "step": 666,
+      "task": "basic_copy",
+      "loss": 4.156794548034668
+    },
+    {
+      "step": 667,
+      "task": "delayed_copy",
+      "loss": 4.139166355133057
+    },
+    {
+      "step": 668,
+      "task": "selective_copy",
+      "loss": 4.195734024047852
+    },
+    {
+      "step": 669,
+      "task": "associative_recall",
+      "loss": 4.005461692810059
+    },
+    {
+      "step": 670,
+      "task": "induction",
+      "loss": 1.6836131811141968
+    },
+    {
+      "step": 671,
+      "task": "finite_state",
+      "loss": 0.7734139561653137
+    },
+    {
+      "step": 672,
+      "task": "long_range",
+      "loss": 4.272778034210205
+    },
+    {
+      "step": 673,
+      "task": "modular_arithmetic",
+      "loss": 4.053647041320801
+    },
+    {
+      "step": 674,
+      "task": "interference",
+      "loss": 4.070886611938477
+    },
+    {
+      "step": 675,
+      "task": "basic_copy",
+      "loss": 4.146951675415039
+    },
+    {
+      "step": 676,
+      "task": "delayed_copy",
+      "loss": 4.16259765625
+    },
+    {
+      "step": 677,
+      "task": "selective_copy",
+      "loss": 4.178701400756836
+    },
+    {
+      "step": 678,
+      "task": "associative_recall",
+      "loss": 4.186701774597168
+    },
+    {
+      "step": 679,
+      "task": "induction",
+      "loss": 1.93973708152771
+    },
+    {
+      "step": 680,
+      "task": "finite_state",
+      "loss": 0.6822811365127563
+    },
+    {
+      "step": 681,
+      "task": "long_range",
+      "loss": 4.023531913757324
+    },
+    {
+      "step": 682,
+      "task": "modular_arithmetic",
+      "loss": 4.021609306335449
+    },
+    {
+      "step": 683,
+      "task": "interference",
+      "loss": 4.169958114624023
+    },
+    {
+      "step": 684,
+      "task": "basic_copy",
+      "loss": 4.145153045654297
+    },
+    {
+      "step": 685,
+      "task": "delayed_copy",
+      "loss": 4.200620174407959
+    },
+    {
+      "step": 686,
+      "task": "selective_copy",
+      "loss": 4.143129348754883
+    },
+    {
+      "step": 687,
+      "task": "associative_recall",
+      "loss": 3.9924564361572266
+    },
+    {
+      "step": 688,
+      "task": "induction",
+      "loss": 1.5655441284179688
+    },
+    {
+      "step": 689,
+      "task": "finite_state",
+      "loss": 0.7128117084503174
+    },
+    {
+      "step": 690,
+      "task": "long_range",
+      "loss": 3.8992207050323486
+    },
+    {
+      "step": 691,
+      "task": "modular_arithmetic",
+      "loss": 4.086411952972412
+    },
+    {
+      "step": 692,
+      "task": "interference",
+      "loss": 4.091704368591309
+    },
+    {
+      "step": 693,
+      "task": "basic_copy",
+      "loss": 4.045072555541992
+    },
+    {
+      "step": 694,
+      "task": "delayed_copy",
+      "loss": 4.083553791046143
+    },
+    {
+      "step": 695,
+      "task": "selective_copy",
+      "loss": 4.053342342376709
+    },
+    {
+      "step": 696,
+      "task": "associative_recall",
+      "loss": 4.183401584625244
+    },
+    {
+      "step": 697,
+      "task": "induction",
+      "loss": 1.4384448528289795
+    },
+    {
+      "step": 698,
+      "task": "finite_state",
+      "loss": 0.6613588333129883
+    },
+    {
+      "step": 699,
+      "task": "long_range",
+      "loss": 4.463289260864258
+    },
+    {
+      "step": 700,
+      "task": "modular_arithmetic",
+      "loss": 3.9887027740478516
+    },
+    {
+      "step": 701,
+      "task": "interference",
+      "loss": 4.1793951988220215
+    },
+    {
+      "step": 702,
+      "task": "basic_copy",
+      "loss": 4.005977630615234
+    },
+    {
+      "step": 703,
+      "task": "delayed_copy",
+      "loss": 4.032721996307373
+    },
+    {
+      "step": 704,
+      "task": "selective_copy",
+      "loss": 3.9730305671691895
+    },
+    {
+      "step": 705,
+      "task": "associative_recall",
+      "loss": 4.13454008102417
+    },
+    {
+      "step": 706,
+      "task": "induction",
+      "loss": 1.8220059871673584
+    },
+    {
+      "step": 707,
+      "task": "finite_state",
+      "loss": 0.7422922253608704
+    },
+    {
+      "step": 708,
+      "task": "long_range",
+      "loss": 4.120685577392578
+    },
+    {
+      "step": 709,
+      "task": "modular_arithmetic",
+      "loss": 3.7552928924560547
+    },
+    {
+      "step": 710,
+      "task": "interference",
+      "loss": 4.140872001647949
+    },
+    {
+      "step": 711,
+      "task": "basic_copy",
+      "loss": 4.075159549713135
+    },
+    {
+      "step": 712,
+      "task": "delayed_copy",
+      "loss": 4.158816814422607
+    },
+    {
+      "step": 713,
+      "task": "selective_copy",
+      "loss": 4.051610469818115
+    },
+    {
+      "step": 714,
+      "task": "associative_recall",
+      "loss": 4.218624114990234
+    },
+    {
+      "step": 715,
+      "task": "induction",
+      "loss": 2.160348415374756
+    },
+    {
+      "step": 716,
+      "task": "finite_state",
+      "loss": 0.7274166345596313
+    },
+    {
+      "step": 717,
+      "task": "long_range",
+      "loss": 4.285399436950684
+    },
+    {
+      "step": 718,
+      "task": "modular_arithmetic",
+      "loss": 3.904499053955078
+    },
+    {
+      "step": 719,
+      "task": "interference",
+      "loss": 4.373824596405029
+    },
+    {
+      "step": 720,
+      "task": "basic_copy",
+      "loss": 4.091559410095215
+    },
+    {
+      "step": 721,
+      "task": "delayed_copy",
+      "loss": 4.141738414764404
+    },
+    {
+      "step": 722,
+      "task": "selective_copy",
+      "loss": 3.982947826385498
+    },
+    {
+      "step": 723,
+      "task": "associative_recall",
+      "loss": 3.752263069152832
+    },
+    {
+      "step": 724,
+      "task": "induction",
+      "loss": 1.3103673458099365
+    },
+    {
+      "step": 725,
+      "task": "finite_state",
+      "loss": 0.6821165084838867
+    },
+    {
+      "step": 726,
+      "task": "long_range",
+      "loss": 4.075525283813477
+    },
+    {
+      "step": 727,
+      "task": "modular_arithmetic",
+      "loss": 4.340177536010742
+    },
+    {
+      "step": 728,
+      "task": "interference",
+      "loss": 4.1085734367370605
+    },
+    {
+      "step": 729,
+      "task": "basic_copy",
+      "loss": 4.103402614593506
+    },
+    {
+      "step": 730,
+      "task": "delayed_copy",
+      "loss": 4.098643779754639
+    },
+    {
+      "step": 731,
+      "task": "selective_copy",
+      "loss": 4.141916751861572
+    },
+    {
+      "step": 732,
+      "task": "associative_recall",
+      "loss": 4.1980204582214355
+    },
+    {
+      "step": 733,
+      "task": "induction",
+      "loss": 1.721422553062439
+    },
+    {
+      "step": 734,
+      "task": "finite_state",
+      "loss": 0.7019959092140198
+    },
+    {
+      "step": 735,
+      "task": "long_range",
+      "loss": 4.32811164855957
+    },
+    {
+      "step": 736,
+      "task": "modular_arithmetic",
+      "loss": 4.2824578285217285
+    },
+    {
+      "step": 737,
+      "task": "interference",
+      "loss": 4.178581237792969
+    },
+    {
+      "step": 738,
+      "task": "basic_copy",
+      "loss": 4.085146427154541
+    },
+    {
+      "step": 739,
+      "task": "delayed_copy",
+      "loss": 4.124327182769775
+    },
+    {
+      "step": 740,
+      "task": "selective_copy",
+      "loss": 4.137808322906494
+    },
+    {
+      "step": 741,
+      "task": "associative_recall",
+      "loss": 4.455330848693848
+    },
+    {
+      "step": 742,
+      "task": "induction",
+      "loss": 2.0047340393066406
+    },
+    {
+      "step": 743,
+      "task": "finite_state",
+      "loss": 0.6943914890289307
+    },
+    {
+      "step": 744,
+      "task": "long_range",
+      "loss": 4.405703544616699
+    },
+    {
+      "step": 745,
+      "task": "modular_arithmetic",
+      "loss": 4.265905857086182
+    },
+    {
+      "step": 746,
+      "task": "interference",
+      "loss": 4.277554512023926
+    },
+    {
+      "step": 747,
+      "task": "basic_copy",
+      "loss": 4.12083101272583
+    },
+    {
+      "step": 748,
+      "task": "delayed_copy",
+      "loss": 4.080415725708008
+    },
+    {
+      "step": 749,
+      "task": "selective_copy",
+      "loss": 3.7969305515289307
+    },
+    {
+      "step": 750,
+      "task": "associative_recall",
+      "loss": 4.560942649841309
+    },
+    {
+      "step": 751,
+      "task": "induction",
+      "loss": 0.9531022906303406
+    },
+    {
+      "step": 752,
+      "task": "finite_state",
+      "loss": 0.6676551699638367
+    },
+    {
+      "step": 753,
+      "task": "long_range",
+      "loss": 4.159262657165527
+    },
+    {
+      "step": 754,
+      "task": "modular_arithmetic",
+      "loss": 3.9900450706481934
+    },
+    {
+      "step": 755,
+      "task": "interference",
+      "loss": 4.134771823883057
+    },
+    {
+      "step": 756,
+      "task": "basic_copy",
+      "loss": 4.055821418762207
+    },
+    {
+      "step": 757,
+      "task": "delayed_copy",
+      "loss": 4.023110866546631
+    },
+    {
+      "step": 758,
+      "task": "selective_copy",
+      "loss": 3.8333303928375244
+    },
+    {
+      "step": 759,
+      "task": "associative_recall",
+      "loss": 4.023562431335449
+    },
+    {
+      "step": 760,
+      "task": "induction",
+      "loss": 1.6165481805801392
+    },
+    {
+      "step": 761,
+      "task": "finite_state",
+      "loss": 0.6718192100524902
+    },
+    {
+      "step": 762,
+      "task": "long_range",
+      "loss": 4.150633335113525
+    },
+    {
+      "step": 763,
+      "task": "modular_arithmetic",
+      "loss": 4.497584342956543
+    },
+    {
+      "step": 764,
+      "task": "interference",
+      "loss": 4.130157947540283
+    },
+    {
+      "step": 765,
+      "task": "basic_copy",
+      "loss": 4.113041877746582
+    },
+    {
+      "step": 766,
+      "task": "delayed_copy",
+      "loss": 4.175773620605469
+    },
+    {
+      "step": 767,
+      "task": "selective_copy",
+      "loss": 4.113378524780273
+    },
+    {
+      "step": 768,
+      "task": "associative_recall",
+      "loss": 3.2084364891052246
+    },
+    {
+      "step": 769,
+      "task": "induction",
+      "loss": 1.042311429977417
+    },
+    {
+      "step": 770,
+      "task": "finite_state",
+      "loss": 0.7397733926773071
+    },
+    {
+      "step": 771,
+      "task": "long_range",
+      "loss": 4.164024829864502
+    },
+    {
+      "step": 772,
+      "task": "modular_arithmetic",
+      "loss": 4.407418251037598
+    },
+    {
+      "step": 773,
+      "task": "interference",
+      "loss": 3.9096243381500244
+    },
+    {
+      "step": 774,
+      "task": "basic_copy",
+      "loss": 4.034770965576172
+    },
+    {
+      "step": 775,
+      "task": "delayed_copy",
+      "loss": 4.105240821838379
+    },
+    {
+      "step": 776,
+      "task": "selective_copy",
+      "loss": 4.194108486175537
+    },
+    {
+      "step": 777,
+      "task": "associative_recall",
+      "loss": 4.858212471008301
+    },
+    {
+      "step": 778,
+      "task": "induction",
+      "loss": 2.181788444519043
+    },
+    {
+      "step": 779,
+      "task": "finite_state",
+      "loss": 0.7275861501693726
+    },
+    {
+      "step": 780,
+      "task": "long_range",
+      "loss": 4.4105682373046875
+    },
+    {
+      "step": 781,
+      "task": "modular_arithmetic",
+      "loss": 4.061663627624512
+    },
+    {
+      "step": 782,
+      "task": "interference",
+      "loss": 4.05964994430542
+    },
+    {
+      "step": 783,
+      "task": "basic_copy",
+      "loss": 4.005337238311768
+    },
+    {
+      "step": 784,
+      "task": "delayed_copy",
+      "loss": 4.035322189331055
+    },
+    {
+      "step": 785,
+      "task": "selective_copy",
+      "loss": 4.1007256507873535
+    },
+    {
+      "step": 786,
+      "task": "associative_recall",
+      "loss": 3.9875149726867676
+    },
+    {
+      "step": 787,
+      "task": "induction",
+      "loss": 1.3613007068634033
+    },
+    {
+      "step": 788,
+      "task": "finite_state",
+      "loss": 0.7001653909683228
+    },
+    {
+      "step": 789,
+      "task": "long_range",
+      "loss": 4.540040016174316
+    },
+    {
+      "step": 790,
+      "task": "modular_arithmetic",
+      "loss": 3.9381699562072754
+    },
+    {
+      "step": 791,
+      "task": "interference",
+      "loss": 4.0138468742370605
+    },
+    {
+      "step": 792,
+      "task": "basic_copy",
+      "loss": 3.978511095046997
+    },
+    {
+      "step": 793,
+      "task": "delayed_copy",
+      "loss": 4.0583930015563965
+    },
+    {
+      "step": 794,
+      "task": "selective_copy",
+      "loss": 4.029102802276611
+    },
+    {
+      "step": 795,
+      "task": "associative_recall",
+      "loss": 3.5252742767333984
+    },
+    {
+      "step": 796,
+      "task": "induction",
+      "loss": 1.068091630935669
+    },
+    {
+      "step": 797,
+      "task": "finite_state",
+      "loss": 0.6922651529312134
+    },
+    {
+      "step": 798,
+      "task": "long_range",
+      "loss": 4.127875804901123
+    },
+    {
+      "step": 799,
+      "task": "modular_arithmetic",
+      "loss": 3.8984837532043457
+    },
+    {
+      "step": 800,
+      "task": "interference",
+      "loss": 4.275150775909424
+    },
+    {
+      "step": 801,
+      "task": "basic_copy",
+      "loss": 3.896547317504883
+    },
+    {
+      "step": 802,
+      "task": "delayed_copy",
+      "loss": 3.9797465801239014
+    },
+    {
+      "step": 803,
+      "task": "selective_copy",
+      "loss": 4.196420192718506
+    },
+    {
+      "step": 804,
+      "task": "associative_recall",
+      "loss": 4.589266300201416
+    },
+    {
+      "step": 805,
+      "task": "induction",
+      "loss": 1.4900362491607666
+    },
+    {
+      "step": 806,
+      "task": "finite_state",
+      "loss": 0.6784103512763977
+    },
+    {
+      "step": 807,
+      "task": "long_range",
+      "loss": 4.128147602081299
+    },
+    {
+      "step": 808,
+      "task": "modular_arithmetic",
+      "loss": 4.310856819152832
+    },
+    {
+      "step": 809,
+      "task": "interference",
+      "loss": 4.055136680603027
+    },
+    {
+      "step": 810,
+      "task": "basic_copy",
+      "loss": 3.9279792308807373
+    },
+    {
+      "step": 811,
+      "task": "delayed_copy",
+      "loss": 4.114060401916504
+    },
+    {
+      "step": 812,
+      "task": "selective_copy",
+      "loss": 4.133177757263184
+    },
+    {
+      "step": 813,
+      "task": "associative_recall",
+      "loss": 3.9666829109191895
+    },
+    {
+      "step": 814,
+      "task": "induction",
+      "loss": 1.3265799283981323
+    },
+    {
+      "step": 815,
+      "task": "finite_state",
+      "loss": 0.7071889638900757
+    },
+    {
+      "step": 816,
+      "task": "long_range",
+      "loss": 4.316875457763672
+    },
+    {
+      "step": 817,
+      "task": "modular_arithmetic",
+      "loss": 4.289238929748535
+    },
+    {
+      "step": 818,
+      "task": "interference",
+      "loss": 4.014220237731934
+    },
+    {
+      "step": 819,
+      "task": "basic_copy",
+      "loss": 3.932108163833618
+    },
+    {
+      "step": 820,
+      "task": "delayed_copy",
+      "loss": 4.065066337585449
+    },
+    {
+      "step": 821,
+      "task": "selective_copy",
+      "loss": 3.9975903034210205
+    },
+    {
+      "step": 822,
+      "task": "associative_recall",
+      "loss": 4.289200782775879
+    },
+    {
+      "step": 823,
+      "task": "induction",
+      "loss": 1.3034237623214722
+    },
+    {
+      "step": 824,
+      "task": "finite_state",
+      "loss": 0.7422937154769897
+    },
+    {
+      "step": 825,
+      "task": "long_range",
+      "loss": 4.223336219787598
+    },
+    {
+      "step": 826,
+      "task": "modular_arithmetic",
+      "loss": 4.092132091522217
+    },
+    {
+      "step": 827,
+      "task": "interference",
+      "loss": 4.0255279541015625
+    },
+    {
+      "step": 828,
+      "task": "basic_copy",
+      "loss": 3.9684200286865234
+    },
+    {
+      "step": 829,
+      "task": "delayed_copy",
+      "loss": 3.999730110168457
+    },
+    {
+      "step": 830,
+      "task": "selective_copy",
+      "loss": 4.340261936187744
+    },
+    {
+      "step": 831,
+      "task": "associative_recall",
+      "loss": 4.534111499786377
+    },
+    {
+      "step": 832,
+      "task": "induction",
+      "loss": 1.336168885231018
+    },
+    {
+      "step": 833,
+      "task": "finite_state",
+      "loss": 0.690385639667511
+    },
+    {
+      "step": 834,
+      "task": "long_range",
+      "loss": 4.150594711303711
+    },
+    {
+      "step": 835,
+      "task": "modular_arithmetic",
+      "loss": 3.9474401473999023
+    },
+    {
+      "step": 836,
+      "task": "interference",
+      "loss": 4.380373954772949
+    },
+    {
+      "step": 837,
+      "task": "basic_copy",
+      "loss": 3.9883623123168945
+    },
+    {
+      "step": 838,
+      "task": "delayed_copy",
+      "loss": 4.079869747161865
+    },
+    {
+      "step": 839,
+      "task": "selective_copy",
+      "loss": 4.216920852661133
+    },
+    {
+      "step": 840,
+      "task": "associative_recall",
+      "loss": 3.924656391143799
+    },
+    {
+      "step": 841,
+      "task": "induction",
+      "loss": 1.1849443912506104
+    },
+    {
+      "step": 842,
+      "task": "finite_state",
+      "loss": 0.6716858744621277
+    },
+    {
+      "step": 843,
+      "task": "long_range",
+      "loss": 3.4245643615722656
+    },
+    {
+      "step": 844,
+      "task": "modular_arithmetic",
+      "loss": 4.239747524261475
+    },
+    {
+      "step": 845,
+      "task": "interference",
+      "loss": 3.931206226348877
+    },
+    {
+      "step": 846,
+      "task": "basic_copy",
+      "loss": 3.985593557357788
+    },
+    {
+      "step": 847,
+      "task": "delayed_copy",
+      "loss": 4.0240960121154785
+    },
+    {
+      "step": 848,
+      "task": "selective_copy",
+      "loss": 3.9420077800750732
+    },
+    {
+      "step": 849,
+      "task": "associative_recall",
+      "loss": 4.446126937866211
+    },
+    {
+      "step": 850,
+      "task": "induction",
+      "loss": 1.018254041671753
+    },
+    {
+      "step": 851,
+      "task": "finite_state",
+      "loss": 0.7488943338394165
+    },
+    {
+      "step": 852,
+      "task": "long_range",
+      "loss": 4.145461082458496
+    },
+    {
+      "step": 853,
+      "task": "modular_arithmetic",
+      "loss": 4.15061616897583
+    },
+    {
+      "step": 854,
+      "task": "interference",
+      "loss": 4.156277656555176
+    },
+    {
+      "step": 855,
+      "task": "basic_copy",
+      "loss": 3.9340953826904297
+    },
+    {
+      "step": 856,
+      "task": "delayed_copy",
+      "loss": 3.9999468326568604
+    },
+    {
+      "step": 857,
+      "task": "selective_copy",
+      "loss": 3.8147733211517334
+    },
+    {
+      "step": 858,
+      "task": "associative_recall",
+      "loss": 4.9417009353637695
+    },
+    {
+      "step": 859,
+      "task": "induction",
+      "loss": 1.0883857011795044
+    },
+    {
+      "step": 860,
+      "task": "finite_state",
+      "loss": 0.717560887336731
+    },
+    {
+      "step": 861,
+      "task": "long_range",
+      "loss": 3.9035258293151855
+    },
+    {
+      "step": 862,
+      "task": "modular_arithmetic",
+      "loss": 4.218666076660156
+    },
+    {
+      "step": 863,
+      "task": "interference",
+      "loss": 3.962538003921509
+    },
+    {
+      "step": 864,
+      "task": "basic_copy",
+      "loss": 3.8736250400543213
+    },
+    {
+      "step": 865,
+      "task": "delayed_copy",
+      "loss": 3.9384231567382812
+    },
+    {
+      "step": 866,
+      "task": "selective_copy",
+      "loss": 4.033756256103516
+    },
+    {
+      "step": 867,
+      "task": "associative_recall",
+      "loss": 4.193442344665527
+    },
+    {
+      "step": 868,
+      "task": "induction",
+      "loss": 1.2541873455047607
+    },
+    {
+      "step": 869,
+      "task": "finite_state",
+      "loss": 0.6866514682769775
+    },
+    {
+      "step": 870,
+      "task": "long_range",
+      "loss": 4.25180721282959
+    },
+    {
+      "step": 871,
+      "task": "modular_arithmetic",
+      "loss": 4.152068138122559
+    },
+    {
+      "step": 872,
+      "task": "interference",
+      "loss": 3.852893352508545
+    },
+    {
+      "step": 873,
+      "task": "basic_copy",
+      "loss": 3.883826494216919
+    },
+    {
+      "step": 874,
+      "task": "delayed_copy",
+      "loss": 3.8807191848754883
+    },
+    {
+      "step": 875,
+      "task": "selective_copy",
+      "loss": 3.8740508556365967
+    },
+    {
+      "step": 876,
+      "task": "associative_recall",
+      "loss": 3.8556079864501953
+    },
+    {
+      "step": 877,
+      "task": "induction",
+      "loss": 0.8528186082839966
+    },
+    {
+      "step": 878,
+      "task": "finite_state",
+      "loss": 0.6684043407440186
+    },
+    {
+      "step": 879,
+      "task": "long_range",
+      "loss": 3.8448917865753174
+    },
+    {
+      "step": 880,
+      "task": "modular_arithmetic",
+      "loss": 3.587998628616333
+    },
+    {
+      "step": 881,
+      "task": "interference",
+      "loss": 4.243940830230713
+    },
+    {
+      "step": 882,
+      "task": "basic_copy",
+      "loss": 3.8887951374053955
+    },
+    {
+      "step": 883,
+      "task": "delayed_copy",
+      "loss": 3.9419476985931396
+    },
+    {
+      "step": 884,
+      "task": "selective_copy",
+      "loss": 4.139314651489258
+    },
+    {
+      "step": 885,
+      "task": "associative_recall",
+      "loss": 6.664731979370117
+    },
+    {
+      "step": 886,
+      "task": "induction",
+      "loss": 1.1524479389190674
+    },
+    {
+      "step": 887,
+      "task": "finite_state",
+      "loss": 0.7037023901939392
+    },
+    {
+      "step": 888,
+      "task": "long_range",
+      "loss": 3.778977870941162
+    },
+    {
+      "step": 889,
+      "task": "modular_arithmetic",
+      "loss": 4.047659873962402
+    },
+    {
+      "step": 890,
+      "task": "interference",
+      "loss": 3.6225714683532715
+    },
+    {
+      "step": 891,
+      "task": "basic_copy",
+      "loss": 3.9024577140808105
+    },
+    {
+      "step": 892,
+      "task": "delayed_copy",
+      "loss": 3.989771842956543
+    },
+    {
+      "step": 893,
+      "task": "selective_copy",
+      "loss": 3.9940474033355713
+    },
+    {
+      "step": 894,
+      "task": "associative_recall",
+      "loss": 6.3751630783081055
+    },
+    {
+      "step": 895,
+      "task": "induction",
+      "loss": 0.7115630507469177
+    },
+    {
+      "step": 896,
+      "task": "finite_state",
+      "loss": 0.688937246799469
+    },
+    {
+      "step": 897,
+      "task": "long_range",
+      "loss": 4.248960971832275
+    },
+    {
+      "step": 898,
+      "task": "modular_arithmetic",
+      "loss": 4.052568435668945
+    },
+    {
+      "step": 899,
+      "task": "interference",
+      "loss": 3.723984479904175
+    },
+    {
+      "step": 900,
+      "task": "basic_copy",
+      "loss": 3.8379440307617188
+    },
+    {
+      "step": 901,
+      "task": "delayed_copy",
+      "loss": 3.954129934310913
+    },
+    {
+      "step": 902,
+      "task": "selective_copy",
+      "loss": 4.207861423492432
+    },
+    {
+      "step": 903,
+      "task": "associative_recall",
+      "loss": 4.623025894165039
+    },
+    {
+      "step": 904,
+      "task": "induction",
+      "loss": 0.5477615594863892
+    },
+    {
+      "step": 905,
+      "task": "finite_state",
+      "loss": 0.6686825156211853
+    },
+    {
+      "step": 906,
+      "task": "long_range",
+      "loss": 4.220202445983887
+    },
+    {
+      "step": 907,
+      "task": "modular_arithmetic",
+      "loss": 3.77138614654541
+    },
+    {
+      "step": 908,
+      "task": "interference",
+      "loss": 3.417473554611206
+    },
+    {
+      "step": 909,
+      "task": "basic_copy",
+      "loss": 3.932757616043091
+    },
+    {
+      "step": 910,
+      "task": "delayed_copy",
+      "loss": 3.863764762878418
+    },
+    {
+      "step": 911,
+      "task": "selective_copy",
+      "loss": 3.695884943008423
+    },
+    {
+      "step": 912,
+      "task": "associative_recall",
+      "loss": 3.965312957763672
+    },
+    {
+      "step": 913,
+      "task": "induction",
+      "loss": 0.9515420794487
+    },
+    {
+      "step": 914,
+      "task": "finite_state",
+      "loss": 0.7002223134040833
+    },
+    {
+      "step": 915,
+      "task": "long_range",
+      "loss": 3.7251925468444824
+    },
+    {
+      "step": 916,
+      "task": "modular_arithmetic",
+      "loss": 4.41204833984375
+    },
+    {
+      "step": 917,
+      "task": "interference",
+      "loss": 3.580641746520996
+    },
+    {
+      "step": 918,
+      "task": "basic_copy",
+      "loss": 3.953951120376587
+    },
+    {
+      "step": 919,
+      "task": "delayed_copy",
+      "loss": 3.975520372390747
+    },
+    {
+      "step": 920,
+      "task": "selective_copy",
+      "loss": 4.143022537231445
+    },
+    {
+      "step": 921,
+      "task": "associative_recall",
+      "loss": 4.135303497314453
+    },
+    {
+      "step": 922,
+      "task": "induction",
+      "loss": 1.0017220973968506
+    },
+    {
+      "step": 923,
+      "task": "finite_state",
+      "loss": 0.7202918529510498
+    },
+    {
+      "step": 924,
+      "task": "long_range",
+      "loss": 3.4797191619873047
+    },
+    {
+      "step": 925,
+      "task": "modular_arithmetic",
+      "loss": 3.9484267234802246
+    },
+    {
+      "step": 926,
+      "task": "interference",
+      "loss": 3.998835802078247
+    },
+    {
+      "step": 927,
+      "task": "basic_copy",
+      "loss": 3.9031693935394287
+    },
+    {
+      "step": 928,
+      "task": "delayed_copy",
+      "loss": 3.948908567428589
+    },
+    {
+      "step": 929,
+      "task": "selective_copy",
+      "loss": 3.9308815002441406
+    },
+    {
+      "step": 930,
+      "task": "associative_recall",
+      "loss": 4.545510292053223
+    },
+    {
+      "step": 931,
+      "task": "induction",
+      "loss": 1.0584516525268555
+    },
+    {
+      "step": 932,
+      "task": "finite_state",
+      "loss": 0.725519597530365
+    },
+    {
+      "step": 933,
+      "task": "long_range",
+      "loss": 4.170772552490234
+    },
+    {
+      "step": 934,
+      "task": "modular_arithmetic",
+      "loss": 4.14707088470459
+    },
+    {
+      "step": 935,
+      "task": "interference",
+      "loss": 3.7603871822357178
+    },
+    {
+      "step": 936,
+      "task": "basic_copy",
+      "loss": 3.9279940128326416
+    },
+    {
+      "step": 937,
+      "task": "delayed_copy",
+      "loss": 4.019628047943115
+    },
+    {
+      "step": 938,
+      "task": "selective_copy",
+      "loss": 4.227771282196045
+    },
+    {
+      "step": 939,
+      "task": "associative_recall",
+      "loss": 4.405156135559082
+    },
+    {
+      "step": 940,
+      "task": "induction",
+      "loss": 0.9328560829162598
+    },
+    {
+      "step": 941,
+      "task": "finite_state",
+      "loss": 0.6596549153327942
+    },
+    {
+      "step": 942,
+      "task": "long_range",
+      "loss": 3.4535903930664062
+    },
+    {
+      "step": 943,
+      "task": "modular_arithmetic",
+      "loss": 4.216784477233887
+    },
+    {
+      "step": 944,
+      "task": "interference",
+      "loss": 3.7308731079101562
+    },
+    {
+      "step": 945,
+      "task": "basic_copy",
+      "loss": 3.973236560821533
+    },
+    {
+      "step": 946,
+      "task": "delayed_copy",
+      "loss": 4.052550792694092
+    },
+    {
+      "step": 947,
+      "task": "selective_copy",
+      "loss": 4.222015380859375
+    },
+    {
+      "step": 948,
+      "task": "associative_recall",
+      "loss": 4.906916618347168
+    },
+    {
+      "step": 949,
+      "task": "induction",
+      "loss": 0.9287527203559875
+    },
+    {
+      "step": 950,
+      "task": "finite_state",
+      "loss": 0.702725350856781
+    },
+    {
+      "step": 951,
+      "task": "long_range",
+      "loss": 3.7418906688690186
+    },
+    {
+      "step": 952,
+      "task": "modular_arithmetic",
+      "loss": 4.240615367889404
+    },
+    {
+      "step": 953,
+      "task": "interference",
+      "loss": 3.186074733734131
+    },
+    {
+      "step": 954,
+      "task": "basic_copy",
+      "loss": 3.829845428466797
+    },
+    {
+      "step": 955,
+      "task": "delayed_copy",
+      "loss": 3.9691085815429688
+    },
+    {
+      "step": 956,
+      "task": "selective_copy",
+      "loss": 3.9781410694122314
+    },
+    {
+      "step": 957,
+      "task": "associative_recall",
+      "loss": 4.746845722198486
+    },
+    {
+      "step": 958,
+      "task": "induction",
+      "loss": 0.8855450749397278
+    },
+    {
+      "step": 959,
+      "task": "finite_state",
+      "loss": 0.7441499829292297
+    },
+    {
+      "step": 960,
+      "task": "long_range",
+      "loss": 4.281392574310303
+    },
+    {
+      "step": 961,
+      "task": "modular_arithmetic",
+      "loss": 3.8961198329925537
+    },
+    {
+      "step": 962,
+      "task": "interference",
+      "loss": 3.7099015712738037
+    },
+    {
+      "step": 963,
+      "task": "basic_copy",
+      "loss": 3.949915885925293
+    },
+    {
+      "step": 964,
+      "task": "delayed_copy",
+      "loss": 4.051133155822754
+    },
+    {
+      "step": 965,
+      "task": "selective_copy",
+      "loss": 3.532327651977539
+    },
+    {
+      "step": 966,
+      "task": "associative_recall",
+      "loss": 3.681121349334717
+    },
+    {
+      "step": 967,
+      "task": "induction",
+      "loss": 0.7543734312057495
+    },
+    {
+      "step": 968,
+      "task": "finite_state",
+      "loss": 0.7039579153060913
+    },
+    {
+      "step": 969,
+      "task": "long_range",
+      "loss": 4.516524314880371
+    },
+    {
+      "step": 970,
+      "task": "modular_arithmetic",
+      "loss": 4.429415702819824
+    },
+    {
+      "step": 971,
+      "task": "interference",
+      "loss": 4.007927417755127
+    },
+    {
+      "step": 972,
+      "task": "basic_copy",
+      "loss": 3.876985549926758
+    },
+    {
+      "step": 973,
+      "task": "delayed_copy",
+      "loss": 3.9745233058929443
+    },
+    {
+      "step": 974,
+      "task": "selective_copy",
+      "loss": 3.7799692153930664
+    },
+    {
+      "step": 975,
+      "task": "associative_recall",
+      "loss": 5.589842796325684
+    },
+    {
+      "step": 976,
+      "task": "induction",
+      "loss": 1.1499691009521484
+    },
+    {
+      "step": 977,
+      "task": "finite_state",
+      "loss": 0.6405231356620789
+    },
+    {
+      "step": 978,
+      "task": "long_range",
+      "loss": 3.985189914703369
+    },
+    {
+      "step": 979,
+      "task": "modular_arithmetic",
+      "loss": 4.138350486755371
+    },
+    {
+      "step": 980,
+      "task": "interference",
+      "loss": 3.748581647872925
+    },
+    {
+      "step": 981,
+      "task": "basic_copy",
+      "loss": 3.7747323513031006
+    },
+    {
+      "step": 982,
+      "task": "delayed_copy",
+      "loss": 4.012036323547363
+    },
+    {
+      "step": 983,
+      "task": "selective_copy",
+      "loss": 3.7999465465545654
+    },
+    {
+      "step": 984,
+      "task": "associative_recall",
+      "loss": 3.428431987762451
+    },
+    {
+      "step": 985,
+      "task": "induction",
+      "loss": 0.733653724193573
+    },
+    {
+      "step": 986,
+      "task": "finite_state",
+      "loss": 0.7577586770057678
+    },
+    {
+      "step": 987,
+      "task": "long_range",
+      "loss": 3.5245940685272217
+    },
+    {
+      "step": 988,
+      "task": "modular_arithmetic",
+      "loss": 4.396454811096191
+    },
+    {
+      "step": 989,
+      "task": "interference",
+      "loss": 3.781613826751709
+    },
+    {
+      "step": 990,
+      "task": "basic_copy",
+      "loss": 3.823566198348999
+    },
+    {
+      "step": 991,
+      "task": "delayed_copy",
+      "loss": 3.824350595474243
+    },
+    {
+      "step": 992,
+      "task": "selective_copy",
+      "loss": 3.839247226715088
+    },
+    {
+      "step": 993,
+      "task": "associative_recall",
+      "loss": 4.273197174072266
+    },
+    {
+      "step": 994,
+      "task": "induction",
+      "loss": 1.7179157733917236
+    },
+    {
+      "step": 995,
+      "task": "finite_state",
+      "loss": 0.7057940363883972
+    },
+    {
+      "step": 996,
+      "task": "long_range",
+      "loss": 4.316657543182373
+    },
+    {
+      "step": 997,
+      "task": "modular_arithmetic",
+      "loss": 3.965879440307617
+    },
+    {
+      "step": 998,
+      "task": "interference",
+      "loss": 3.9887478351593018
+    },
+    {
+      "step": 999,
+      "task": "basic_copy",
+      "loss": 3.8215184211730957
+    }
+  ],
+  "eval": {
+    "basic_copy": {
+      "exact_match": 0.0,
+      "token_accuracy": 0.1025390625,
+      "loss": 3.8187757954001427
+    },
+    "delayed_copy": {
+      "exact_match": 0.0,
+      "token_accuracy": 0.08821614577027503,
+      "loss": 3.8534272145479918
+    },
+    "selective_copy": {
+      "exact_match": 0.021484375,
+      "token_accuracy": 0.06003703427268192,
+      "loss": 4.0653676947533794
+    },
+    "associative_recall": {
+      "exact_match": 0.013671875,
+      "token_accuracy": 0.013671875,
+      "loss": 4.538697062060237
+    },
+    "induction": {
+      "exact_match": 0.37890625,
+      "token_accuracy": 0.8203125027939677,
+      "loss": 0.763768432661891
+    },
+    "finite_state": {
+      "exact_match": 0.0,
+      "token_accuracy": 0.51025390625,
+      "loss": 0.6877625798806548
+    },
+    "long_range": {
+      "exact_match": 0.0625,
+      "token_accuracy": 0.0625,
+      "loss": 4.021939417347312
+    },
+    "modular_arithmetic": {
+      "exact_match": 0.072265625,
+      "token_accuracy": 0.072265625,
+      "loss": 3.8558311350643635
+    },
+    "interference": {
+      "exact_match": 0.04296875,
+      "token_accuracy": 0.06766183162108064,
+      "loss": 4.021873018236834
+    }
+  },
+  "train_seconds": 3.3652651000011247,
+  "parameter_report": {
+    "architecture": "RetNet",
+    "core_parameters": 11520,
+    "interface_parameters": 6144,
+    "embedding_parameters": 3072,
+    "readout_parameters": 3072,
+    "total_task_model_parameters": 17664
+  },
+  "core_parameter_count": 11520,
+  "interface_parameter_count": 6144
+}

@@ -1,0 +1,11 @@
+{
+  "seed": 0,
+  "n_train": 2000,
+  "n_val": 512,
+  "n_test": 1024,
+  "max_len": 48,
+  "vocab_size": 259,
+  "dataset_hash": "cbb8e7012a30fbb6cdff833638304f67aeeb72785bd03ca42e536fdce7f002f7",
+  "tokenizer": "fallback_deterministic_byte (benchmark-only, NOT production MINK tokenizer)",
+  "generated_at_utc": "2026-12-10T17:18:21.771643+00:00"
+}

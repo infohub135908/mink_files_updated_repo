@@ -1,0 +1,13 @@
+{
+  "format": "fallback_deterministic_byte",
+  "version": 1,
+  "algorithm": "fallback_deterministic_byte",
+  "vocab_size": 259,
+  "byte_offset": 3,
+  "special_tokens": {
+    "<|pad|>": 0,
+    "<|bos|>": 1,
+    "<|eos|>": 2
+  },
+  "note": "Benchmark-only fallback tokenizer; NOT the production MINK tokenizer"
+}

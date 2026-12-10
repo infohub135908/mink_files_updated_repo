@@ -1,0 +1,137 @@
+{
+  "tiers": [
+    {
+      "target": 11000,
+      "architectures": {
+        "praxis_core": {
+          "actual_parameters": 11244,
+          "target": 11000,
+          "abs_diff": 244,
+          "rel_diff": 0.02218181818181818,
+          "within_1pct": false,
+          "within_3pct": true
+        },
+        "mamba_core": {
+          "actual_parameters": 11183,
+          "target": 11000,
+          "abs_diff": 183,
+          "rel_diff": 0.016636363636363637,
+          "within_1pct": false,
+          "within_3pct": true
+        },
+        "retnet_core": {
+          "actual_parameters": 11520,
+          "target": 11000,
+          "abs_diff": 520,
+          "rel_diff": 0.04727272727272727,
+          "within_1pct": false,
+          "within_3pct": false
+        }
+      },
+      "all_within_1pct": false,
+      "all_within_3pct": false,
+      "pairwise": {
+        "architectures": {
+          "praxis_core": 11244,
+          "mamba_core": 11183,
+          "retnet_core": 11520
+        },
+        "mean_parameters": 11315.666666666666,
+        "max_rel_dev_from_mean": 0.01805756031460812,
+        "max_min_spread": 0.030135026379325764,
+        "match_within_3pct": true,
+        "match_within_1pct": false
+      }
+    },
+    {
+      "target": 30000,
+      "architectures": {
+        "praxis_core": {
+          "actual_parameters": 30041,
+          "target": 30000,
+          "abs_diff": 41,
+          "rel_diff": 0.0013666666666666666,
+          "within_1pct": true,
+          "within_3pct": true
+        },
+        "mamba_core": {
+          "actual_parameters": 30832,
+          "target": 30000,
+          "abs_diff": 832,
+          "rel_diff": 0.027733333333333332,
+          "within_1pct": false,
+          "within_3pct": true
+        },
+        "retnet_core": {
+          "actual_parameters": 32000,
+          "target": 30000,
+          "abs_diff": 2000,
+          "rel_diff": 0.06666666666666667,
+          "within_1pct": false,
+          "within_3pct": false
+        }
+      },
+      "all_within_1pct": false,
+      "all_within_3pct": false,
+      "pairwise": {
+        "architectures": {
+          "praxis_core": 30041,
+          "mamba_core": 30832,
+          "retnet_core": 32000
+        },
+        "mean_parameters": 30957.666666666668,
+        "max_rel_dev_from_mean": 0.03366963487773622,
+        "max_min_spread": 0.06521087846609633,
+        "match_within_3pct": false,
+        "match_within_1pct": false
+      }
+    },
+    {
+      "target": 70000,
+      "architectures": {
+        "praxis_core": {
+          "actual_parameters": 69663,
+          "target": 70000,
+          "abs_diff": 337,
+          "rel_diff": 0.0048142857142857145,
+          "within_1pct": true,
+          "within_3pct": true
+        },
+        "mamba_core": {
+          "actual_parameters": 71752,
+          "target": 70000,
+          "abs_diff": 1752,
+          "rel_diff": 0.025028571428571428,
+          "within_1pct": false,
+          "within_3pct": true
+        },
+        "retnet_core": {
+          "actual_parameters": 46080,
+          "target": 70000,
+          "abs_diff": 23920,
+          "rel_diff": 0.3417142857142857,
+          "within_1pct": false,
+          "within_3pct": false
+        }
+      },
+      "all_within_1pct": false,
+      "all_within_3pct": false,
+      "pairwise": {
+        "architectures": {
+          "praxis_core": 69663,
+          "mamba_core": 71752,
+          "retnet_core": 46080
+        },
+        "mean_parameters": 62498.333333333336,
+        "max_rel_dev_from_mean": 0.26270033867569803,
+        "max_min_spread": 0.5571180555555556,
+        "match_within_3pct": false,
+        "match_within_1pct": false
+      }
+    }
+  ],
+  "tolerance_preferred": 0.01,
+  "tolerance_max": 0.03,
+  "method": "actual_instantiated_parameters",
+  "note": "Track A matches architecture-core budgets (excludes embedding/output head)"
+}

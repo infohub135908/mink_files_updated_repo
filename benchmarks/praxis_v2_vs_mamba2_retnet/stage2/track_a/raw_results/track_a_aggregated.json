@@ -1,0 +1,218 @@
+{
+  "architectures": {
+    "PRAXIS v2": {
+      "core_parameters": 11244,
+      "interface_parameters": 2048,
+      "total_task_model_parameters": 13292,
+      "train_seconds_mean": 20.593079366666643,
+      "tasks": {
+        "basic_copy": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.027994791666666668,
+          "token_accuracy_std": 0.010132244464446265,
+          "loss_mean": 4.148368638008833
+        },
+        "delayed_copy": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.032009549177018926,
+          "token_accuracy_std": 0.010963766449211942,
+          "loss_mean": 4.141926982750495
+        },
+        "selective_copy": {
+          "exact_match_mean": 0.010416666666666666,
+          "exact_match_std": 0.0048719497223619025,
+          "token_accuracy_mean": 0.03459398745326325,
+          "token_accuracy_std": 0.017017457459092483,
+          "loss_mean": 4.121019611174806
+        },
+        "associative_recall": {
+          "exact_match_mean": 0.016276041666666668,
+          "exact_match_std": 0.005126307209643106,
+          "token_accuracy_mean": 0.016276041666666668,
+          "token_accuracy_std": 0.005126307209643106,
+          "loss_mean": 4.409036731347442
+        },
+        "induction": {
+          "exact_match_mean": 0.12825520833333334,
+          "exact_match_std": 0.10445516689082916,
+          "token_accuracy_mean": 0.502343749452848,
+          "token_accuracy_std": 0.3116347057204914,
+          "loss_mean": 2.9378406163305044
+        },
+        "finite_state": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.52117919921875,
+          "token_accuracy_std": 0.0073430138076908,
+          "loss_mean": 1.2441374151967466
+        },
+        "long_range": {
+          "exact_match_mean": 0.029947916666666668,
+          "exact_match_std": 0.008026580733032522,
+          "token_accuracy_mean": 0.029947916666666668,
+          "token_accuracy_std": 0.008026580733032522,
+          "loss_mean": 4.156644442429145
+        },
+        "modular_arithmetic": {
+          "exact_match_mean": 0.06901041666666667,
+          "exact_match_std": 0.02502914425356912,
+          "token_accuracy_mean": 0.06901041666666667,
+          "token_accuracy_std": 0.02502914425356912,
+          "loss_mean": 4.077429470916589
+        },
+        "interference": {
+          "exact_match_mean": 0.024088541666666668,
+          "exact_match_std": 0.01597375539893919,
+          "token_accuracy_mean": 0.039409723094043635,
+          "token_accuracy_std": 0.021411698913741836,
+          "loss_mean": 4.1123017772443005
+        }
+      }
+    },
+    "Mamba-2": {
+      "core_parameters": 11183,
+      "interface_parameters": 4608,
+      "total_task_model_parameters": 15791,
+      "train_seconds_mean": 7.166518266665662,
+      "tasks": {
+        "basic_copy": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.016398111979166668,
+          "token_accuracy_std": 0.0007546890051672936,
+          "loss_mean": 4.172097244610389
+        },
+        "delayed_copy": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.016547309462718356,
+          "token_accuracy_std": 0.0006555472258510274,
+          "loss_mean": 4.169698610901833
+        },
+        "selective_copy": {
+          "exact_match_mean": 0.004557291666666667,
+          "exact_match_std": 0.005126307209643106,
+          "token_accuracy_mean": 0.013410613076606145,
+          "token_accuracy_std": 0.007002878072898133,
+          "loss_mean": 4.169783078054647
+        },
+        "associative_recall": {
+          "exact_match_mean": 0.012369791666666666,
+          "exact_match_std": 0.0024359748611809512,
+          "token_accuracy_mean": 0.012369791666666666,
+          "token_accuracy_std": 0.0024359748611809512,
+          "loss_mean": 4.3471178611119585
+        },
+        "induction": {
+          "exact_match_mean": 0.9947916666666666,
+          "exact_match_std": 0.0048719497223619025,
+          "token_accuracy_mean": 0.9989583330849806,
+          "token_accuracy_std": 0.0009743901767850467,
+          "loss_mean": 0.2957796144376819
+        },
+        "finite_state": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.5167032877604166,
+          "token_accuracy_std": 0.0024466564099775065,
+          "loss_mean": 0.6916098900449773
+        },
+        "long_range": {
+          "exact_match_mean": 0.01171875,
+          "exact_match_std": 0.0027621358640099515,
+          "token_accuracy_mean": 0.01171875,
+          "token_accuracy_std": 0.0027621358640099515,
+          "loss_mean": 4.169851448386908
+        },
+        "modular_arithmetic": {
+          "exact_match_mean": 0.064453125,
+          "exact_match_std": 0.01933495104806966,
+          "token_accuracy_mean": 0.064453125,
+          "token_accuracy_std": 0.01933495104806966,
+          "loss_mean": 4.024369761968653
+        },
+        "interference": {
+          "exact_match_mean": 0.012369791666666666,
+          "exact_match_std": 0.0018414239093399675,
+          "token_accuracy_mean": 0.01768353212780009,
+          "token_accuracy_std": 0.0010882446861451081,
+          "loss_mean": 4.173823100382051
+        }
+      }
+    },
+    "RetNet": {
+      "core_parameters": 11520,
+      "interface_parameters": 6144,
+      "total_task_model_parameters": 17664,
+      "train_seconds_mean": 3.345181100000142,
+      "tasks": {
+        "basic_copy": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.09798177083333333,
+          "token_accuracy_std": 0.007504649663670901,
+          "loss_mean": 3.8931558150798082
+        },
+        "delayed_copy": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.08268229174427688,
+          "token_accuracy_std": 0.010460654497852521,
+          "loss_mean": 3.9181900216887393
+        },
+        "selective_copy": {
+          "exact_match_mean": 0.030598958333333332,
+          "exact_match_std": 0.01720031876773816,
+          "token_accuracy_mean": 0.07161392694494377,
+          "token_accuracy_std": 0.022556193202302177,
+          "loss_mean": 4.0344334217651605
+        },
+        "associative_recall": {
+          "exact_match_mean": 0.014973958333333334,
+          "exact_match_std": 0.0009207119546699837,
+          "token_accuracy_mean": 0.014973958333333334,
+          "token_accuracy_std": 0.0009207119546699837,
+          "loss_mean": 4.498427324617903
+        },
+        "induction": {
+          "exact_match_mean": 0.3170572916666667,
+          "exact_match_std": 0.06307380908741075,
+          "token_accuracy_mean": 0.7966145859099925,
+          "token_accuracy_std": 0.028686052050786993,
+          "loss_mean": 0.9447284750640392
+        },
+        "finite_state": {
+          "exact_match_mean": 0.0,
+          "exact_match_std": 0.0,
+          "token_accuracy_mean": 0.51416015625,
+          "token_accuracy_std": 0.002769319584500904,
+          "loss_mean": 0.6831926380594572
+        },
+        "long_range": {
+          "exact_match_mean": 0.050130208333333336,
+          "exact_match_std": 0.012386912493776334,
+          "token_accuracy_mean": 0.050130208333333336,
+          "token_accuracy_std": 0.012386912493776334,
+          "loss_mean": 4.057345912481348
+        },
+        "modular_arithmetic": {
+          "exact_match_mean": 0.048177083333333336,
+          "exact_match_std": 0.017924348825437766,
+          "token_accuracy_mean": 0.048177083333333336,
+          "token_accuracy_std": 0.017924348825437766,
+          "loss_mean": 3.997084674114982
+        },
+        "interference": {
+          "exact_match_mean": 0.08072916666666667,
+          "exact_match_std": 0.0506642616102701,
+          "token_accuracy_mean": 0.114908856456168,
+          "token_accuracy_std": 0.056309587346435666,
+          "loss_mean": 3.953211263659852
+        }
+      }
+    }
+  },
+  "note": "Track A small tier, matched core budgets, 1000 steps, 3 seeds, CPU"
+}

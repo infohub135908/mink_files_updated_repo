@@ -1,0 +1,167 @@
+# Stage 2 Benchmark Configuration
+
+# PRAXIS v2 vs Mamba-2 vs RetNet — Stage 2: Fair Architecture Competition
+# Track A (architecture-core) and Track B (complete language model)
+# All experiments run locally on CPU (Intel Core i7-10700, ~8 GB RAM).
+
+benchmark:
+  name: "praxis_v2_vs_mamba2_retnet_stage2"
+  stage: 2
+  objective: "Fair architecture competition — Track A (core) and Track B (complete LM)"
+  mode: "cpu_only"
+  created_from_stage1_branch: "architecture_network_files @ 90a8e90"
+  stage2_branch: "stage2_fair_comparison"
+
+environment:
+  os: "Windows 11"
+  cpu: "Intel Core i7-10700 (8 physical / 16 logical cores)"
+  ram_total_gb: 7.75
+  python: "3.14.6"
+  pytorch: "2.14.0+cpu"
+  cuda_available: false
+  hip_available: false
+  force_torch_cpu: true
+  default_torch_threads: 8
+
+ram_protection:
+  run_architectures_sequentially: true
+  start_small_dimensions: true
+  conservative_sequence_lengths: true
+  avoid_parallel_benchmark_processes: true
+  release_model_between_experiments: true
+  explicit_garbage_collection: true
+
+cpu_thread_counts:
+  - 1
+  - 2
+  - 4
+  - 8
+
+precision: "float32"
+
+# ---------------------------------------------------------------------------
+# Track A — Architecture-core parameter matching
+# Target 3 tiers (small / medium / large), match within 1% (3% max).
+# ---------------------------------------------------------------------------
+track_a:
+  tiers:
+    small:
+      target_core_params: ~2000
+      d_model: 16
+    medium:
+      target_core_params: ~8000
+      d_model: 32
+    large:
+      target_core_params: ~24000
+      d_model: 64
+  match_tolerance_max: 0.03
+  match_tolerance_preferred: 0.01
+
+# ---------------------------------------------------------------------------
+# Track B — Complete language model parameter matching
+# Matched total parameter budgets.
+# ---------------------------------------------------------------------------
+track_b:
+  tiers:
+    small:
+      target_total_params: ~8000
+      d_model: 16
+      vocab_size: 259   # fallback byte tokenizer vocab (PAD/BOS/EOS + 256 bytes)
+    medium:
+      target_total_params: ~24000
+      d_model: 32
+      vocab_size: 259
+    large:
+      target_total_params: ~72000
+      d_model: 64
+      vocab_size: 259
+  match_tolerance_max: 0.03
+  match_tolerance_preferred: 0.01
+
+# ---------------------------------------------------------------------------
+# Tokenizer
+# MINK tokenizer contract: PAD=0, BOS=1, EOS=2, bytes 3-258.
+# Production vocab 48,000 NOT trained (only synthetic vocab=512 exists).
+# Fallback: deterministic UTF-8 byte tokenizer, vocab_size=259.
+# ---------------------------------------------------------------------------
+tokenizer:
+  implementation: "fallback_deterministic_byte"
+  reason: "MINK production tokenizer (vocab 48,000) not trained; only synthetic vocab=512 artifacts exist"
+  special_tokens:
+    pad: 0
+    bos: 1
+    eos: 2
+  byte_offset: 3
+  vocab_size: 259
+  byte_range: [0, 255]
+  deterministic: true
+  byte_exact_round_trip: true
+
+# ---------------------------------------------------------------------------
+# Test shapes (conservative, memory-safe)
+# ---------------------------------------------------------------------------
+test_shapes:
+  batch_size: 2
+  seq_len: 16   # Mamba-2 chunk_size divisibility handled by padding internally
+  precision: "float32"
+
+# ---------------------------------------------------------------------------
+# Architecture source versions (frozen, never modified)
+# ---------------------------------------------------------------------------
+sources:
+  praxis_v2:
+    path: "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_ix\\src\\praxis_v2.py"
+    hash_sha256: "F2F88BDED4DA5DB4DA8608D707181BEE507B1F03DBBF66CD1340B48367977951"
+    version: "phase_ix (frozen)"
+    testing_level: ["complete_model", "architecture_core"]
+  mamba2:
+    upstream_commit: "e9594ce1c732d97440f0332fdc43170a2294dbfa"
+    license: "Apache-2.0"
+    files:
+      - "mamba_ssm/modules/mamba2_simple.py"
+      - "mamba_ssm/modules/ssd_minimal.py"
+      - "mamba_ssm/modules/mamba2.py"
+    reference_level: "architecture_core + full block (Mamba2 has step/incremental)"
+  retnet:
+    upstream_commit: "4d1e0e82e5adf86dd424f1463192635b73fc8efc"
+    license: "MIT"
+    files:
+      - "torchscale/component/multiscale_retention.py"
+      - "torchscale/architecture/retnet.py"
+    full_decoder_status: "BLOCKED (fairscale absent)"
+    core_status: "available (MultiScaleRetention)"
+
+# ---------------------------------------------------------------------------
+# RetNet execution modes — reported separately
+# ---------------------------------------------------------------------------
+retnet_modes:
+  - parallel
+  - recurrent
+  - chunkwise
+  chunk_sizes_tested: [1, 4, 8, 16, "seq_len"]
+
+# ---------------------------------------------------------------------------
+# Mamba-2 incremental-state requirement
+# ---------------------------------------------------------------------------
+mamba2_incremental:
+  required: true
+  equivalence_tolerance: 1e-5
+  test_configs:
+    - d_model: 16
+      d_state: 8
+      d_conv: 4
+      expand: 2
+      headdim: 8
+      ngroups: 1
+      chunk_size: 4
+
+# ---------------------------------------------------------------------------
+# Training protocol
+# ---------------------------------------------------------------------------
+training:
+  optimizer: "AdamW"
+  loss: "next_token_cross_entropy"
+  seeds: 3
+  seed_smoke: 1
+  measure_tokens_per_second: true
+  warmup_runs: 2
