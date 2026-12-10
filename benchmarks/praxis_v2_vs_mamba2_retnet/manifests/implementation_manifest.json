@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-12-10T19:00:00+00:00",
+  "benchmark": "PRAXIS v2 vs Mamba-2 vs RetNet (Stage 1: Implementation Recovery and Correctness Validation)",
+  "benchmark_directory": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\",
+  "constraints": {
+    "local_cpu_only": true,
+    "cpu": "Intel Core i7-10700 (8 physical / 16 logical cores)",
+    "ram_bytes": 8322273280,
+    "cuda_available": false,
+    "hip_available": false,
+    "force_torch_cpu": true
+  },
+  "architectures": [
+    {
+      "name": "PRAXIS v2",
+      "version": "phase_ix (frozen)",
+      "testing_level": "complete_model",
+      "source": "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_ix\\src\\praxis_v2.py",
+      "source_external_to_mink_repo": true,
+      "adapter": "adapters/praxis_v2_adapter.py",
+      "supported_ops": ["forward", "forward_with_state", "compute_loss", "backward", "parameter_count"],
+      "incremental_state": true,
+      "notes": "Frozen source preserved unmodified. Import path isolated inside adapter."
+    },
+    {
+      "name": "Mamba-2",
+      "version": "CPU reference (mathematical port; NOT optimized GPU)",
+      "testing_level": "architecture_core",
+      "source": "adapters/mamba2_cpu_reference.py -> upstream/mamba/mamba_ssm/modules/mamba2_simple.py + ssd_minimal.py",
+      "upstream_commit": "e9594ce1c732d97440f0332fdc43170a2294dbfa",
+      "upstream_license": "Apache-2.0",
+      "adapter": "adapters/mamba2_cpu_reference.py",
+      "supported_ops": ["forward", "backward", "parameter_count"],
+      "incremental_state": false,
+      "notes": "Pure PyTorch CPU port of Mamba2Simple. SSD via ssd_minimal_discrete (Listing 1). Cannot import official module (Triton/causal_conv1d unavailable). Never represents optimized GPU performance."
+    },
+    {
+      "name": "RetNet",
+      "version": "TorchScale retention core (official component)",
+      "testing_level": "architecture_core",
+      "source": "adapters/retnet_adapter.py -> upstream/torchscale/torchscale/component/multiscale_retention.py",
+      "upstream_commit": "4d1e0e82e5adf86dd424f1463192635b73fc8efc",
+      "upstream_license": "MIT",
+      "adapter": "adapters/retnet_adapter.py",
+      "supported_ops": ["forward_parallel", "forward_recurrent", "forward_chunkwise", "backward", "parameter_count"],
+      "incremental_state": true,
+      "compute_modes": ["parallel", "recurrent", "chunkwise"],
+      "full_decoder": "BLOCKED (fairscale not installed)",
+      "notes": "Official MultiScaleRetention component used unmodified. Relative-position math replicated (architecture module imports fairscale). Full RetNetDecoder dependency-gated."
+    }
+  ],
+  "stage1_objectives_status": {
+    "objective_1_praxis_recovery": "COMPLETE",
+    "objective_2_mamba2_cpu_reference": "COMPLETE",
+    "objective_3_retnet_validation": "COMPLETE (core); full decoder BLOCKED",
+    "objective_4_common_interface": "COMPLETE",
+    "objective_5_parameter_accounting": "COMPLETE",
+    "objective_6_correctness_tests": "COMPLETE (22 PASS, 0 FAIL, 1 UNSUPPORTED)",
+    "objective_7_report": "IN PROGRESS"
+  },
+  "blockers": [
+    "Mamba-2 official module unimportable (Triton) -> CPU reference used; labeled as reference"
+  ],
+  "ready_for_stage_2": "UNDER REVIEW (see stage1_implementation_report.md)"
+}

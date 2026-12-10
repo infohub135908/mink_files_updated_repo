@@ -1,0 +1,149 @@
+{
+  "generated_at_utc": "2026-12-10T15:29:55.019257+00:00",
+  "files": [
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_ix\\src\\praxis_v2.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_ix\\src\\praxis_v2.py",
+      "sha256": "F2F88BDED4DA5DB4DA8608D707181BEE507B1F03DBBF66CD1340B48367977951",
+      "size_bytes": 13043,
+      "source_role": "praxis_v2_model",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\memory\\praxis_blocks.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\memory\\praxis_blocks.py",
+      "sha256": "678A043F4E78D52DE8107BE10F4979437CE2623F3C321DC0888E737216987379",
+      "size_bytes": 11406,
+      "source_role": "praxis_blocks (Anchor/KRAM states + blocks)",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\praxis_model.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\praxis_model.py",
+      "sha256": "4DD29E9A516879E597C40AAC023484A91EA643730028BC61383860BEC1350092",
+      "size_bytes": 10935,
+      "source_role": "praxis_model (PRAXISState)",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\config.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\config.py",
+      "sha256": "1D12C1E371159B3FB1381E00647D505BC6C6EC89EAB314FA24B5C041E8265778",
+      "size_bytes": 3436,
+      "source_role": "praxis_config (PRAXISConfig)",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\operations\\kram_ops.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\operations\\kram_ops.py",
+      "sha256": "784B0C36C3907CF17F24A8B5BADD62145EC477719E9DF8571B91E6659513056B",
+      "size_bytes": 8157,
+      "source_role": "kram_ops (RMSNorm, RoPE, chunk_kram, sequential_kram)",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\__init__.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "size_bytes": 0,
+      "source_role": "package init",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\memory\\__init__.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\memory\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "size_bytes": 0,
+      "source_role": "package init",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\__init__.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "size_bytes": 0,
+      "source_role": "package init",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\operations\\__init__.py",
+      "relative_path": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\operations\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "size_bytes": 0,
+      "source_role": "package init",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\mamba\\mamba_ssm\\modules\\mamba2_simple.py",
+      "relative_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\mamba\\mamba_ssm\\modules\\mamba2_simple.py",
+      "sha256": "D8B07DABD04264EF8E3EE524E88F908EDF5441428DEF2E118286037820CCCF8D",
+      "size_bytes": 7808,
+      "source_role": "mamba2_simple (Mamba2Simple architecture)",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\mamba\\mamba_ssm\\modules\\ssd_minimal.py",
+      "relative_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\mamba\\mamba_ssm\\modules\\ssd_minimal.py",
+      "sha256": "0EC7A4FB1D57E249B28C9524EAEC5213132721A5AEDF5093FDCD894212FA7702",
+      "size_bytes": 4247,
+      "source_role": "ssd_minimal (SSD Listing 1)",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\torchscale\\torchscale\\component\\multiscale_retention.py",
+      "relative_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\torchscale\\torchscale\\component\\multiscale_retention.py",
+      "sha256": "C0ADCB042BDEDAE362A1B8C5CFB2BB3164B1B605F31A73EEDF79A09C0909DE6F",
+      "size_bytes": 7504,
+      "source_role": "multiscale_retention (official core)",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\torchscale\\torchscale\\component\\rms_norm.py",
+      "relative_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\torchscale\\torchscale\\component\\rms_norm.py",
+      "sha256": "D0D0B1EE66AA0DD5E84D49C00A597105423118175D3BCCB189A1081A900F4AC1",
+      "size_bytes": 797,
+      "source_role": "rms_norm",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\torchscale\\torchscale\\component\\multiway_network.py",
+      "relative_path": "D:\\mink_research\\praxis_v2_vs_mamba2_retnet_benchmark_20261210\\upstream\\torchscale\\torchscale\\component\\multiway_network.py",
+      "sha256": "B3BB32B717FA4E3AF5C22EAD40E8D058D4D15E03D2C6CA3866DEA584A51BF61E",
+      "size_bytes": 1553,
+      "source_role": "multiway_network",
+      "external_to_benchmark": true
+    },
+    {
+      "absolute_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\praxis_v2_adapter.py",
+      "relative_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\praxis_v2_adapter.py",
+      "sha256": "D3E710308DBF39FE2D7E5C74E80EA651F66ED5209C9002CA13434ED43F238A0A",
+      "size_bytes": 5651,
+      "source_role": "praxis_v2_adapter",
+      "external_to_benchmark": false
+    },
+    {
+      "absolute_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\mamba2_cpu_reference.py",
+      "relative_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\mamba2_cpu_reference.py",
+      "sha256": "3225516330F0D29EAE2931DCA78154F1703570F599DAC11548C18FDFC6E3C57A",
+      "size_bytes": 15514,
+      "source_role": "mamba2_cpu_reference",
+      "external_to_benchmark": false
+    },
+    {
+      "absolute_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\retnet_adapter.py",
+      "relative_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\retnet_adapter.py",
+      "sha256": "5154D8845163343A6BB74358BF13936A2B581B9416FDE87F0BA049260223B167",
+      "size_bytes": 11859,
+      "source_role": "retnet_adapter",
+      "external_to_benchmark": false
+    },
+    {
+      "absolute_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\common_interface.py",
+      "relative_path": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\adapters\\common_interface.py",
+      "sha256": "BD82B4E35F67C6DA2B9335500BD29F2C4704A57A4AC8D54B74494C5930765E47",
+      "size_bytes": 14401,
+      "source_role": "common_interface",
+      "external_to_benchmark": false
+    }
+  ]
+}

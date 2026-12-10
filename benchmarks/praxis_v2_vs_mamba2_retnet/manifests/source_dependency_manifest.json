@@ -1,0 +1,63 @@
+{
+  "generated_at_utc": "2026-12-10T19:00:00+00:00",
+  "description": "Transitive import dependency tree required to reproduce the frozen PRAXIS v2 model. All files under D:\\mink_research\\mink_prism_total_redesign_20261207\\ are FROZEN (never modified).",
+  "import_root": "D:\\mink_research\\mink_prism_total_redesign_20261207\\ (must be on sys.path so the `src` package resolves)",
+  "root_module": "phase_ix.src.praxis_v2  (defines PRAXISV2Model, PRAXISV2Config)",
+  "dependency_tree": [
+    {
+      "module": "phase_ix.src.praxis_v2",
+      "file": "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_ix\\src\\praxis_v2.py",
+      "defines": ["PRAXISV2Model", "PRAXISV2Config", "KRAMBlockV2", "AnchorGQABlockV2"],
+      "imports": [
+        "src.memory.praxis_blocks  (AnchorLayerState, AttentionBackend, KRAMLayerState)",
+        "src.model.praxis_model    (PRAXISState)",
+        "src.operations.kram_ops   (LowRankKeyContext, RMSNorm, SwiGLU, apply_rope, chunk_kram)"
+      ],
+      "frozen": true
+    },
+    {
+      "module": "src.memory.praxis_blocks",
+      "file": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\memory\\praxis_blocks.py",
+      "defines": ["KRAMLayerState", "AnchorLayerState", "KRAMBlock", "AnchorGQABlock", "AttentionBackend"],
+      "imports": ["src.operations.kram_ops (LowRankKeyContext, RMSNorm, SwiGLU, apply_rope, chunk_kram, sequential_kram)"],
+      "frozen": true
+    },
+    {
+      "module": "src.model.praxis_model",
+      "file": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\praxis_model.py",
+      "defines": ["PRAXISState", "PRAXISModel"],
+      "imports": [
+        "src.memory.praxis_blocks  (AnchorGQABlock, AnchorLayerState, KRAMBlock, KRAMLayerState)",
+        "src.model.config          (PRAXISConfig)",
+        "src.operations.kram_ops   (RMSNorm)"
+      ],
+      "frozen": true
+    },
+    {
+      "module": "src.model.config",
+      "file": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\config.py",
+      "defines": ["PRAXISConfig", "BlockKind", "praxis_313m_config", "praxis_41m_pilot_config", "praxis_tiny_config"],
+      "imports": ["src.memory.praxis_blocks (AttentionBackend)"],
+      "frozen": true
+    },
+    {
+      "module": "src.operations.kram_ops",
+      "file": "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\operations\\kram_ops.py",
+      "defines": ["RMSNorm", "apply_rope", "SwiGLU", "LowRankKeyContext", "sequential_kram", "chunk_kram"],
+      "imports": [],
+      "frozen": true
+    },
+    {
+      "module": "package __init__ files (empty)",
+      "files": [
+        "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\__init__.py",
+        "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\memory\\__init__.py",
+        "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\model\\__init__.py",
+        "D:\\mink_research\\mink_prism_total_redesign_20261207\\src\\operations\\__init__.py"
+      ],
+      "frozen": true
+    }
+  ],
+  "missing_files": [],
+  "notes": "The complete transitive tree is present. No frozen component is missing. The adapter (adapters/praxis_v2_adapter.py) isolates the sys.path handling; no frozen source is modified."
+}

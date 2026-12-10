@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-10T19:00:00+00:00",
+  "operating_system": "Windows 11",
+  "cpu": "Intel Core i7-10700",
+  "cpu_configuration": "8 physical cores / 16 logical processors",
+  "installed_ram_bytes": 8322273280,
+  "gpu": "Intel UHD Graphics 630 (unused; CPU-only)",
+  "python": "3.14.6",
+  "pytorch": "2.14.0+cpu",
+  "cuda_available": false,
+  "hip_available": false,
+  "torch_cpu_forced": true,
+  "accelerator_used": false,
+  "cloud_used": false,
+  "distributed_compute_used": false,
+  "python_executable": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+  "working_directory": "D:\\",
+  "benchmark_directory": "D:\\code\\mink\\benchmarks\\praxis_v2_vs_mamba2_retnet\\",
+  "torch_thread_count": 16,
+  "dependencies_noted": {
+    "fairscale": "NOT installed (RetNet full decoder BLOCKED)",
+    "causal_conv1d": "NOT installed (Mamba-2 fallback to nn.Conv1d)",
+    "einops": "0.8.2 (installed)",
+    "triton": "NOT available (Mamba-2 official module unimportable)"
+  },
+  "source_integrity": {
+    "praxis_v2_sha256": "F2F88BDED4DA5DB4DA8608D707181BEE507B1F03DBBF66CD1340B48367977951",
+    "mamba_upstream_commit": "e9594ce1c732d97440f0332fdc43170a2294dbfa",
+    "torchscale_upstream_commit": "4d1e0e82e5adf86dd424f1463192635b73fc8efc",
+    "hashes_match_stage_0": true
+  }
+}

@@ -1,0 +1,87 @@
+# Stage 1 Benchmark Configuration
+# PRAXIS v2 vs Mamba-2 vs RetNet — Implementation Recovery and Correctness Validation
+# All experiments run locally on CPU (Intel Core i7-10700, 8 GB RAM).
+
+benchmark:
+  name: "praxis_v2_vs_mamba2_retnet"
+  stage: 1
+  objective: "Implementation recovery and correctness validation (no performance ranking)"
+  mode: "cpu_only"
+
+environment:
+  os: "Windows 11"
+  cpu: "Intel Core i7-10700 (8 physical / 16 logical cores)"
+  ram_bytes: 8322273280
+  python: "3.14.6"
+  pytorch: "2.14.0+cpu"
+  cuda_available: false
+  force_cpu: true
+
+ram_protection:
+  run_architectures_sequentially: true
+  start_small_dimensions: true
+  conservative_sequence_lengths: true
+  avoid_parallel_benchmark_processes: true
+
+praxis_v2:
+  source: "D:\\mink_research\\mink_prism_total_redesign_20261207\\phase_ix\\src\\praxis_v2.py (FROZEN, unmodified)"
+  version: "phase_ix"
+  testing_level: "complete_model"
+  config:
+    vocab_size: 16
+    d_model: 8
+    layers: 4
+    query_heads: 2
+    kv_heads: 1
+    ffn_hidden: 16
+    ffn_hidden_shared: 16
+    ctx_rank: 4
+    chunk_size: 4
+    max_context: 64
+    backend: "math"
+    schedule: ["anchor_kv", "anchor_shared", "kram", "kram"]
+
+mamba2:
+  source: "upstream/mamba/mamba_ssm/modules/mamba2_simple.py + ssd_minimal.py (commit e9594ce...)"
+  version: "CPU reference (mathematical port; NOT optimized GPU)"
+  testing_level: "architecture_core"
+  config:
+    d_model: 16
+    d_state: 8
+    d_conv: 4
+    expand: 2
+    headdim: 8
+    ngroups: 1
+    chunk_size: 4
+
+retnet:
+  source: "upstream/torchscale/torchscale/component/multiscale_retention.py (commit 4d1e0e8...)"
+  version: "TorchScale retention core (official component)"
+  testing_level: "architecture_core"
+  full_decoder: "BLOCKED (fairscale not installed)"
+  config:
+    embed_dim: 16
+    value_dim: 16
+    num_heads: 4
+    recurrent_chunk_size: 4
+
+test_shapes:
+  batch_size: 2
+  seq_len: 8
+  precision: "float32"
+
+correctness_tests:
+  - correctness/test_praxis.py
+  - correctness/test_mamba2.py
+  - correctness/test_retnet.py
+  - correctness/test_causality.py
+  - correctness/test_gradients.py
+  - correctness/test_state.py
+  - correctness/test_equivalence.py
+  runner: raw_results/logs/run_all_tests.py
+
+outputs:
+  raw_results: raw_results/correctness/
+  logs: raw_results/logs/
+  manifests: manifests/
+  reports: reports/
